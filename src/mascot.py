@@ -19,10 +19,12 @@ from PySide6.QtGui import (
 from PySide6.QtWidgets import QWidget
 
 from . import paths
+from .config import BUILTIN_MASCOTS
 from .themes import THEMES
 
 
 _STATE_NAME = re.compile(r"^(?:(.+?)[._ -])?(idle|hover|happy)$", re.I)
+_PREFERRED_FAMILY = "wyh"
 _SIZE = 96
 _SPEECH = {
     "click": ("我趴稳啦，轮到你读这句！", "偷看我？先把这句读完嘛。", "给这句换个主语试试？"),
@@ -34,6 +36,11 @@ _SPEECH = {
     "reveal": ("和你默念的一样吗？再读一遍！",),
     "goal": ("今天五句集齐啦，击个掌！",),
 }
+_GOLEM_SPEECH = (
+    "铁傀儡在此，先把这句拿下！",
+    "小小铁傀儡来查岗啦。",
+    "铁傀儡守着窗台，别偷懒！",
+)
 
 _POSITION_SPEECH = {
     "opening": {"template": "开头先看骨架，话题往哪儿填？", "example": "看看这句怎样带出话题！",
@@ -46,6 +53,8 @@ _POSITION_SPEECH = {
 
 
 def _study_line(reason, sentence, topic):
+    if reason == "golem":
+        return random.choice(_GOLEM_SPEECH)
     inversion = "倒装" in getattr(sentence, "pattern_name", "")
     if reason == "example" and topic and len(topic) <= 10:
         return f"换成「{topic}」，倒装还在！" if inversion else f"同一副骨架，这次写「{topic}」！"
@@ -91,25 +100,29 @@ def _identity(path):
     return (None, "idle")
 
 
-def _load_family(folder, selected):
+def _load_family(folder, selected, required_family=None):
     try:
         files = sorted(
             (p for p in folder.iterdir() if paths.is_mascot_filename(p.name) and p.is_file()),
             key=lambda p: (p.name.casefold(), p.name),
         )
     except OSError:
-        return {}
-    # A selected file wins. For automatic discovery prefer a named idle pose.
+        return {}, None
+    # A selected file wins. For automatic discovery prefer a named idle pose,
+    # then the bundled Wu Yaohui variant over the stock illustration.
     def priority(path):
         family, state = _identity(path)
-        return (path != selected_path, state != "idle", family is None)
+        return (path != selected_path, state != "idle", family != _PREFERRED_FAMILY,
+                family is None)
 
     selected_path = folder / selected if selected else None
     for base in sorted(files, key=priority):
+        family, base_state = _identity(base)
+        if required_family is not None and family != required_family:
+            continue
         sprite = _decode(base)
         if sprite is None:
             continue
-        family, base_state = _identity(base)
         poses = {base_state: sprite}
         if family is not None:
             for other in files:
@@ -118,8 +131,8 @@ def _load_family(folder, selected):
                     if pose := _decode(other):
                         poses[state] = pose
         poses.setdefault("idle", sprite)
-        return poses
-    return {}
+        return poses, family
+    return {}, None
 
 
 def _same_content(first, second):
@@ -263,6 +276,7 @@ class MascotWidget(QWidget):
         self.destroyed.connect(self._bubble.deleteLater)
         parent.installEventFilter(self)
         self._poses = {}
+        self._family = None
         self._sprite = None
         self._movie = None
         self._hovered = False
@@ -273,6 +287,7 @@ class MascotWidget(QWidget):
         self._hop_since = None
         self._feedback_pose = "happy"
         self._bubble_since = None
+        self._suppress_double_release = False
         self._timer = QTimer(self, interval=33)
         self._timer.timeout.connect(self._tick)
         self.reload(None)
@@ -284,10 +299,15 @@ class MascotWidget(QWidget):
             self.reload(selected)
 
     def reload(self, selected=None):
-        self._selected = selected if paths.is_mascot_filename(selected) else None
-        self._poses = _load_family(paths.user_mascots_dir(), self._selected)
-        if not self._poses:
-            self._poses = _load_family(paths.bundled_mascots_dir(), self._selected)
+        self._selected = selected if (paths.is_mascot_filename(selected) or
+                                      isinstance(selected, str) and selected in BUILTIN_MASCOTS) else None
+        if self._selected in BUILTIN_MASCOTS:
+            self._poses, self._family = _load_family(
+                paths.bundled_mascots_dir(), None, BUILTIN_MASCOTS[self._selected])
+        else:
+            self._poses, self._family = _load_family(paths.user_mascots_dir(), self._selected)
+            if not self._poses:
+                self._poses, self._family = _load_family(paths.bundled_mascots_dir(), self._selected)
         self._show_pose()
 
     def install_file(self, path: Path) -> str:
@@ -416,14 +436,27 @@ class MascotWidget(QWidget):
             self._movie.setPaused(True)
 
     def mouseReleaseEvent(self, event):
+        if event.button() == Qt.MouseButton.LeftButton and self._suppress_double_release:
+            self._suppress_double_release = False
+            event.accept()
+            return
         if event.button() == Qt.MouseButton.LeftButton and self.rect().contains(event.position().toPoint()):
             self.celebrate("click")
             event.accept()
         else:
             super().mouseReleaseEvent(event)
 
+    def mouseDoubleClickEvent(self, event):
+        if event.button() == Qt.MouseButton.LeftButton and self.rect().contains(event.position().toPoint()):
+            self._suppress_double_release = True
+            self.celebrate("golem" if self._family == "wyh" else "click")
+            event.accept()
+        else:
+            super().mouseDoubleClickEvent(event)
+
     def mousePressEvent(self, event):
         if event.button() == Qt.MouseButton.LeftButton:
+            self._suppress_double_release = False
             event.accept()
         else:
             super().mousePressEvent(event)

@@ -13,6 +13,7 @@ from .paths import is_mascot_filename, user_data_dir
 
 
 DEFAULT_THEME = "sakura_academy"
+BUILTIN_MASCOTS = {":builtin:wyh": "wyh", ":builtin:ls": "ls"}
 DAILY_GOAL = 5
 THEME_KEYS = ("sakura_academy", "astral_night", "manga_pop", "cyber_hud")
 THEME_ALIASES = {
@@ -111,7 +112,7 @@ def load_config(path: Path | None = None) -> Config:
         if isinstance(data.get(name), bool):
             setattr(config, name, data[name])
     selected = data.get("mascot_file")
-    if is_mascot_filename(selected):
+    if is_mascot_filename(selected) or (isinstance(selected, str) and selected in BUILTIN_MASCOTS):
         config.mascot_file = selected
     for name in ("level", "category"):
         value = data.get(name)

@@ -119,6 +119,50 @@ class DesktopAppearanceTests(unittest.TestCase):
         card._animation.setCurrentTime(card._animation.duration())
         self.assertEqual(card.height(), compact)
 
+    def test_tray_builtin_choice_persists_and_ignores_same_named_user_file(self):
+        from PySide6.QtGui import QColor, QImage
+        from src import paths
+
+        with TemporaryDirectory() as profile, patch.dict(os.environ, {"APPDATA": profile}):
+            bundled = Path(profile) / "bundled"
+            bundled.mkdir()
+            user = paths.user_mascots_dir()
+            user.mkdir(parents=True)
+            for target, color in ((bundled / "wyh-idle.png", "yellow"),
+                                  (bundled / "ls-idle.png", "blue"),
+                                  (user / "ls-idle.png", "red")):
+                image = QImage(40, 20, QImage.Format.Format_ARGB32)
+                image.fill(QColor(color))
+                self.assertTrue(image.save(str(target)))
+            with patch.object(paths, "bundled_mascots_dir", return_value=bundled):
+                controller = TrayController(self.app)
+                try:
+                    group = controller.choices["mascot_file"][1]
+                    next(a for a in group.actions() if a.data() == ":builtin:ls").trigger()
+                    self.assertEqual(load_config().mascot_file, ":builtin:ls")
+                    self.assertEqual(controller.card._mascot._sprite.still.toImage().pixelColor(1, 1).name(),
+                                     "#0000ff")
+                finally:
+                    controller.clock.stop()
+                    controller.menu.close()
+                    controller.tray.hide()
+                    controller.card.close()
+                    controller.deleteLater()
+                restored = TrayController(self.app)
+                try:
+                    self.assertEqual(restored.card._mascot._sprite.still.toImage().pixelColor(1, 1).name(),
+                                     "#0000ff")
+                    restored.reload_directory_mascot()
+                    self.assertIsNone(load_config().mascot_file)
+                    self.assertEqual(restored.card._mascot._sprite.still.toImage().pixelColor(1, 1).name(),
+                                     "#ff0000")
+                finally:
+                    restored.clock.stop()
+                    restored.menu.close()
+                    restored.tray.hide()
+                    restored.card.close()
+                    restored.deleteLater()
+
     def test_tray_motion_settings_and_webp_drop_use_copy_semantics(self):
         from PySide6.QtCore import QMimeData, QPoint, QPointF, QUrl
         from PySide6.QtGui import QColor, QDragEnterEvent, QDropEvent, QImage
@@ -128,6 +172,8 @@ class DesktopAppearanceTests(unittest.TestCase):
             controller = TrayController(self.app)
             card = controller.card
             try:
+                group = controller.choices["mascot_file"][1]
+                next(a for a in group.actions() if a.data() == ":builtin:wyh").trigger()
                 controller.menu.aboutToShow.emit()
                 for action in (controller.mascot_action, controller.typing_action, controller.particles_action):
                     action.trigger()
@@ -160,7 +206,24 @@ class DesktopAppearanceTests(unittest.TestCase):
                 self.assertEqual(drop.dropAction(), Qt.DropAction.CopyAction)
                 settings = load_config()
                 self.assertTrue(settings.show_mascot and card._mascot.isVisible())
+                self.assertNotEqual(settings.mascot_file, ":builtin:wyh")
                 self.assertEqual((user_mascots_dir() / settings.mascot_file).read_bytes(), source.read_bytes())
+                controller.menu.aboutToShow.emit()
+                automatic = next(a for a in group.actions() if a.data() is None)
+                self.assertTrue(automatic.isChecked())
+                self.assertFalse(next(a for a in group.actions() if a.data() == ":builtin:wyh").isChecked())
+
+                image.fill(QColor("red"))
+                self.assertTrue(image.save(str(user_mascots_dir() / "idle.png")))
+                automatic.trigger()
+                self.assertIsNone(load_config().mascot_file)
+                self.assertEqual(card._mascot._sprite.still.toImage().pixelColor(1, 1).name(), "#ff0000")
+
+                next(a for a in group.actions() if a.data() == ":builtin:wyh").trigger()
+                self.assertEqual(load_config().mascot_file, ":builtin:wyh")
+                automatic.trigger()
+                self.assertIsNone(load_config().mascot_file)
+                self.assertEqual(card._mascot._sprite.still.toImage().pixelColor(1, 1).name(), "#ff0000")
             finally:
                 controller.clock.stop()
                 controller.menu.close()
@@ -299,32 +362,67 @@ class DesktopAppearanceTests(unittest.TestCase):
 
     def test_masked_wrapped_glyphs_and_their_wallpaper_halo_are_really_hidden(self):
         from PySide6.QtCore import QPoint
-        from PySide6.QtGui import QPixmap, QRegion
+        from PySide6.QtGui import QFont, QFontDatabase, QFontInfo, QFontMetricsF, QPixmap, QRegion
         from PySide6.QtWidgets import QWidget
+        from src import reading
+
+        texts = ("ALPHA BETA", "OMEGA ZETA")
+        characters = set("".join(texts))
+        fixed = QFontDatabase.systemFont(QFontDatabase.SystemFont.FixedFont).family()
+        candidates = [fixed, *(family for family in QFontDatabase.families()
+                               if QFontDatabase.isFixedPitch(family))]
+        family = None
+        for candidate in dict.fromkeys(candidates):
+            valid = True
+            for weight in (QFont.Weight.Normal, QFont.Weight.DemiBold):
+                font = QFont()
+                font.setFamilies([candidate])
+                font.setPixelSize(SIZES["medium"][0])
+                font.setWeight(weight)
+                info, metrics = QFontInfo(font), QFontMetricsF(font)
+                advances = [metrics.horizontalAdvance(char) for char in characters]
+                if (info.family().casefold() != candidate.casefold() or not info.fixedPitch()
+                        or not all(metrics.inFont(char) for char in characters)
+                        or min(advances) <= 0 or max(advances) - min(advances) > .01):
+                    valid = False
+                    break
+            if valid:
+                family = candidate
+                break
+        self.assertIsNotNone(family, "No usable fixed-pitch font for the masked text test")
 
         def render(text, fraction, floating):
             quote = QuoteText()
-            quote.set_sentence(replace(self.sentence, template=text, highlights=(text,)),
-                               THEMES["cyber_hud"], SIZES["medium"], floating)
+            with patch.object(reading, "MONO", [family]):
+                quote.set_sentence(replace(self.sentence, template=text, highlights=(text,)),
+                                   THEMES["cyber_hud"], SIZES["medium"], floating)
             quote.setFixedWidth(73)
             quote.fit_width(73)
             self.assertGreater(quote._layout.lineCount(), 1)
+            lines = [(quote._layout.lineAt(i).textStart(), quote._layout.lineAt(i).textLength(),
+                      quote._layout.lineAt(i).naturalTextWidth())
+                     for i in range(quote._layout.lineCount())]
             quote.set_glass_progress(0. if floating else 1.)
             quote.set_answer_progress(fraction)
             canvas = QPixmap(quote.size())
             canvas.fill(Qt.GlobalColor.transparent)
             quote.render(canvas, QPoint(), QRegion(), QWidget.RenderFlag.DrawChildren)
             quote.close()
-            return canvas.toImage()
+            return canvas.toImage(), lines
 
         # Monospaced glyphs of equal advance give the exact same *empty* note
         # even when wholly different answers occupy it, with no halo underneath.
         for floating in (False, True):
             with self.subTest(floating=floating):
-                hidden = render("ALPHA BETA", 0., floating)
-                self.assertEqual(hidden, render("OMEGA ZETA", 0., floating))
-                self.assertNotEqual(hidden, render("ALPHA BETA", .5, floating))
-                self.assertNotEqual(render("ALPHA BETA", 1., floating), render("OMEGA ZETA", 1., floating))
+                hidden, first_lines = render(texts[0], 0., floating)
+                other_hidden, second_lines = render(texts[1], 0., floating)
+                self.assertEqual(len(first_lines), len(second_lines))
+                for first, second in zip(first_lines, second_lines):
+                    self.assertEqual(first[:2], second[:2])
+                    self.assertAlmostEqual(first[2], second[2], places=2)
+                self.assertEqual(hidden, other_hidden)
+                self.assertNotEqual(hidden, render(texts[0], .5, floating)[0])
+                self.assertNotEqual(render(texts[0], 1., floating)[0], render(texts[1], 1., floating)[0])
 
     def test_goal_glow_also_works_with_the_mascot_hidden_on_a_floating_card(self):
         card = CardWidget(Config(surface_style="floating", show_mascot=False))

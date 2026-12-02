@@ -18,7 +18,9 @@ CET-Corner includes 200 reusable patterns for China’s College English Test (CE
 
 ## Get started
 
-Download **CET-Corner.exe** from the latest GitHub Release and double-click it. Press **Win+D** to see the card on the desktop. Right-click the **C** tray icon for appearance, filters and window controls. Your library, favorites and study history stay on your computer.
+Download **CET-Corner.exe** for Windows x64, or **CET-Corner-macOS-arm64.zip** for Apple Silicon Macs, from the latest GitHub Release. On Windows, press **Win+D** to see the card on the desktop. Right-click the **C** tray icon for appearance, filters and window controls. Your library, favorites and study history stay on your computer.
+
+The macOS build is not signed with an Apple Developer certificate or notarized, so macOS may require permission in Privacy & Security on first launch. Intel Macs are not covered by the arm64 build. Offline speech and login startup currently work only on Windows; desktop positioning and background adaptation may differ on macOS. macOS settings are stored in `~/.config/CET-Corner/` by default.
 
 | To | Use |
 | --- | --- |
@@ -29,6 +31,8 @@ Download **CET-Corner.exe** from the latest GitHub Release and double-click it. 
 | Change your companion | Drop a local PNG, WebP or animated GIF onto the card. For multiple poses, place `idle.png`, `hover.png` and `happy.png` in `%APPDATA%\CET-Corner\mascots\` and reload them from **陪读与动效**. |
 
 Four themes share the same controls, including the quick finder. [Theme gallery](assets/themes.png) · [Pattern finder](assets/browser.png)
+
+This fork includes three-pose companions for Wu Yaohui and Ls. Switch between them from the tray menu under **陪读与动效 → 选择陪读角色**; choose automatic/user artwork to restore the usual custom-art priority. Wu Yaohui's companion includes an iron golem and poppy easter egg, with a special double-click line. Ls uses the normal interaction.
 
 ## Run from source
 

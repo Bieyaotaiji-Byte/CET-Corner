@@ -15,7 +15,7 @@ from PySide6.QtWidgets import (
 
 from . import autostart
 from .browser import PatternBrowser
-from .config import DAILY_GOAL, load_config, save_config
+from .config import BUILTIN_MASCOTS, DAILY_GOAL, load_config, save_config
 from .data_loader import CATEGORIES, load_sentences, select_daily, select_next
 from .paths import user_data_dir, user_mascots_dir
 from .themes import THEMES, menu_stylesheet
@@ -181,6 +181,8 @@ class TrayController(QObject):
         companion = self.menu.addMenu("陪读与动效")
         self.mascot_action = self._toggle(
             companion, "显示看板娘", lambda checked: self._set_preference("show_mascot", checked))
+        self._group(companion, "选择陪读角色", "mascot_file",
+                    [(None, "自动 / 用户素材"), (":builtin:wyh", "吴耀晖"), (":builtin:ls", "Ls")])
         companion.addAction("打开看板娘素材目录", lambda: self._open_folder(user_mascots_dir()))
         companion.addAction("重新读取目录角色", self.reload_directory_mascot)
         companion.addSeparator()
@@ -218,6 +220,8 @@ class TrayController(QObject):
         self.clear_action.setEnabled(bool(self.config.mastered))
         for field, (_, group) in self.choices.items():
             current = self.config.theme_key if field == "theme" else getattr(self.config, field)
+            if field == "mascot_file" and current not in BUILTIN_MASCOTS:
+                current = None
             for action in group.actions():
                 action.setChecked(action.data() == current)
         self.startup_action.setEnabled(sys.platform == "win32")
@@ -288,6 +292,8 @@ class TrayController(QObject):
             elif field == "window_mode" and self.browser is not None:
                 self.browser.set_pinned(value == "top")
             self._save()
+            if field == "mascot_file" and value in BUILTIN_MASCOTS and not self.card._mascot._poses:
+                self._notify("该内置角色的素材不可用，请检查安装文件。")
 
     def toggle_pinned(self):
         mode = "desktop" if self.config.window_mode == "top" else "top"
