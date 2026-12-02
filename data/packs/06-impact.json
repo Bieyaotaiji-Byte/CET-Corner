@@ -1,0 +1,815 @@
+[
+  {
+    "id": "cet4-impact-001",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "直接获益者",
+    "template": "For people who [面临的困难], [做法] can make [目的地或目标] much easier to reach.",
+    "template_zh": "对于[面临的困难]的人，[做法]能让他们更容易到达或实现[目的地或目标]。",
+    "en": "For people who work irregular hours, recorded lessons can make weekly study targets much easier to reach.",
+    "highlights": [
+      "For people who",
+      "much easier to reach"
+    ],
+    "zh": "对于工作时间不固定的人，课程录像能让他们更容易达到每周的学习目标。",
+    "examples": [
+      {
+        "topic": "终身教育",
+        "en": "For people who work irregular hours, recorded lessons can make weekly study targets much easier to reach.",
+        "zh": "对于工作时间不固定的人，课程录像能让他们更容易达到每周的学习目标。"
+      },
+      {
+        "topic": "城市交通",
+        "en": "For people who cannot drive, a reliable bus service can make workplaces outside their neighbourhood much easier to reach.",
+        "zh": "对于无法开车的人，可靠的公交服务能让他们更方便地前往居住区以外的工作地点。"
+      }
+    ],
+    "topics": [
+      "终身教育",
+      "城市交通"
+    ],
+    "tip": "who 后写限制条件，目标槽用名词，把好处落到最需要这项改变的人身上。"
+  },
+  {
+    "id": "cet4-impact-002",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "腾出资源再投入",
+    "template": "By reducing the time spent on [耗时事项], [措施] leaves more time for [更有价值的活动].",
+    "template_zh": "通过减少花在[耗时事项]上的时间，[措施]为[更有价值的活动]腾出了更多时间。",
+    "en": "By reducing the time spent on routine paperwork, an AI assistant leaves more time for conversations with clients.",
+    "highlights": [
+      "By reducing the time spent on"
+    ],
+    "zh": "通过减少日常文书工作耗费的时间，人工智能助手为与客户交谈腾出了更多时间。",
+    "examples": [
+      {
+        "topic": "人工智能",
+        "en": "By reducing the time spent on routine paperwork, an AI assistant leaves more time for conversations with clients.",
+        "zh": "通过减少日常文书工作耗费的时间，人工智能助手为与客户交谈腾出了更多时间。"
+      },
+      {
+        "topic": "学习安排",
+        "en": "By reducing the time spent on travelling to class, a remote course leaves more time for practice at home.",
+        "zh": "通过减少上课路上耗费的时间，远程课程为居家练习腾出了更多时间。"
+      }
+    ],
+    "topics": [
+      "人工智能",
+      "学习安排"
+    ],
+    "tip": "on 和 for 后接名词或动名词，说清楚省下来的时间可以用在哪里。"
+  },
+  {
+    "id": "cet4-impact-003",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "好处有前提",
+    "template": "[做法] is helpful only if [发挥作用的条件].",
+    "template_zh": "只有[发挥作用的条件]，[做法]才有帮助。",
+    "en": "Advice about careers is helpful only if students can relate it to a decision they face.",
+    "highlights": [
+      "is helpful only if"
+    ],
+    "zh": "只有当学生能把职业建议与自己面临的决定联系起来，这些建议才有帮助。",
+    "examples": [
+      {
+        "topic": "就业培训",
+        "en": "Advice about careers is helpful only if students can relate it to a decision they face.",
+        "zh": "只有当学生能把职业建议与自己面临的决定联系起来，这些建议才有帮助。"
+      },
+      {
+        "topic": "信息传播",
+        "en": "A warning about false information is helpful only if readers can tell which claim is in doubt.",
+        "zh": "只有当读者能分辨出究竟哪项说法值得怀疑，关于虚假信息的提醒才有帮助。"
+      }
+    ],
+    "topics": [
+      "就业培训",
+      "信息传播"
+    ],
+    "tip": "only if 引出必要条件，适合给看似普遍的好处加上限制。"
+  },
+  {
+    "id": "cet4-impact-004",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "隐藏代价",
+    "template": "[表面好处] can come at the cost of [可能牺牲的事物].",
+    "template_zh": "[表面好处]可能要以[可能牺牲的事物]为代价。",
+    "en": "Constant access to messages can come at the cost of uninterrupted attention.",
+    "highlights": [
+      "can come at the cost of"
+    ],
+    "zh": "随时查看消息的便利可能要以注意力频繁被打断为代价。",
+    "examples": [
+      {
+        "topic": "数字生活",
+        "en": "Constant access to messages can come at the cost of uninterrupted attention.",
+        "zh": "随时查看消息的便利可能要以注意力频繁被打断为代价。"
+      },
+      {
+        "topic": "城市规划",
+        "en": "More space for cars can come at the cost of safe places for children to play.",
+        "zh": "为汽车提供更大空间可能要以牺牲儿童安全玩耍的场所为代价。"
+      }
+    ],
+    "topics": [
+      "数字生活",
+      "城市规划"
+    ],
+    "tip": "两个槽尽量写同一决定带来的不同后果，用 can 给判断留出余地。"
+  },
+  {
+    "id": "cet4-impact-005",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "近效与远虑",
+    "template": "In the short term, [近期影响]; over time, however, [长期影响].",
+    "template_zh": "短期内，[近期影响]。不过，时间一长，[长期影响]。",
+    "en": "In the short term, memorising a model answer may save effort; over time, however, it may leave students unable to form an argument of their own.",
+    "highlights": [
+      "In the short term",
+      "over time"
+    ],
+    "zh": "短期内，背范文可能省力。不过，时间一长，学生可能难以形成自己的论证。",
+    "examples": [
+      {
+        "topic": "学习习惯",
+        "en": "In the short term, memorising a model answer may save effort; over time, however, it may leave students unable to form an argument of their own.",
+        "zh": "短期内，背范文可能省力。不过，时间一长，学生可能难以形成自己的论证。"
+      },
+      {
+        "topic": "消费习惯",
+        "en": "In the short term, buying the cheapest appliance saves money; over time, however, frequent repairs may wipe out those savings.",
+        "zh": "短期内，买最便宜的电器可以省钱。不过，时间一长，频繁维修可能把省下的钱都花掉。"
+      }
+    ],
+    "topics": [
+      "学习习惯",
+      "消费习惯"
+    ],
+    "tip": "转折前后观察同一做法在两个时段的影响，时间限定后用完整小句。"
+  },
+  {
+    "id": "cet4-impact-006",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "受益转向旁人",
+    "template": "The benefit of [做法] extends beyond [直接受益者] to [其他受益者].",
+    "template_zh": "[做法]的益处除了惠及[直接受益者]，还会惠及[其他受益者]。",
+    "en": "The benefit of volunteer training extends beyond the volunteers themselves to the residents who rely on their support.",
+    "highlights": [
+      "The benefit of",
+      "extends beyond"
+    ],
+    "zh": "志愿者培训的益处除了惠及志愿者本人，还会惠及依靠他们帮助的居民。",
+    "examples": [
+      {
+        "topic": "公益服务",
+        "en": "The benefit of volunteer training extends beyond the volunteers themselves to the residents who rely on their support.",
+        "zh": "志愿者培训的益处除了惠及志愿者本人，还会惠及依靠他们帮助的居民。"
+      },
+      {
+        "topic": "绿色交通",
+        "en": "The benefit of safer cycle lanes extends beyond people who already cycle to parents helping children travel independently.",
+        "zh": "更安全的自行车道除了惠及本来就骑车的人，还会惠及帮助孩子独立出行的家长。"
+      }
+    ],
+    "topics": [
+      "公益服务",
+      "绿色交通"
+    ],
+    "tip": "to 后再引一类受益者，可用 who 说明他们怎样间接受益。"
+  },
+  {
+    "id": "cet4-impact-007",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "阻碍如何累积",
+    "template": "Every time [情境重复出现], [主体] runs the risk of [负面后果].",
+    "template_zh": "每当[情境重复出现]，[主体]就可能面临[负面后果]。",
+    "en": "Every time a headline is shared without its source, the reader runs the risk of mistaking an opinion for a fact.",
+    "highlights": [
+      "Every time",
+      "runs the risk of"
+    ],
+    "zh": "每当一条标题脱离出处被转发时，读者就可能把意见误当成事实。",
+    "examples": [
+      {
+        "topic": "媒体素养",
+        "en": "Every time a headline is shared without its source, the reader runs the risk of mistaking an opinion for a fact.",
+        "zh": "每当一条标题脱离出处被转发时，读者就可能把意见误当成事实。"
+      },
+      {
+        "topic": "自主学习",
+        "en": "Every time a difficult exercise is skipped, the learner runs the risk of carrying the same misunderstanding into the next lesson.",
+        "zh": "每当一道难题被跳过时，学习者就可能把同一个误解带到下一节课里。"
+      }
+    ],
+    "topics": [
+      "媒体素养",
+      "自主学习"
+    ],
+    "tip": "风险后的 of 接动名词，选可多次发生的小事来说明风险如何反复出现。"
+  },
+  {
+    "id": "cet4-impact-008",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "资源转化为机会",
+    "template": "[新资源] gives [受益人群] a chance to [过去难以完成的事].",
+    "template_zh": "[新资源]让[受益人群]有机会[过去难以完成的事]。",
+    "en": "A bilingual audio guide gives visitors a chance to hear local people tell a story in their own language.",
+    "highlights": [
+      "a chance to"
+    ],
+    "zh": "双语语音导览让参观者有机会听当地人用自己的语言讲故事。",
+    "examples": [
+      {
+        "topic": "文化交流",
+        "en": "A bilingual audio guide gives visitors a chance to hear local people tell a story in their own language.",
+        "zh": "双语语音导览让参观者有机会听当地人用自己的语言讲故事。"
+      },
+      {
+        "topic": "职业教育",
+        "en": "A paid placement gives students on a tight budget a chance to gain experience without giving up their income.",
+        "zh": "带薪实习让手头拮据的学生有机会在保有收入的同时积累经验。"
+      }
+    ],
+    "topics": [
+      "文化交流",
+      "职业教育"
+    ],
+    "tip": "人群和行动要对应，说明某个机会以前为何难得，可在下句补充。"
+  },
+  {
+    "id": "cet4-impact-009",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "影响的轻重分布",
+    "template": "[某项负担] falls most heavily on [受影响者], who [脆弱的缘由].",
+    "template_zh": "[某项负担]对[受影响者]影响最大，因为他们[脆弱的缘由]。",
+    "en": "The cost of extra lessons falls most heavily on low-income families, who have little money left after basic expenses.",
+    "highlights": [
+      "falls most heavily on"
+    ],
+    "zh": "补习费用给低收入家庭带来的负担最重，因为他们支付基本开销后所剩无几。",
+    "examples": [
+      {
+        "topic": "教育公平",
+        "en": "The cost of extra lessons falls most heavily on low-income families, who have little money left after basic expenses.",
+        "zh": "补习费用给低收入家庭带来的负担最重，因为他们支付基本开销后所剩无几。"
+      },
+      {
+        "topic": "城市生活",
+        "en": "The burden of longer journeys falls most heavily on shift workers, who often travel when buses are less frequent.",
+        "zh": "出行时间延长对轮班工作者影响最大，因为他们常在公交班次较少的时段出门。"
+      }
+    ],
+    "topics": [
+      "教育公平",
+      "城市生活"
+    ],
+    "tip": "主语用 cost、burden 或 pressure 一类名词，who 后解释不利处境。"
+  },
+  {
+    "id": "cet4-impact-010",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "助人亦自助",
+    "template": "In helping [他人] [获得的益处], [行动者] also [自身所得].",
+    "template_zh": "在帮助[他人][获得的益处]的同时，[行动者]自己也[自身所得]。",
+    "en": "In helping classmates work through a difficult idea, students also test their own understanding.",
+    "highlights": [
+      "In helping"
+    ],
+    "zh": "在帮助同学弄懂一个难点的同时，学生也检验了自己对它的理解。",
+    "examples": [
+      {
+        "topic": "互助学习",
+        "en": "In helping classmates work through a difficult idea, students also test their own understanding.",
+        "zh": "在帮助同学弄懂一个难点的同时，学生也检验了自己对它的理解。"
+      },
+      {
+        "topic": "文化传承",
+        "en": "In helping younger residents learn local songs, older singers also find a new audience.",
+        "zh": "在帮助年轻居民学习当地歌曲的同时，年长的歌者也找到了新的听众。"
+      }
+    ],
+    "topics": [
+      "互助学习",
+      "文化传承"
+    ],
+    "tip": "help 后面直接接人和动词原形，主句写帮助者得到的另一种收获。"
+  },
+  {
+    "id": "cet4-impact-011",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "优势转为障碍",
+    "template": "What starts as [本来的益处] can become [后来出现的问题] if [转变条件].",
+    "template_zh": "如果[转变条件]，起初的[本来的益处]可能会变成[后来出现的问题]。",
+    "en": "What starts as a useful reminder can become a distraction if alerts arrive every few minutes.",
+    "highlights": [
+      "What starts as",
+      "can become"
+    ],
+    "zh": "如果每隔几分钟就收到通知，原本有用的提醒就可能变成干扰。",
+    "examples": [
+      {
+        "topic": "数字工具",
+        "en": "What starts as a useful reminder can become a distraction if alerts arrive every few minutes.",
+        "zh": "如果每隔几分钟就收到通知，原本有用的提醒就可能变成干扰。"
+      },
+      {
+        "topic": "个人成长",
+        "en": "What starts as friendly competition can become a source of stress if every small mistake affects a public ranking.",
+        "zh": "如果每个小失误都会影响公开排名，原本友好的竞争就可能变成压力来源。"
+      }
+    ],
+    "topics": [
+      "数字工具",
+      "个人成长"
+    ],
+    "tip": "两个名词槽分别写正面作用和反面结果，用 if 明确转变发生在何种情况下。"
+  },
+  {
+    "id": "cet4-impact-012",
+    "level": "CET4",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "改变可行选项",
+    "template": "Without [支持条件], [主体] may have little choice but to [被迫作出的选择].",
+    "template_zh": "缺少[支持条件]，[主体]可能几乎只能[被迫作出的选择]。",
+    "en": "Without a safe route home, some commuters may have little choice but to drive.",
+    "highlights": [
+      "may have little choice but to"
+    ],
+    "zh": "缺少安全的回家路线，一些通勤者可能几乎只能开车。",
+    "examples": [
+      {
+        "topic": "低碳生活",
+        "en": "Without a safe route home, some commuters may have little choice but to drive.",
+        "zh": "缺少安全的回家路线，一些通勤者可能几乎只能开车。"
+      },
+      {
+        "topic": "职场成长",
+        "en": "Without paid time for training, some employees may have little choice but to give up a course they would like to take.",
+        "zh": "如果没有带薪培训时间，一些员工可能几乎只能放弃想上的课程。"
+      }
+    ],
+    "topics": [
+      "低碳生活",
+      "职场成长"
+    ],
+    "tip": "little choice but to 后接动词原形，解释资源缺失如何实实在在地限制选择。"
+  },
+  {
+    "id": "cet6-impact-001",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "便利的分配条件",
+    "template": "The extent to which [举措] benefits [特定群体] depends in part on [条件].",
+    "template_zh": "[举措]在多大程度上有益于[特定群体]，部分取决于[条件]。",
+    "en": "The extent to which online instruction benefits rural learners depends in part on the reliability of their internet connection.",
+    "highlights": [
+      "The extent to which",
+      "depends in part on"
+    ],
+    "zh": "线上教学在多大程度上有益于乡村学习者，部分取决于当地网络连接是否稳定。",
+    "examples": [
+      {
+        "topic": "数字学习",
+        "en": "The extent to which online instruction benefits rural learners depends in part on the reliability of their internet connection.",
+        "zh": "线上教学在多大程度上有益于乡村学习者，部分取决于当地网络连接是否稳定。"
+      },
+      {
+        "topic": "公共文化",
+        "en": "The extent to which a new arts centre benefits local families depends in part on whether its opening hours fit their schedules.",
+        "zh": "新艺术中心在多大程度上有益于当地家庭，部分取决于开放时间能否配合他们的作息。"
+      }
+    ],
+    "topics": [
+      "数字学习",
+      "公共文化"
+    ],
+    "tip": "主语的中心词是 extent，所以主句用 depends。benefits 前填单数主语。"
+  },
+  {
+    "id": "cet6-impact-002",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "间接收益链",
+    "template": "[第一步影响], which in turn can [后续影响].",
+    "template_zh": "[第一步影响]，而这又能[后续影响]。",
+    "en": "Clear roles reduce uncertainty, which in turn can make it easier for colleagues to ask one another for help.",
+    "highlights": [
+      "which in turn"
+    ],
+    "zh": "明确分工可以减少不确定性，而这又能让同事之间更容易开口求助。",
+    "examples": [
+      {
+        "topic": "团队协作",
+        "en": "Clear roles reduce uncertainty, which in turn can make it easier for colleagues to ask one another for help.",
+        "zh": "明确分工可以减少不确定性，而这又能让同事之间更容易开口求助。"
+      },
+      {
+        "topic": "环境保护",
+        "en": "Repair services can keep products in use for longer, which in turn can reduce demand for raw materials.",
+        "zh": "维修服务能延长产品的使用时间，而这又能减少对原材料的需求。"
+      }
+    ],
+    "topics": [
+      "团队协作",
+      "环境保护"
+    ],
+    "tip": "which 回指前面的变化，第二个结果应由第一个结果间接产生。"
+  },
+  {
+    "id": "cet6-impact-003",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "追踪负担转移",
+    "template": "Rather than eliminating [负担], [新安排] shifts it from [原承担者] to [新承担者].",
+    "template_zh": "[新安排]并未消除[负担]，而是把它从[原承担者]转移给[新承担者]。",
+    "en": "Rather than eliminating the work of entering personal details, online booking shifts it from reception staff to service users.",
+    "highlights": [
+      "Rather than eliminating",
+      "shifts it from"
+    ],
+    "zh": "网上预约并未消除录入个人资料的工作，而是把它从接待人员转移给服务使用者。",
+    "examples": [
+      {
+        "topic": "公共服务",
+        "en": "Rather than eliminating the work of entering personal details, online booking shifts it from reception staff to service users.",
+        "zh": "网上预约并未消除录入个人资料的工作，而是把它从接待人员转移给服务使用者。"
+      },
+      {
+        "topic": "职场安排",
+        "en": "Rather than eliminating the cost of last-minute shift changes, a flexible rota shifts it from employees who need time off to colleagues who cover for them.",
+        "zh": "弹性排班并未消除临时调班的代价，而是把它从需要请假的员工转移给顶班的同事。"
+      }
+    ],
+    "topics": [
+      "公共服务",
+      "职场安排"
+    ],
+    "tip": "it 回指首个槽位中的负担。用 from 和 to 写明原先和后来由谁承担。"
+  },
+  {
+    "id": "cet6-impact-004",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "成本何时显现",
+    "template": "It is only when [压力情境] that the cost of [做法] becomes apparent.",
+    "template_zh": "只有当[压力情境]时，[做法]的代价才显现出来。",
+    "en": "It is only when students face an unfamiliar question that the cost of relying on memorised answers becomes apparent.",
+    "highlights": [
+      "It is only when",
+      "that the cost of"
+    ],
+    "zh": "只有当学生遇到陌生问题时，依赖背好的答案所付出的代价才显现出来。",
+    "examples": [
+      {
+        "topic": "学习方法",
+        "en": "It is only when students face an unfamiliar question that the cost of relying on memorised answers becomes apparent.",
+        "zh": "只有当学生遇到陌生问题时，依赖背好的答案所付出的代价才显现出来。"
+      },
+      {
+        "topic": "城市规划",
+        "en": "It is only when a heatwave reaches the city that the cost of replacing trees with paved surfaces becomes apparent.",
+        "zh": "只有当热浪侵袭城市时，用硬质铺装取代树木的代价才显现出来。"
+      }
+    ],
+    "topics": [
+      "学习方法",
+      "城市规划"
+    ],
+    "tip": "强调句中 when 引出的时间条件放在 that 前，主句动词和 cost 保持单数。"
+  },
+  {
+    "id": "cet6-impact-005",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "防线缺失的后果",
+    "template": "In the absence of [必要保障], [正面变化] may inadvertently [负面后果].",
+    "template_zh": "如果缺少[必要保障]，[正面变化]可能会在无意中[负面后果]。",
+    "en": "In the absence of accessible alternatives, a faster digital service may inadvertently exclude residents who need assistance.",
+    "highlights": [
+      "In the absence of",
+      "may inadvertently"
+    ],
+    "zh": "如果缺少方便使用的替代方式，更快捷的数字服务可能会在无意中将需要帮助的居民排除在外。",
+    "examples": [
+      {
+        "topic": "技术公平",
+        "en": "In the absence of accessible alternatives, a faster digital service may inadvertently exclude residents who need assistance.",
+        "zh": "如果缺少方便使用的替代方式，更快捷的数字服务可能会在无意中将需要帮助的居民排除在外。"
+      },
+      {
+        "topic": "教育评价",
+        "en": "In the absence of clear assessment criteria, greater freedom in marking may inadvertently make grades less consistent across classes.",
+        "zh": "如果缺少明确的评估标准，更大的评分自由可能会在无意中降低班级之间评分的一致性。"
+      }
+    ],
+    "topics": [
+      "技术公平",
+      "教育评价"
+    ],
+    "tip": "inadvertently 强调后果违背初衷，适合分析好意措施的副作用。"
+  },
+  {
+    "id": "cet6-impact-006",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "从个人到制度",
+    "template": "At the individual level, [个人影响]; at the institutional level, [组织影响].",
+    "template_zh": "从个人层面看，[个人影响]；从机构层面看，[组织影响]。",
+    "en": "At the individual level, mentoring helps newcomers settle in; at the institutional level, it helps an organisation pass on experience.",
+    "highlights": [
+      "At the individual level",
+      "at the institutional level"
+    ],
+    "zh": "从个人层面看，导师指导有助于新人适应；从机构层面看，它有助于组织传承经验。",
+    "examples": [
+      {
+        "topic": "人才培养",
+        "en": "At the individual level, mentoring helps newcomers settle in; at the institutional level, it helps an organisation pass on experience.",
+        "zh": "从个人层面看，导师指导有助于新人适应；从机构层面看，它有助于组织传承经验。"
+      },
+      {
+        "topic": "信息安全",
+        "en": "At the individual level, privacy training helps users spot risky requests; at the institutional level, it can reduce the likelihood of personal data being shared carelessly.",
+        "zh": "从个人层面看，隐私培训帮助使用者识别有风险的请求；从机构层面看，它可以减少个人数据被轻率分享的可能性。"
+      }
+    ],
+    "topics": [
+      "人才培养",
+      "信息安全"
+    ],
+    "tip": "第二层写组织运行或资源配置的改变，把同一举措在不同尺度上的作用区分开。"
+  },
+  {
+    "id": "cet6-impact-007",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "短期替代与长久能力",
+    "template": "To the extent that [做法] replaces [原有活动], it may weaken [相关能力].",
+    "template_zh": "就[做法]替代[原有活动]的程度而言，它可能会削弱[相关能力]。",
+    "en": "To the extent that automated writing replaces independent drafting, it may weaken the ability to organise an argument.",
+    "highlights": [
+      "To the extent that"
+    ],
+    "zh": "自动写作越是取代独立起草，就越可能削弱组织论证的能力。",
+    "examples": [
+      {
+        "topic": "人工智能",
+        "en": "To the extent that automated writing replaces independent drafting, it may weaken the ability to organise an argument.",
+        "zh": "自动写作越是取代独立起草，就越可能削弱组织论证的能力。"
+      },
+      {
+        "topic": "职业教育",
+        "en": "To the extent that scripted training replaces face-to-face problem solving, it may weaken the ability to respond to unfamiliar situations.",
+        "zh": "照本宣科的培训越是取代面对面解决问题，就越可能削弱应对陌生情境的能力。"
+      }
+    ],
+    "topics": [
+      "人工智能",
+      "职业教育"
+    ],
+    "tip": "用 to the extent that 把风险限定在真正发生替代的部分，避免全盘否定。"
+  },
+  {
+    "id": "cet6-impact-008",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "从放弃的选择看代价",
+    "template": "For [决策者], choosing [有限资源的用途] means forgoing [无法兼得的用途].",
+    "template_zh": "对[决策者]来说，选择[有限资源的用途]意味着要放弃[无法兼得的用途]。",
+    "en": "For a school with one free period, choosing an extra practice test means forgoing a session in which students could explore their own questions.",
+    "highlights": [
+      "means forgoing"
+    ],
+    "zh": "对只有一节空余课时的学校来说，选择加一次模拟测验，就意味着要放弃一次让学生探索自己问题的机会。",
+    "examples": [
+      {
+        "topic": "学业评价",
+        "en": "For a school with one free period, choosing an extra practice test means forgoing a session in which students could explore their own questions.",
+        "zh": "对只有一节空余课时的学校来说，选择加一次模拟测验，就意味着要放弃一次让学生探索自己问题的机会。"
+      },
+      {
+        "topic": "公共预算",
+        "en": "For a council with enough money for one project, choosing a new car park means forgoing repairs to the public library.",
+        "zh": "对经费只够做一个项目的地方议会来说，选择新建停车场，就意味着要放弃公共图书馆的修缮工程。"
+      }
+    ],
+    "topics": [
+      "学业评价",
+      "公共预算"
+    ],
+    "tip": "先交代课时、预算等具体约束。forgo 后接名词或动名词，点明选择一项后失去哪项有价值的机会。"
+  },
+  {
+    "id": "cet6-impact-009",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "规模放大风险",
+    "template": "[问题] may seem minor in isolation, but its consequences multiply when [规模条件].",
+    "template_zh": "单独来看，[问题]似乎无足轻重，但当[规模条件]时，其影响会被放大。",
+    "en": "A biased recommendation may seem minor in isolation, but its consequences multiply when the same system guides thousands of decisions.",
+    "highlights": [
+      "may seem minor in isolation"
+    ],
+    "zh": "一条有偏差的建议单独看来似乎无足轻重，但当同一系统引导成千上万次决策时，其影响会被放大。",
+    "examples": [
+      {
+        "topic": "人工智能",
+        "en": "A biased recommendation may seem minor in isolation, but its consequences multiply when the same system guides thousands of decisions.",
+        "zh": "一条有偏差的建议单独看来似乎无足轻重，但当同一系统引导成千上万次决策时，其影响会被放大。"
+      },
+      {
+        "topic": "绿色生活",
+        "en": "A disposable cup may seem minor in isolation, but its consequences multiply when one is handed out with every drink.",
+        "zh": "一个一次性杯子单独看来似乎无足轻重，但当每杯饮料都配发一个时，其影响会被放大。"
+      }
+    ],
+    "topics": [
+      "人工智能",
+      "绿色生活"
+    ],
+    "tip": "前半句选一个可以重复的小偏差，后半句说明其覆盖面或重复频次如何扩大。"
+  },
+  {
+    "id": "cet6-impact-010",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "效益中的分配矛盾",
+    "template": "An overall improvement in [总体指标] can coexist with [局部不利变化].",
+    "template_zh": "[总体指标]的整体改善可能与[局部不利变化]同时出现。",
+    "en": "An overall improvement in journey times can coexist with longer waits in outlying areas.",
+    "highlights": [
+      "An overall improvement in",
+      "can coexist with"
+    ],
+    "zh": "整体出行时间的改善可能与偏远地区候车时间变长同时出现。",
+    "examples": [
+      {
+        "topic": "城市交通",
+        "en": "An overall improvement in journey times can coexist with longer waits in outlying areas.",
+        "zh": "整体出行时间的改善可能与偏远地区候车时间变长同时出现。"
+      },
+      {
+        "topic": "教育公平",
+        "en": "An overall improvement in exam performance can coexist with a wider gap between well-resourced and underfunded schools.",
+        "zh": "考试成绩的整体提高可能与资源充足学校和经费不足学校之间的差距扩大同时出现。"
+      }
+    ],
+    "topics": [
+      "城市交通",
+      "教育公平"
+    ],
+    "tip": "前半句用整体尺度，后半句明确小群体或局部区域，两个事实才可能并存。"
+  },
+  {
+    "id": "cet6-impact-011",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "间接受损者",
+    "template": "Among those affected by [变化] are [间接涉及的人群], whose [受影响方面] may [后果].",
+    "template_zh": "受到[变化]影响的人也包括[间接涉及的人群]，他们的[受影响方面]可能会[后果]。",
+    "en": "Among those affected by unpredictable shifts are employees' children, whose daily routines may be disrupted.",
+    "highlights": [
+      "Among those affected by"
+    ],
+    "zh": "受到不固定排班影响的人也包括员工的孩子，他们的日常作息可能会被打乱。",
+    "examples": [
+      {
+        "topic": "劳动安排",
+        "en": "Among those affected by unpredictable shifts are employees' children, whose daily routines may be disrupted.",
+        "zh": "受到不固定排班影响的人也包括员工的孩子，他们的日常作息可能会被打乱。"
+      },
+      {
+        "topic": "城市更新",
+        "en": "Among those affected by a street's redevelopment are nearby shopkeepers, whose regular customers may take their business elsewhere.",
+        "zh": "街道改造也会影响附近的店主，他们的老顾客可能会转到别处消费。"
+      }
+    ],
+    "topics": [
+      "劳动安排",
+      "城市更新"
+    ],
+    "tip": "介词短语置于句首，are 后填复数人群，whose 再接该群体受影响的具体方面。"
+  },
+  {
+    "id": "cet6-impact-012",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "成本收益错位削弱动力",
+    "template": "There is little incentive for [行动者] to [期望行为] if they bear [个人代价] while [他人] receive [主要收益].",
+    "template_zh": "如果[行动者]要承担[个人代价]，而[他人]获得[主要收益]，他们就缺少[期望行为]的动力。",
+    "en": "There is little incentive for employees to share a new method if they bear the cost of training colleagues while their managers receive all the credit.",
+    "highlights": [
+      "There is little incentive for",
+      "if they bear"
+    ],
+    "zh": "如果员工要承担培训同事的成本，而功劳全归管理者，他们就缺少分享新方法的动力。",
+    "examples": [
+      {
+        "topic": "团队协作",
+        "en": "There is little incentive for employees to share a new method if they bear the cost of training colleagues while their managers receive all the credit.",
+        "zh": "如果员工要承担培训同事的成本，而功劳全归管理者，他们就缺少分享新方法的动力。"
+      },
+      {
+        "topic": "住房节能",
+        "en": "There is little incentive for landlords to pay for better insulation if they bear the full cost while their tenants receive all the benefits of lower heating bills.",
+        "zh": "如果房东要承担全部费用，而节省的供暖开支全归租户，他们就缺少出资改善隔热设施的动力。"
+      }
+    ],
+    "topics": [
+      "团队协作",
+      "住房节能"
+    ],
+    "tip": "if 从句说明是谁付出，while 从句说明是谁获益，让动力不足的原因具体可见。"
+  },
+  {
+    "id": "cet6-impact-013",
+    "level": "CET6",
+    "category": "影响与利弊",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "效应在何处最强",
+    "template": "The gains from [做法] are likely to be greatest where [有利条件].",
+    "template_zh": "在[有利条件]的地方，[做法]带来的收益很可能最大。",
+    "en": "The gains from a mobile library are likely to be greatest where residents have few other ways to borrow books.",
+    "highlights": [
+      "The gains from",
+      "are likely to be greatest where"
+    ],
+    "zh": "在居民很少有其他借书渠道的地方，流动图书馆带来的益处很可能最大。",
+    "examples": [
+      {
+        "topic": "公共阅读",
+        "en": "The gains from a mobile library are likely to be greatest where residents have few other ways to borrow books.",
+        "zh": "在居民很少有其他借书渠道的地方，流动图书馆带来的益处很可能最大。"
+      },
+      {
+        "topic": "职业发展",
+        "en": "The gains from on-the-job language classes are likely to be greatest where employees can use new expressions in their daily work.",
+        "zh": "在员工日常工作能够用到新表达的地方，在职语言课程的收益很可能最大。"
+      }
+    ],
+    "topics": [
+      "公共阅读",
+      "职业发展"
+    ],
+    "tip": "where 后直接写主谓完整的条件，可用现有缺口解释边际收益。"
+  }
+]

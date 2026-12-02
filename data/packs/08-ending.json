@@ -1,0 +1,821 @@
+[
+  {
+    "id": "cet4-end-001",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "用行为变化收束",
+    "template": "Perhaps the clearest sign of [成效] is that [值得观察的行为变化].",
+    "template_zh": "[成效]最清楚的标志或许是[值得观察的行为变化]。",
+    "en": "Perhaps the clearest sign of progress in a discussion class is that quieter students begin to ask their own questions.",
+    "highlights": [
+      "Perhaps the clearest sign of"
+    ],
+    "zh": "讨论课取得进展最清楚的标志，或许是原本安静的学生开始主动提问。",
+    "examples": [
+      {
+        "topic": "教育成长",
+        "en": "Perhaps the clearest sign of progress in a discussion class is that quieter students begin to ask their own questions.",
+        "zh": "讨论课取得进展最清楚的标志，或许是原本安静的学生开始主动提问。"
+      },
+      {
+        "topic": "绿色生活",
+        "en": "Perhaps the clearest sign of a lasting change in habits is that people bring a reusable bag without a reminder.",
+        "zh": "习惯真正改变最清楚的标志，或许是人们不用提醒就会带上可重复使用的袋子。"
+      }
+    ],
+    "topics": [
+      "教育成长",
+      "绿色生活"
+    ],
+    "tip": "is that 后写一个看得见的新行为，让收尾有画面，也能回应开头的目标。"
+  },
+  {
+    "id": "cet4-end-002",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "把一次行动连到长期变化",
+    "template": "Each time [可重复的小行动], [主体] comes a little closer to [长期目标].",
+    "template_zh": "每当[可重复的小行动]，[主体]就离[长期目标]更近一步。",
+    "en": "Each time a young musician learns a local song, the community comes a little closer to keeping its musical tradition alive.",
+    "highlights": [
+      "Each time",
+      "comes a little closer to"
+    ],
+    "zh": "每当一位年轻乐手学会一首本地歌曲，社区就离延续音乐传统的目标更近一步。",
+    "examples": [
+      {
+        "topic": "传统文化",
+        "en": "Each time a young musician learns a local song, the community comes a little closer to keeping its musical tradition alive.",
+        "zh": "每当一位年轻乐手学会一首本地歌曲，社区就离延续音乐传统的目标更近一步。"
+      },
+      {
+        "topic": "个人成长",
+        "en": "Each time a learner acts on a piece of feedback, that learner comes a little closer to working independently.",
+        "zh": "每当学习者根据一条反馈采取行动，就离独立完成任务更近一步。"
+      }
+    ],
+    "topics": [
+      "传统文化",
+      "个人成长"
+    ],
+    "tip": "第二个槽填单数或集合主体，to 后用名词或动名词承接长期目标。"
+  },
+  {
+    "id": "cet4-end-003",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "眼前所得与后续能力",
+    "template": "[经历] should leave [参与者] with both [眼前收获] and [持续受用的能力].",
+    "template_zh": "[经历]应让[参与者]既获得[眼前收获]，也具备[持续受用的能力]。",
+    "en": "An internship should leave students with both practical experience and a clearer sense of what to learn next.",
+    "highlights": [
+      "should leave",
+      "with both"
+    ],
+    "zh": "实习应让学生既获得实践经验，也更清楚下一步该学什么。",
+    "examples": [
+      {
+        "topic": "职业规划",
+        "en": "An internship should leave students with both practical experience and a clearer sense of what to learn next.",
+        "zh": "实习应让学生既获得实践经验，也更清楚下一步该学什么。"
+      },
+      {
+        "topic": "信息素养",
+        "en": "A lesson on online news should leave readers with both an answer to today's question and the ability to check tomorrow's claim.",
+        "zh": "一堂有关网络新闻的课，应让读者既找到今天问题的答案，也学会核验明天遇到的说法。"
+      }
+    ],
+    "topics": [
+      "职业规划",
+      "信息素养"
+    ],
+    "tip": "both 和 and 后用并列的名词短语，把收获延伸到活动结束之后。"
+  },
+  {
+    "id": "cet4-end-004",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "以实际用途定价值",
+    "template": "[事物] earns its place when it helps [受益者] [有意义的行动].",
+    "template_zh": "当[事物]能帮助[受益者][有意义的行动]时，它就体现出了应有的价值。",
+    "en": "A translation tool earns its place when it helps people who speak different languages work through a misunderstanding.",
+    "highlights": [
+      "earns its place when it helps"
+    ],
+    "zh": "当翻译工具能帮助说不同语言的人消除误解时，它就体现出了应有的价值。",
+    "examples": [
+      {
+        "topic": "数字工具",
+        "en": "A translation tool earns its place when it helps people who speak different languages work through a misunderstanding.",
+        "zh": "当翻译工具能帮助说不同语言的人消除误解时，它就体现出了应有的价值。"
+      },
+      {
+        "topic": "公共文化",
+        "en": "A community library earns its place when it helps neighbours of different ages learn from one another.",
+        "zh": "当社区图书馆能帮助不同年龄的邻居相互学习时，它就体现出了应有的价值。"
+      }
+    ],
+    "topics": [
+      "数字工具",
+      "公共文化"
+    ],
+    "tip": "选择单数事物，helps 后接人和动词原形，效果须能说明为什么值得保留它。"
+  },
+  {
+    "id": "cet4-end-005",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "今日行动通向明日",
+    "template": "[当下举措] today can lay the groundwork for [将来的收获].",
+    "template_zh": "今天[当下举措]，能为日后的[将来的收获]打下基础。",
+    "en": "Getting to know a neighbour today can lay the groundwork for mutual support in an emergency.",
+    "highlights": [
+      "today can lay the groundwork for"
+    ],
+    "zh": "今天主动认识邻居，能为日后紧急情况下相互照应打下基础。",
+    "examples": [
+      {
+        "topic": "社会互助",
+        "en": "Getting to know a neighbour today can lay the groundwork for mutual support in an emergency.",
+        "zh": "今天主动认识邻居，能为日后紧急情况下相互照应打下基础。"
+      },
+      {
+        "topic": "职业成长",
+        "en": "Building the habit of asking for feedback today can lay the groundwork for more independent work later in a career.",
+        "zh": "今天养成主动征求反馈的习惯，能为日后在职业生涯中更独立地工作打下基础。"
+      }
+    ],
+    "topics": [
+      "社会互助",
+      "职业成长"
+    ],
+    "tip": "动名词短语作主语，for 后写同一行动能长期支持的结果。"
+  },
+  {
+    "id": "cet4-end-006",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "回到出发点",
+    "template": "Returning to the question of [开篇话题], I believe [最终立场].",
+    "template_zh": "回到[开篇话题]这个问题上，我认为[最终立场]。",
+    "en": "Returning to the question of choice in education, I believe flexible courses work best when support is easy to reach.",
+    "highlights": [
+      "Returning to the question of"
+    ],
+    "zh": "回到教育选择这个问题上，我认为学生能方便地获得支持时，灵活排课的课程效果最好。",
+    "examples": [
+      {
+        "topic": "在线教育",
+        "en": "Returning to the question of choice in education, I believe flexible courses work best when support is easy to reach.",
+        "zh": "回到教育选择这个问题上，我认为学生能方便地获得支持时，灵活排课的课程效果最好。"
+      },
+      {
+        "topic": "环境保护",
+        "en": "Returning to the question of responsibility for waste, I believe producers and consumers each have a part to play.",
+        "zh": "回到废弃物处理责任这个问题上，我认为生产者和消费者都应承担相应责任。"
+      }
+    ],
+    "topics": [
+      "在线教育",
+      "环境保护"
+    ],
+    "tip": "用开头出现过的关键词回扣题目，再用一句话给出经过论证的判断。"
+  },
+  {
+    "id": "cet4-end-007",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "保留可行的折中点",
+    "template": "A sensible balance would be to [保留的好处] without giving up [需要守住的价值].",
+    "template_zh": "合理的平衡是[保留的好处]，同时守住[需要守住的价值]。",
+    "en": "A sensible balance would be to use AI for practice without giving up independent writing.",
+    "highlights": [
+      "A sensible balance would be to",
+      "without giving up"
+    ],
+    "zh": "合理的平衡是用人工智能辅助练习，同时坚持独立写作。",
+    "examples": [
+      {
+        "topic": "数字学习",
+        "en": "A sensible balance would be to use AI for practice without giving up independent writing.",
+        "zh": "合理的平衡是用人工智能辅助练习，同时坚持独立写作。"
+      },
+      {
+        "topic": "文化旅游",
+        "en": "A sensible balance would be to welcome more visitors without giving up local control over sensitive traditions.",
+        "zh": "合理的平衡是欢迎更多游客，同时保留当地人对敏感习俗的决定权。"
+      }
+    ],
+    "topics": [
+      "数字学习",
+      "文化旅游"
+    ],
+    "tip": "to 后写具体行动，giving up 后用名词或动名词，点明需要守住的价值。"
+  },
+  {
+    "id": "cet4-end-008",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "留下可执行的起点",
+    "template": "For anyone ready to [长期行动], [小步骤] is a good place to start.",
+    "template_zh": "对于准备[长期行动]的人来说，[小步骤]是一个合适的起点。",
+    "en": "For anyone ready to reduce household waste, checking what goes into the bin each week is a good place to start.",
+    "highlights": [
+      "For anyone ready to"
+    ],
+    "zh": "对于准备减少家庭废弃物的人来说，每周查看丢弃了哪些东西是一个合适的起点。",
+    "examples": [
+      {
+        "topic": "低碳生活",
+        "en": "For anyone ready to reduce household waste, checking what goes into the bin each week is a good place to start.",
+        "zh": "对于准备减少家庭废弃物的人来说，每周查看丢弃了哪些东西是一个合适的起点。"
+      },
+      {
+        "topic": "职业规划",
+        "en": "For anyone ready to explore a new career, speaking to someone already in the field is a good place to start.",
+        "zh": "对于准备探索新职业的人来说，和一位业内人士聊聊是一个合适的起点。"
+      }
+    ],
+    "topics": [
+      "低碳生活",
+      "职业规划"
+    ],
+    "tip": "前半句承接文章的大目标，后半句选今天或本周就能完成的小事。"
+  },
+  {
+    "id": "cet4-end-009",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "相加才有成效",
+    "template": "Together, [第一项条件] and [第二项条件] can turn [起点] into [更好结果].",
+    "template_zh": "[第一项条件]与[第二项条件]结合起来，可以把[起点]转化为[更好结果]。",
+    "en": "Together, regular practice and honest feedback can turn an interest into a skill a learner can rely on.",
+    "highlights": [
+      "Together",
+      "can turn"
+    ],
+    "zh": "规律练习与真诚反馈结合起来，可以把兴趣转化为学习者靠得住的本领。",
+    "examples": [
+      {
+        "topic": "个人成长",
+        "en": "Together, regular practice and honest feedback can turn an interest into a skill a learner can rely on.",
+        "zh": "规律练习与真诚反馈结合起来，可以把兴趣转化为学习者靠得住的本领。"
+      },
+      {
+        "topic": "社区环保",
+        "en": "Together, clear instructions and convenient collection points can turn good intentions into a working recycling scheme.",
+        "zh": "明确的指引与便利的收集点结合起来，可以把良好意愿转化为真正运转的回收方案。"
+      }
+    ],
+    "topics": [
+      "个人成长",
+      "社区环保"
+    ],
+    "tip": "两个条件分别回扣正文的两个论点，结尾把它们放在同一个结果下。"
+  },
+  {
+    "id": "cet4-end-010",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "把选择标准留下",
+    "template": "When choosing between [两个方案], we should ask which one [核心标准].",
+    "template_zh": "在[两个方案]之间作选择时，我们应该问一问哪一个[核心标准]。",
+    "en": "When choosing between a crowded timetable and time for independent study, we should ask which one helps students understand more deeply.",
+    "highlights": [
+      "When choosing between"
+    ],
+    "zh": "在排得满满的课表和自主学习时间之间作选择时，我们应该问一问哪一个有助于学生理解得更深入。",
+    "examples": [
+      {
+        "topic": "教育选择",
+        "en": "When choosing between a crowded timetable and time for independent study, we should ask which one helps students understand more deeply.",
+        "zh": "在排得满满的课表和自主学习时间之间作选择时，我们应该问一问哪一个有助于学生理解得更深入。"
+      },
+      {
+        "topic": "城市交通",
+        "en": "When choosing between wider roads and better bus services, we should ask which one would help more residents get to work on time.",
+        "zh": "在拓宽道路和改善公交服务之间作选择时，我们应该问一问哪一个能让更多居民准时到达工作地点。"
+      }
+    ],
+    "topics": [
+      "教育选择",
+      "城市交通"
+    ],
+    "tip": "between 后放用 and 连接的两个选项，which one 后接与前文理由一致的标准。"
+  },
+  {
+    "id": "cet4-end-011",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "展望的条件",
+    "template": "There is reason to be hopeful about [前景], as long as [必须坚持的行动].",
+    "template_zh": "只要[必须坚持的行动]，就有理由对[前景]抱有希望。",
+    "en": "There is reason to be hopeful about the future of local theatre, as long as young performers have opportunities to learn and appear on stage.",
+    "highlights": [
+      "There is reason to be hopeful about",
+      "as long as"
+    ],
+    "zh": "只要年轻演员有学习和登台的机会，就有理由对地方戏剧的未来抱有希望。",
+    "examples": [
+      {
+        "topic": "文化传承",
+        "en": "There is reason to be hopeful about the future of local theatre, as long as young performers have opportunities to learn and appear on stage.",
+        "zh": "只要年轻演员有学习和登台的机会，就有理由对地方戏剧的未来抱有希望。"
+      },
+      {
+        "topic": "绿色交通",
+        "en": "There is reason to be hopeful about cleaner urban travel, as long as planning keeps pedestrians and cyclists in mind.",
+        "zh": "只要规划持续考虑步行者和骑车人的需要，就有理由对更清洁的城市出行抱有希望。"
+      }
+    ],
+    "topics": [
+      "文化传承",
+      "绿色交通"
+    ],
+    "tip": "as long as 后填能够持续落实的行动，让乐观判断有依据。"
+  },
+  {
+    "id": "cet4-end-012",
+    "level": "CET4",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 4,
+    "pattern_name": "回扣学到的道理",
+    "template": "The lesson for [有关人群] is clear: [可带走的原则].",
+    "template_zh": "[有关人群]从中得到的启示很清楚，即[可带走的原则]。",
+    "en": "The lesson for readers is clear: a confident tone is no substitute for a reliable source.",
+    "highlights": [
+      "The lesson for",
+      "is clear"
+    ],
+    "zh": "读者从中得到的启示很清楚，即笃定的语气不能替代可靠的来源。",
+    "examples": [
+      {
+        "topic": "信息判断",
+        "en": "The lesson for readers is clear: a confident tone is no substitute for a reliable source.",
+        "zh": "读者从中得到的启示很清楚，即笃定的语气不能替代可靠的来源。"
+      },
+      {
+        "topic": "工作协作",
+        "en": "The lesson for team leaders is clear: an invitation to speak matters only if someone is willing to listen.",
+        "zh": "团队负责人从中得到的启示很清楚，即只有在有人愿意倾听时，邀请发言才有意义。"
+      }
+    ],
+    "topics": [
+      "信息判断",
+      "工作协作"
+    ],
+    "tip": "冒号后提炼能够延伸到下一次选择的原则，避免重复全文例子。"
+  },
+  {
+    "id": "cet6-end-001",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "用最终检验落笔",
+    "template": "Ultimately, [举措] will be judged by whether [预期使用者] can [实际成果].",
+    "template_zh": "归根结底，衡量[举措]成败的标准，是[预期使用者]能否[实际成果]。",
+    "en": "Ultimately, a digital service will be judged by whether residents can complete an application without outside help.",
+    "highlights": [
+      "Ultimately",
+      "will be judged by whether"
+    ],
+    "zh": "归根结底，衡量数字服务成败的标准，是居民能否无需他人协助就办完申请。",
+    "examples": [
+      {
+        "topic": "公共服务",
+        "en": "Ultimately, a digital service will be judged by whether residents can complete an application without outside help.",
+        "zh": "归根结底，衡量数字服务成败的标准，是居民能否无需他人协助就办完申请。"
+      },
+      {
+        "topic": "职业教育",
+        "en": "Ultimately, a training programme will be judged by whether graduates can use what they have learned in an unfamiliar workplace.",
+        "zh": "归根结底，衡量培训项目成败的标准，是毕业生能否在不熟悉的工作环境中运用所学。"
+      }
+    ],
+    "topics": [
+      "公共服务",
+      "职业教育"
+    ],
+    "tip": "whether 后写结果而非投入，尽量选读者能想象如何检验的成果。"
+  },
+  {
+    "id": "cet6-end-002",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "代际传递",
+    "template": "What [前一群体] passes on to [后一群体] is more than [直接成果]: it is [持续价值].",
+    "template_zh": "[前一群体]传给[后一群体]的，除了[直接成果]，还有[持续价值]。",
+    "en": "What one generation passes on to the next is more than a collection of songs: it is a way of remembering a shared past.",
+    "highlights": [
+      "passes on to",
+      "is more than"
+    ],
+    "zh": "一代人传给下一代的，除了许多歌曲，还有一种铭记共同过去的方式。",
+    "examples": [
+      {
+        "topic": "传统文化",
+        "en": "What one generation passes on to the next is more than a collection of songs: it is a way of remembering a shared past.",
+        "zh": "一代人传给下一代的，除了许多歌曲，还有一种铭记共同过去的方式。"
+      },
+      {
+        "topic": "团队成长",
+        "en": "What an experienced team passes on to its successors is more than a finished plan: it is a method for working through disagreement.",
+        "zh": "经验丰富的团队传给接任者的，除了完成的方案，还有一种化解分歧的方法。"
+      }
+    ],
+    "topics": [
+      "传统文化",
+      "团队成长"
+    ],
+    "tip": "passes 用单数，前一群体可用 a generation 或 a team。冒号后说出传承背后的价值。"
+  },
+  {
+    "id": "cet6-end-003",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "把问题带入下一场景",
+    "template": "The question we should carry beyond [当前情境] is how to [下一阶段的任务].",
+    "template_zh": "走出[当前情境]之后，仍值得我们思考的是如何[下一阶段的任务]。",
+    "en": "The question we should carry beyond the classroom is how to test a claim when no teacher is there to guide us.",
+    "highlights": [
+      "The question we should carry beyond"
+    ],
+    "zh": "走出课堂之后，仍值得我们思考的是，没有老师指导时该怎样核验一个说法。",
+    "examples": [
+      {
+        "topic": "信息素养",
+        "en": "The question we should carry beyond the classroom is how to test a claim when no teacher is there to guide us.",
+        "zh": "走出课堂之后，仍值得我们思考的是，没有老师指导时该怎样核验一个说法。"
+      },
+      {
+        "topic": "志愿服务",
+        "en": "The question we should carry beyond a single day of volunteering is how to offer support that residents can count on throughout the year.",
+        "zh": "一天的志愿服务结束之后，仍值得我们思考的是如何提供让居民全年都能依靠的支持。"
+      }
+    ],
+    "topics": [
+      "信息素养",
+      "志愿服务"
+    ],
+    "tip": "beyond 后写讨论即将结束的场景，how to 把意义延伸到实践。"
+  },
+  {
+    "id": "cet6-end-004",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "留住试错所得",
+    "template": "Even if [尝试未达目标], what we learn about [症结] can still guide [未来行动].",
+    "template_zh": "即使[尝试未达目标]，从[症结]中学到的经验仍能指导[未来行动]。",
+    "en": "Even if a trial route attracts few passengers, what we learn about the times residents actually travel can still guide the design of the next service.",
+    "highlights": [
+      "Even if",
+      "can still guide"
+    ],
+    "zh": "即使一条试验线路乘客寥寥，我们对居民实际出行时段的了解仍能指导下一项服务的设计。",
+    "examples": [
+      {
+        "topic": "城市交通",
+        "en": "Even if a trial route attracts few passengers, what we learn about the times residents actually travel can still guide the design of the next service.",
+        "zh": "即使一条试验线路乘客寥寥，我们对居民实际出行时段的了解仍能指导下一项服务的设计。"
+      },
+      {
+        "topic": "教育创新",
+        "en": "Even if a peer mentoring project ends early, what we learn about the support first-year students need can still guide future induction programmes.",
+        "zh": "即使同伴指导项目提前结束，我们对一年级学生所需支持的了解仍能指导今后的入学教育项目。"
+      }
+    ],
+    "topics": [
+      "城市交通",
+      "教育创新"
+    ],
+    "tip": "even if 后承认计划可能受挫，what 从句作主语，写清仍可保留的认识。"
+  },
+  {
+    "id": "cet6-end-005",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "借缺席者审视成效",
+    "template": "Listening to [缺席者] may tell [决策者] more about [议题] than [惯用指标] ever could.",
+    "template_zh": "倾听[缺席者]的声音，也许比[惯用指标]更能帮助[决策者]了解[议题]。",
+    "en": "Listening to people who have stopped visiting may tell a museum more about barriers to access than a visitor count ever could.",
+    "highlights": [
+      "Listening to",
+      "ever could"
+    ],
+    "zh": "倾听不再到馆的人的声音，也许比统计参观人数更能帮助博物馆了解参观障碍。",
+    "examples": [
+      {
+        "topic": "文化服务",
+        "en": "Listening to people who have stopped visiting may tell a museum more about barriers to access than a visitor count ever could.",
+        "zh": "倾听不再到馆的人的声音，也许比统计参观人数更能帮助博物馆了解参观障碍。"
+      },
+      {
+        "topic": "教育机会",
+        "en": "Listening to applicants who withdrew may tell a university more about the cost of taking up an offer than its enrolment figures ever could.",
+        "zh": "倾听中途退出的申请者的声音，也许比入学人数更能帮助大学了解接受录取所要承担的成本。"
+      }
+    ],
+    "topics": [
+      "文化服务",
+      "教育机会"
+    ],
+    "tip": "用定语说明谁没有被现有数据计入，than 后写常用指标，交代听取不同声音的价值。"
+  },
+  {
+    "id": "cet6-end-006",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "原则保持手段可变",
+    "template": "However [做法] may evolve, [原则] should remain [定位].",
+    "template_zh": "无论[做法]会怎样变化，[原则]都应一直是[定位]。",
+    "en": "However the tools we use may evolve, accountability for important decisions should remain a human responsibility.",
+    "highlights": [
+      "However",
+      "may evolve"
+    ],
+    "zh": "无论我们使用的工具会怎样变化，为重要决策负责都应一直是人的职责。",
+    "examples": [
+      {
+        "topic": "人工智能",
+        "en": "However the tools we use may evolve, accountability for important decisions should remain a human responsibility.",
+        "zh": "无论我们使用的工具会怎样变化，为重要决策负责都应一直是人的职责。"
+      },
+      {
+        "topic": "教育评价",
+        "en": "However methods of assessment may evolve, helping learners improve should remain a central purpose of assessment.",
+        "zh": "无论评价方式会怎样变化，帮助学习者进步都应一直是评价的核心目的之一。"
+      }
+    ],
+    "topics": [
+      "人工智能",
+      "教育评价"
+    ],
+    "tip": "however 在这里表示“无论怎样”，后接正常语序，主句留下全文坚持的价值。"
+  },
+  {
+    "id": "cet6-end-007",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "将争论改写为选择",
+    "template": "The practical question, then, is less whether [是否做某事] than how [如何做得更好].",
+    "template_zh": "由此看来，更实际的问题在于[如何做得更好]，而非[是否做某事]。",
+    "en": "The practical question, then, is less whether AI will enter the classroom than how teachers can use it without weakening independent thought.",
+    "highlights": [
+      "The practical question, then, is less whether",
+      "than how"
+    ],
+    "zh": "由此看来，更实际的问题在于教师如何使用人工智能而不削弱独立思考，而非它是否会进入课堂。",
+    "examples": [
+      {
+        "topic": "技术应用",
+        "en": "The practical question, then, is less whether AI will enter the classroom than how teachers can use it without weakening independent thought.",
+        "zh": "由此看来，更实际的问题在于教师如何使用人工智能而不削弱独立思考，而非它是否会进入课堂。"
+      },
+      {
+        "topic": "文化传播",
+        "en": "The practical question, then, is less whether traditions will change than how communities can shape that change themselves.",
+        "zh": "由此看来，更实际的问题在于社区如何自己把握变迁的方向，而非传统是否会变化。"
+      }
+    ],
+    "topics": [
+      "技术应用",
+      "文化传播"
+    ],
+    "tip": "whether 与 how 各自引出完整间接问句，注意后面不再倒装。"
+  },
+  {
+    "id": "cet6-end-008",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "基于论据给出有限判断",
+    "template": "Taken together, these considerations make a strong case for [明确主张], at least where [适用范围].",
+    "template_zh": "综合这些考虑，至少在[适用范围]时，有充分理由支持[明确主张]。",
+    "en": "Taken together, these considerations make a strong case for flexible working hours, at least where teams can agree on shared periods of availability.",
+    "highlights": [
+      "Taken together",
+      "make a strong case for",
+      "at least where"
+    ],
+    "zh": "综合这些考虑，至少在团队能够约定共同在线或在岗时段时，有充分理由支持弹性工时。",
+    "examples": [
+      {
+        "topic": "弹性工作",
+        "en": "Taken together, these considerations make a strong case for flexible working hours, at least where teams can agree on shared periods of availability.",
+        "zh": "综合这些考虑，至少在团队能够约定共同在线或在岗时段时，有充分理由支持弹性工时。"
+      },
+      {
+        "topic": "环境治理",
+        "en": "Taken together, these considerations make a strong case for reusable containers, at least where a reliable return system is already in place.",
+        "zh": "综合这些考虑，至少在已有可靠归还体系的地方，有充分理由支持使用可重复利用的容器。"
+      }
+    ],
+    "topics": [
+      "弹性工作",
+      "环境治理"
+    ],
+    "tip": "at least where 后指出结论最稳妥的适用环境，避免把局部方案一概推广。"
+  },
+  {
+    "id": "cet6-end-009",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "给未来保留调整空间",
+    "template": "As [外部条件] change, [决策主体] will need to revisit [既有选择] in light of [判断依据].",
+    "template_zh": "随着[外部条件]变化，[决策主体]需要根据[判断依据]重新审视[既有选择]。",
+    "en": "As the skills employers require change, universities will need to revisit course content in light of graduates' experience at work.",
+    "highlights": [
+      "will need to revisit",
+      "in light of"
+    ],
+    "zh": "随着雇主所需的技能变化，大学需要根据毕业生的工作经验重新审视课程内容。",
+    "examples": [
+      {
+        "topic": "就业教育",
+        "en": "As the skills employers require change, universities will need to revisit course content in light of graduates' experience at work.",
+        "zh": "随着雇主所需的技能变化，大学需要根据毕业生的工作经验重新审视课程内容。"
+      },
+      {
+        "topic": "交通规划",
+        "en": "As residents' travel patterns change, city planners will need to revisit bus routes in light of evidence about where demand is growing.",
+        "zh": "随着居民出行模式变化，城市规划者需要根据显示需求增长地区的数据重新审视公交线路。"
+      }
+    ],
+    "topics": [
+      "就业教育",
+      "交通规划"
+    ],
+    "tip": "change 前用复数主语，in light of 后给出日后调整决定所依据的新情况。"
+  },
+  {
+    "id": "cet6-end-010",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "从表面症状回扣根源",
+    "template": "A lasting response to [问题] requires us to look beyond [当下表象] and address [根本问题].",
+    "template_zh": "要从长远上应对[问题]，我们需要透过[当下表象]，着手解决[根本问题]。",
+    "en": "A lasting response to food waste requires us to look beyond the leftovers on a plate and address the habits that lead us to buy too much.",
+    "highlights": [
+      "A lasting response to",
+      "requires us to look beyond"
+    ],
+    "zh": "要从长远上减少食物浪费，我们需要透过盘中的剩菜，着手改变导致过量购买的习惯。",
+    "examples": [
+      {
+        "topic": "绿色生活",
+        "en": "A lasting response to food waste requires us to look beyond the leftovers on a plate and address the habits that lead us to buy too much.",
+        "zh": "要从长远上减少食物浪费，我们需要透过盘中的剩菜，着手改变导致过量购买的习惯。"
+      },
+      {
+        "topic": "教育公平",
+        "en": "A lasting response to unequal achievement requires us to look beyond a single set of marks and address differences in access to learning support.",
+        "zh": "要从长远上缩小学业成绩差距，我们需要透过一次考试的分数，着手解决学习支持机会不均的问题。"
+      }
+    ],
+    "topics": [
+      "绿色生活",
+      "教育公平"
+    ],
+    "tip": "beyond 后写显眼症状，address 后呼应正文揭示的成因，用一句话分清层次。"
+  },
+  {
+    "id": "cet6-end-011",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "把今天与未来联系起来",
+    "template": "Whether future [后来者] can [期望的行动] will depend partly on [眼下的决定].",
+    "template_zh": "未来的[后来者]能否[期望的行动]，部分取决于[眼下的决定]。",
+    "en": "Whether future generations can hear these stories in their original languages will depend partly on the care with which we record them today.",
+    "highlights": [
+      "Whether future",
+      "will depend partly on"
+    ],
+    "zh": "未来的世代能否用故事原本的语言听到它们，部分取决于我们今天记录时有多用心。",
+    "examples": [
+      {
+        "topic": "文化保护",
+        "en": "Whether future generations can hear these stories in their original languages will depend partly on the care with which we record them today.",
+        "zh": "未来的世代能否用故事原本的语言听到它们，部分取决于我们今天记录时有多用心。"
+      },
+      {
+        "topic": "城市生活",
+        "en": "Whether future residents can travel independently as they grow older will depend partly on the choices made in planning today's streets.",
+        "zh": "未来的居民步入老年时能否独立出行，部分取决于今天规划街道时所作的选择。"
+      }
+    ],
+    "topics": [
+      "文化保护",
+      "城市生活"
+    ],
+    "tip": "whether 引导整个主语从句，partly 表明当下选择只是影响未来的因素之一。"
+  },
+  {
+    "id": "cet6-end-012",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "分歧中找共同底线",
+    "template": "Whatever our views on [有争议的选择], [基本原则] offers common ground.",
+    "template_zh": "无论我们怎样看待[有争议的选择]，[基本原则]都能成为达成共识的基础。",
+    "en": "Whatever our views on allowing AI in assignments, the need for students to explain their own reasoning offers common ground.",
+    "highlights": [
+      "Whatever our views on",
+      "offers common ground"
+    ],
+    "zh": "无论我们怎样看待作业中使用人工智能，要求学生能解释自己的推理都能成为达成共识的基础。",
+    "examples": [
+      {
+        "topic": "数字教育",
+        "en": "Whatever our views on allowing AI in assignments, the need for students to explain their own reasoning offers common ground.",
+        "zh": "无论我们怎样看待作业中使用人工智能，要求学生能解释自己的推理都能成为达成共识的基础。"
+      },
+      {
+        "topic": "城市更新",
+        "en": "Whatever our views on how fast a neighbourhood should change, the principle of giving residents a voice offers common ground.",
+        "zh": "无论我们怎样看待街区改造的速度，让居民有发言权这一原则都能成为达成共识的基础。"
+      }
+    ],
+    "topics": [
+      "数字教育",
+      "城市更新"
+    ],
+    "tip": "whatever 后省略 may be，主句选双方都可能接受、且正文讨论过的原则。"
+  },
+  {
+    "id": "cet6-end-013",
+    "level": "CET6",
+    "category": "万能结尾",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "由外援过渡到自主",
+    "template": "The lasting value of [支持方式] lies in what [受益者] can do once [外部支持退出].",
+    "template_zh": "[支持方式]的持久价值，体现在[外部支持退出]之后[受益者]还能做到什么。",
+    "en": "The lasting value of a writing tutorial lies in what students can do once the tutor steps away.",
+    "highlights": [
+      "The lasting value of",
+      "lies in what"
+    ],
+    "zh": "写作辅导的持久价值，体现在老师离开后学生还能独立做到什么。",
+    "examples": [
+      {
+        "topic": "教学指导",
+        "en": "The lasting value of a writing tutorial lies in what students can do once the tutor steps away.",
+        "zh": "写作辅导的持久价值，体现在老师离开后学生还能独立做到什么。"
+      },
+      {
+        "topic": "社区发展",
+        "en": "The lasting value of a community grant lies in what residents can do once the funding period ends.",
+        "zh": "社区补助的持久价值，体现在资助期结束后居民还能靠自己做到什么。"
+      }
+    ],
+    "topics": [
+      "教学指导",
+      "社区发展"
+    ],
+    "tip": "once 设定支持结束的时点，用独立完成事情的能力呼应文章主旨。"
+  }
+]

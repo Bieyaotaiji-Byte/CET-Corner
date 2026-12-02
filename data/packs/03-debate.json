@@ -1,0 +1,829 @@
+[
+  {
+    "id": "cet4-contrast-001",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "同一任务的不同长处",
+    "template": "[方案甲] works well for [用途甲], whereas [方案乙] is better suited to [用途乙].",
+    "template_zh": "[方案甲]适合[用途甲]，而[方案乙]更适合[用途乙]。",
+    "en": "A lecture works well for introducing a new concept, whereas a seminar is better suited to testing an argument.",
+    "highlights": [
+      "works well for",
+      "whereas"
+    ],
+    "zh": "讲座适合引入新概念，而研讨课更适合检验论点。",
+    "examples": [
+      {
+        "topic": "教育方式",
+        "en": "A lecture works well for introducing a new concept, whereas a seminar is better suited to testing an argument.",
+        "zh": "讲座适合引入新概念，而研讨课更适合检验论点。"
+      },
+      {
+        "topic": "公共交通",
+        "en": "A bus network works well for linking scattered neighborhoods, whereas a rail line is better suited to moving large crowds along one route.",
+        "zh": "公交网络适合连接分散的社区，而轨道线路更适合沿同一线路运送大量乘客。"
+      }
+    ],
+    "topics": [
+      "教育方式",
+      "公共交通"
+    ],
+    "tip": "whereas 两侧各写一个方案擅长的具体任务，避免笼统评价好坏。"
+  },
+  {
+    "id": "cet4-contrast-002",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "按使用条件权衡",
+    "template": "[方案甲] makes sense when [适用条件甲], but [方案乙] might be the better choice if [适用条件乙].",
+    "template_zh": "当[适用条件甲]时，[方案甲]是合理的，但如果[适用条件乙]，[方案乙]可能更合适。",
+    "en": "Specializing early makes sense when a career path is clear, but trying several roles might be the better choice if a graduate is still exploring.",
+    "highlights": [
+      "makes sense when",
+      "might be the better choice if"
+    ],
+    "zh": "当职业方向明确时，及早专攻一个方向是合理的，但如果毕业生仍在摸索，尝试多个岗位可能更合适。",
+    "examples": [
+      {
+        "topic": "职业发展",
+        "en": "Specializing early makes sense when a career path is clear, but trying several roles might be the better choice if a graduate is still exploring.",
+        "zh": "当职业方向明确时，及早专攻一个方向是合理的，但如果毕业生仍在摸索，尝试多个岗位可能更合适。"
+      },
+      {
+        "topic": "绿色消费",
+        "en": "Buying a reusable tool makes sense when it will see regular use, but borrowing one might be the better choice if the job is a one-off.",
+        "zh": "当会经常用到它时，购买可反复使用的工具是合理的，但如果这只是一次性任务，借用工具可能更合适。"
+      }
+    ],
+    "topics": [
+      "职业发展",
+      "绿色消费"
+    ],
+    "tip": "when 和 if 后各给一个条件，让两方的结论各有适用范围。"
+  },
+  {
+    "id": "cet4-contrast-003",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "对照可调整程度",
+    "template": "Unlike [固定选项], [灵活选项] can be adapted to [差异化需要].",
+    "template_zh": "与[固定选项]不同，[灵活选项]可以根据[差异化需要]作调整。",
+    "en": "Unlike a recorded explanation, a conversation with a tutor can be adapted to a learner's latest question.",
+    "highlights": [
+      "Unlike",
+      "can be adapted to"
+    ],
+    "zh": "与预录讲解不同，与导师的交谈可以根据学习者最新提出的问题作调整。",
+    "examples": [
+      {
+        "topic": "学习方式",
+        "en": "Unlike a recorded explanation, a conversation with a tutor can be adapted to a learner's latest question.",
+        "zh": "与预录讲解不同，与导师的交谈可以根据学习者最新提出的问题作调整。"
+      },
+      {
+        "topic": "文化传播",
+        "en": "Unlike a printed exhibition guide, a live tour can be adapted to visitors' interests.",
+        "zh": "与纸质展览指南不同，现场导览可以根据参观者的兴趣作调整。"
+      }
+    ],
+    "topics": [
+      "学习方式",
+      "文化传播"
+    ],
+    "tip": "Unlike 后是被比较的方案，主句主语必须是能与之对照的另一方案。"
+  },
+  {
+    "id": "cet4-contrast-004",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "承认费时再论收益",
+    "template": "[费时做法] may take longer, yet the extra time allows [参与者] to [具体收益].",
+    "template_zh": "[费时做法]可能更费时，但多花的时间能让[参与者][具体收益]。",
+    "en": "Revising an essay by hand may take longer, yet the extra time allows the writer to reconsider each sentence.",
+    "highlights": [
+      "may take longer",
+      "yet the extra time allows"
+    ],
+    "zh": "手写修改作文可能更费时，但多花的时间能让作者重新推敲每句话。",
+    "examples": [
+      {
+        "topic": "学习方法",
+        "en": "Revising an essay by hand may take longer, yet the extra time allows the writer to reconsider each sentence.",
+        "zh": "手写修改作文可能更费时，但多花的时间能让作者重新推敲每句话。"
+      },
+      {
+        "topic": "社区决策",
+        "en": "Holding a public meeting may take longer, yet the extra time allows residents to raise concerns before a plan is approved.",
+        "zh": "举办公共会议可能更费时，但多花的时间能让居民在方案获批前提出顾虑。"
+      }
+    ],
+    "topics": [
+      "学习方法",
+      "社区决策"
+    ],
+    "tip": "后半句解释额外时间到底用来做什么，让转折有据可依。"
+  },
+  {
+    "id": "cet4-contrast-005",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "同价不同适配度",
+    "template": "[选项甲] and [选项乙] may have the same price tag but meet quite different needs.",
+    "template_zh": "[选项甲]与[选项乙]的价格可能相同，满足的需求却很不一样。",
+    "en": "A short skills course and an exam preparation course may have the same price tag but meet quite different needs.",
+    "highlights": [
+      "may have the same price tag",
+      "quite different needs"
+    ],
+    "zh": "短期技能课与考试辅导课的价格可能相同，满足的需求却很不一样。",
+    "examples": [
+      {
+        "topic": "职业教育",
+        "en": "A short skills course and an exam preparation course may have the same price tag but meet quite different needs.",
+        "zh": "短期技能课与考试辅导课的价格可能相同，满足的需求却很不一样。"
+      },
+      {
+        "topic": "城市文化",
+        "en": "A museum pass and a concert ticket may have the same price tag but meet quite different needs.",
+        "zh": "博物馆通票与音乐会门票的价格可能相同，满足的需求却很不一样。"
+      }
+    ],
+    "topics": [
+      "职业教育",
+      "城市文化"
+    ],
+    "tip": "price tag 用于可比较的价格；下文可点明各自服务哪类人。"
+  },
+  {
+    "id": "cet4-contrast-006",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "把两派理由并列",
+    "template": "Supporters point to [预期收益], while critics worry about [潜在代价].",
+    "template_zh": "支持者看重[预期收益]，反对者则担心[潜在代价]。",
+    "en": "Supporters point to faster feedback on student writing, while critics worry about the loss of a teacher's judgment.",
+    "highlights": [
+      "Supporters point to",
+      "critics worry about"
+    ],
+    "zh": "支持者看重学生作文能更快得到反馈，反对者则担心失去教师的专业判断。",
+    "examples": [
+      {
+        "topic": "智能教育",
+        "en": "Supporters point to faster feedback on student writing, while critics worry about the loss of a teacher's judgment.",
+        "zh": "支持者看重学生作文能更快得到反馈，反对者则担心失去教师的专业判断。"
+      },
+      {
+        "topic": "旅游发展",
+        "en": "Supporters point to income for local businesses, while critics worry about damage to historic sites.",
+        "zh": "支持者看重当地商户的收入，反对者则担心古迹受损。"
+      }
+    ],
+    "topics": [
+      "智能教育",
+      "旅游发展"
+    ],
+    "tip": "用立场中性的动词为双方各陈述一个可讨论的理由。"
+  },
+  {
+    "id": "cet4-contrast-007",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "按评价目标选择",
+    "template": "The choice between [方案甲] and [方案乙] depends on whether the aim is [目标甲] or [目标乙].",
+    "template_zh": "选择[方案甲]还是[方案乙]，取决于目标是[目标甲]还是[目标乙]。",
+    "en": "The choice between a specialist degree and a broad degree depends on whether the aim is immediate entry into a profession or flexibility later on.",
+    "highlights": [
+      "The choice between",
+      "depends on whether"
+    ],
+    "zh": "选择专门学位还是宽口径学位，取决于目标是立即进入某个行业还是保留后续选择余地。",
+    "examples": [
+      {
+        "topic": "职业规划",
+        "en": "The choice between a specialist degree and a broad degree depends on whether the aim is immediate entry into a profession or flexibility later on.",
+        "zh": "选择专门学位还是宽口径学位，取决于目标是立即进入某个行业还是保留后续选择余地。"
+      },
+      {
+        "topic": "城市环境",
+        "en": "The choice between planting young trees and protecting mature trees depends on whether the aim is expanding future coverage or preserving shade today.",
+        "zh": "选择栽种幼树还是保护成树，取决于目标是扩大未来的树冠覆盖还是保住现在的树荫。"
+      }
+    ],
+    "topics": [
+      "职业规划",
+      "城市环境"
+    ],
+    "tip": "交代比较目标，再用 or 连接两项平行的优先事项。"
+  },
+  {
+    "id": "cet4-contrast-008",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "转述反方所忧",
+    "template": "Those who oppose [争议做法] often fear that [潜在后果].",
+    "template_zh": "反对[争议做法]的人通常担心，[潜在后果]。",
+    "en": "Those who oppose charging cars to enter the city center often fear that the cost could fall on workers with no bus service.",
+    "highlights": [
+      "Those who oppose",
+      "often fear that"
+    ],
+    "zh": "反对向进入市中心的车辆收费的人通常担心，费用可能落在没有公交可乘的劳动者身上。",
+    "examples": [
+      {
+        "topic": "城市管理",
+        "en": "Those who oppose charging cars to enter the city center often fear that the cost could fall on workers with no bus service.",
+        "zh": "反对向进入市中心的车辆收费的人通常担心，费用可能落在没有公交可乘的劳动者身上。"
+      },
+      {
+        "topic": "文化保护",
+        "en": "Those who oppose moving a festival online often fear that the local audience could lose its central role.",
+        "zh": "反对把节庆搬到网上的人通常担心，当地观众可能失去原有的核心地位。"
+      }
+    ],
+    "topics": [
+      "城市管理",
+      "文化保护"
+    ],
+    "tip": "反方关切用完整从句交代，fear 与 could 搭配表示担忧而非断言。"
+  },
+  {
+    "id": "cet4-contrast-009",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "承认道理划定范围",
+    "template": "[立场持有者] has a point when [理由成立], but the argument loses force when [条件改变].",
+    "template_zh": "在[理由成立]时，[立场持有者]有其道理；一旦[条件改变]，这个论点的说服力就减弱了。",
+    "en": "A critic of AI translation has a point when precision matters more than speed, but the argument loses force when a rough translation is enough to start a conversation.",
+    "highlights": [
+      "has a point when",
+      "but the argument loses force when"
+    ],
+    "zh": "当准确性比速度重要时，反对人工智能翻译有其道理。但若译个大意就足以开启交流，这一论点的说服力就会减弱。",
+    "examples": [
+      {
+        "topic": "智能工具",
+        "en": "A critic of AI translation has a point when precision matters more than speed, but the argument loses force when a rough translation is enough to start a conversation.",
+        "zh": "当准确性比速度重要时，反对人工智能翻译有其道理。但若译个大意就足以开启交流，这一论点的说服力就会减弱。"
+      },
+      {
+        "topic": "职业选择",
+        "en": "An advocate of specialization has a point when a profession requires years of technical training, but the argument loses force when the job itself is changing rapidly.",
+        "zh": "当某个职业需要多年技术训练时，主张专攻一门有其道理。但若工作本身快速变化，这一论点的说服力就会减弱。"
+      }
+    ],
+    "topics": [
+      "智能工具",
+      "职业选择"
+    ],
+    "tip": "两处 when 给出对比鲜明的条件，后一部分要说明原观点的边界。"
+  },
+  {
+    "id": "cet4-contrast-010",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "用共同目标减少对立",
+    "template": "[一方] and [另一方] disagree about [分歧], yet both want [共同目标].",
+    "template_zh": "[一方]和[另一方]在[分歧]上意见不一，但双方都希望[共同目标]。",
+    "en": "Teachers and parents disagree about the right amount of homework, yet both want children to learn independently.",
+    "highlights": [
+      "disagree about",
+      "yet both want"
+    ],
+    "zh": "教师和家长在合适的作业量上意见不一，但双方都希望孩子能独立学习。",
+    "examples": [
+      {
+        "topic": "中小学教育",
+        "en": "Teachers and parents disagree about the right amount of homework, yet both want children to learn independently.",
+        "zh": "教师和家长在合适的作业量上意见不一，但双方都希望孩子能独立学习。"
+      },
+      {
+        "topic": "城市文化",
+        "en": "Residents and festival organizers disagree about how late events should run, yet both want the festival to remain part of local life.",
+        "zh": "居民和节庆主办者在活动应何时结束这一点上意见不一，但双方都希望节庆继续成为本地生活的一部分。"
+      }
+    ],
+    "topics": [
+      "中小学教育",
+      "城市文化"
+    ],
+    "tip": "确保两方都可能认可共同目标，再讨论做法为何分歧。"
+  },
+  {
+    "id": "cet4-contrast-011",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "从受益者角度写分歧",
+    "template": "[同一特征] can be an advantage for [受益群体] and a burden for [承压群体].",
+    "template_zh": "[同一特征]对[受益群体]可能是优势，对[承压群体]却可能是负担。",
+    "en": "An online-only course can be an advantage for learners who live far from campus and a burden for those without reliable internet.",
+    "highlights": [
+      "can be an advantage for",
+      "and a burden for"
+    ],
+    "zh": "纯线上课程对远离校园的学习者可能是优势，对网络不稳定的人却可能是负担。",
+    "examples": [
+      {
+        "topic": "教育科技",
+        "en": "An online-only course can be an advantage for learners who live far from campus and a burden for those without reliable internet.",
+        "zh": "纯线上课程对远离校园的学习者可能是优势，对网络不稳定的人却可能是负担。"
+      },
+      {
+        "topic": "职场安排",
+        "en": "A flexible workday can be an advantage for employees who set their own hours and a burden for those expected to answer messages at all times.",
+        "zh": "弹性工作日对能自己定工作时间的员工可能是优势，对被要求随时回复消息的人却可能是负担。"
+      }
+    ],
+    "topics": [
+      "教育科技",
+      "职场安排"
+    ],
+    "tip": "同一特征前后保持不变，用两类人说明评价为何不同。"
+  },
+  {
+    "id": "cet4-contrast-012",
+    "level": "CET4",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "以明确条件亮出选择",
+    "template": "I would favor [主张], provided that [必要保障].",
+    "template_zh": "我倾向于支持[主张]，前提是[必要保障]。",
+    "en": "I would favor allowing AI feedback on drafts, provided that students explain which suggestions they accepted.",
+    "highlights": [
+      "I would favor",
+      "provided that"
+    ],
+    "zh": "我倾向于允许学生借助人工智能获取初稿反馈，前提是学生说明采纳了哪些建议。",
+    "examples": [
+      {
+        "topic": "科技教育",
+        "en": "I would favor allowing AI feedback on drafts, provided that students explain which suggestions they accepted.",
+        "zh": "我倾向于允许学生借助人工智能获取初稿反馈，前提是学生说明采纳了哪些建议。"
+      },
+      {
+        "topic": "公共文化",
+        "en": "I would favor free museum admission, provided that funding covers the cost of maintaining the collections.",
+        "zh": "我倾向于支持博物馆免门票，前提是经费足以支付藏品维护成本。"
+      }
+    ],
+    "topics": [
+      "科技教育",
+      "公共文化"
+    ],
+    "tip": "provided that 引出支持立场的必要条件，写可执行的保障比写 good 更具体。"
+  },
+  {
+    "id": "cet6-contrast-001",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "区分形式平等与实际需求",
+    "template": "[安排甲] and [安排乙] may be equivalent on paper yet differ in how they serve [相关人群] in practice.",
+    "template_zh": "[安排甲]和[安排乙]在纸面上可能等同，实际满足[相关人群]需求的方式却可能不同。",
+    "en": "An annual grant and monthly payments of the same total value may be equivalent on paper yet differ in how they serve students on a tight budget in practice.",
+    "highlights": [
+      "may be equivalent on paper yet differ in",
+      "in practice"
+    ],
+    "zh": "一年一次发放助学金和按月发放相同总额，在纸面上可能等同，实际满足手头拮据的学生需求的方式却可能不同。",
+    "examples": [
+      {
+        "topic": "教育资助",
+        "en": "An annual grant and monthly payments of the same total value may be equivalent on paper yet differ in how they serve students on a tight budget in practice.",
+        "zh": "一年一次发放助学金和按月发放相同总额，在纸面上可能等同，实际满足手头拮据的学生需求的方式却可能不同。"
+      },
+      {
+        "topic": "工作安排",
+        "en": "Four long shifts and five shorter shifts totaling the same hours may be equivalent on paper yet differ in how they serve workers with family responsibilities in practice.",
+        "zh": "四个长班和总工时相同的五个短班在纸面上可能等同，实际满足负有家庭照护责任的职工需求的方式却可能不同。"
+      }
+    ],
+    "topics": [
+      "教育资助",
+      "工作安排"
+    ],
+    "tip": "用 in how 从句说明效果究竟在哪个方面不同。"
+  },
+  {
+    "id": "cet6-contrast-002",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "按情境比较主张力度",
+    "template": "The case for [主张] is strongest where [优势条件] and weaker where [限制条件].",
+    "template_zh": "在[优势条件]的情形下，[主张]的理由最充分，而在[限制条件]的情形下，说服力会减弱。",
+    "en": "The case for automating a service is strongest where requests follow a standard pattern and weaker where users need a sensitive personal response.",
+    "highlights": [
+      "The case for",
+      "is strongest where",
+      "and weaker where"
+    ],
+    "zh": "在需求有固定模式的情形下，把服务自动化的理由最充分，而在用户需要体贴的个别回应的情形下，说服力会减弱。",
+    "examples": [
+      {
+        "topic": "智能服务",
+        "en": "The case for automating a service is strongest where requests follow a standard pattern and weaker where users need a sensitive personal response.",
+        "zh": "在需求有固定模式的情形下，把服务自动化的理由最充分，而在用户需要体贴的个别回应的情形下，说服力会减弱。"
+      },
+      {
+        "topic": "文化旅游",
+        "en": "The case for limiting visitor numbers is strongest where a site is fragile and weaker where crowds can be spread across a large area.",
+        "zh": "在景点容易受损的情形下，限制参观人数的理由最充分，而在人流可以分散在广大区域内的情形下，说服力会减弱。"
+      }
+    ],
+    "topics": [
+      "智能服务",
+      "文化旅游"
+    ],
+    "tip": "where 在此表示情境；后一条件应削弱前面主张的理由。"
+  },
+  {
+    "id": "cet6-contrast-003",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "用功能互补化解二选一",
+    "template": "Where one approach offers [甲的价值], the other provides [乙的价值].",
+    "template_zh": "一种方法能提供[甲的价值]，另一种则能提供[乙的价值]。",
+    "en": "Where one approach offers the broad principles covered in a course, the other provides the judgment gained through supervised practice.",
+    "highlights": [
+      "Where one approach offers",
+      "the other provides"
+    ],
+    "zh": "一种方法能提供课程所涵盖的通用原理，另一种则能提供在指导下实践所得的判断力。",
+    "examples": [
+      {
+        "topic": "职业培训",
+        "en": "Where one approach offers the broad principles covered in a course, the other provides the judgment gained through supervised practice.",
+        "zh": "一种方法能提供课程所涵盖的通用原理，另一种则能提供在指导下实践所得的判断力。"
+      },
+      {
+        "topic": "文化记录",
+        "en": "Where one approach offers the permanence of a written record, the other provides the texture of a storyteller's voice.",
+        "zh": "一种方法能提供书面记录的持久性，另一种则能提供讲述者声音中的细腻层次。"
+      }
+    ],
+    "topics": [
+      "职业培训",
+      "文化记录"
+    ],
+    "tip": "先用上文点明两种方法，再用本句分别说明各自能提供什么。"
+  },
+  {
+    "id": "cet6-contrast-004",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "按另一指标复核判断",
+    "template": "Measured by [表面指标], [方案] might seem [评价] until [补充因素] is taken into account.",
+    "template_zh": "按[表面指标]衡量，[方案]或许显得[评价]；把[补充因素]也考虑进来，结论就不一定相同。",
+    "en": "Measured by marking speed, automated feedback might seem efficient until the time spent correcting misleading advice is taken into account.",
+    "highlights": [
+      "Measured by",
+      "might seem",
+      "until"
+    ],
+    "zh": "按批改速度衡量，自动反馈或许显得效率很高；把纠正误导性建议所费的时间也考虑进来，结论就不一定相同。",
+    "examples": [
+      {
+        "topic": "教育技术",
+        "en": "Measured by marking speed, automated feedback might seem efficient until the time spent correcting misleading advice is taken into account.",
+        "zh": "按批改速度衡量，自动反馈或许显得效率很高；把纠正误导性建议所费的时间也考虑进来，结论就不一定相同。"
+      },
+      {
+        "topic": "消费选择",
+        "en": "Measured by the purchase price, a low-cost appliance might seem economical until its energy use over several years is taken into account.",
+        "zh": "按购买价格衡量，廉价电器或许显得很省钱；把几年间的耗电量也考虑进来，结论就不一定相同。"
+      }
+    ],
+    "topics": [
+      "教育技术",
+      "消费选择"
+    ],
+    "tip": "以过去分词短语引出初次判断的依据，再补上会改变判断的成本。"
+  },
+  {
+    "id": "cet6-contrast-005",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "区分赞同原则与落实",
+    "template": "It is one thing to [赞同原则] and quite another to [落实要求].",
+    "template_zh": "[赞同原则]是一回事，[落实要求]则是另一回事。",
+    "en": "It is one thing to support equal access to university and quite another to cover the living costs that keep students away.",
+    "highlights": [
+      "It is one thing to",
+      "and quite another to"
+    ],
+    "zh": "赞成平等入学是一回事，帮助学生承担原本可能使他们放弃入学的生活费则是另一回事。",
+    "examples": [
+      {
+        "topic": "教育公平",
+        "en": "It is one thing to support equal access to university and quite another to cover the living costs that keep students away.",
+        "zh": "赞成平等入学是一回事，帮助学生承担原本可能使他们放弃入学的生活费则是另一回事。"
+      },
+      {
+        "topic": "文化传承",
+        "en": "It is one thing to celebrate a traditional craft and quite another to pay apprentices while they learn it.",
+        "zh": "赞美一门传统手艺是一回事，在学徒学艺时付给他们报酬则是另一回事。"
+      }
+    ],
+    "topics": [
+      "教育公平",
+      "文化传承"
+    ],
+    "tip": "两处 to 都接动词原形，后一项写落实前项所需的具体行动。"
+  },
+  {
+    "id": "cet6-contrast-006",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "反方最强论点",
+    "template": "The strongest objection to [提议] concerns [实质问题], especially for [受影响群体].",
+    "template_zh": "针对[提议]，最有力的反对理由涉及[实质问题]，这一点对[受影响群体]尤其重要。",
+    "en": "The strongest objection to making public transport cashless concerns access, especially for passengers without bank accounts.",
+    "highlights": [
+      "The strongest objection to",
+      "concerns"
+    ],
+    "zh": "针对公共交通全面取消现金支付，最有力的反对理由涉及能否顺利用上服务，这一点对没有银行账户的乘客尤其重要。",
+    "examples": [
+      {
+        "topic": "交通政策",
+        "en": "The strongest objection to making public transport cashless concerns access, especially for passengers without bank accounts.",
+        "zh": "针对公共交通全面取消现金支付，最有力的反对理由涉及能否顺利用上服务，这一点对没有银行账户的乘客尤其重要。"
+      },
+      {
+        "topic": "技术教育",
+        "en": "The strongest objection to requiring students to use AI tutors concerns privacy, especially for younger learners who cannot assess data risks.",
+        "zh": "针对要求学生使用人工智能辅导系统，最有力的反对理由涉及隐私，这一点对无法评估数据风险的低龄学习者尤其重要。"
+      }
+    ],
+    "topics": [
+      "交通政策",
+      "技术教育"
+    ],
+    "tip": "主动写出对方最有分量的理由，再用证据回应，可避免把反方简单化。"
+  },
+  {
+    "id": "cet6-contrast-007",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "承认反例后维持立场",
+    "template": "Even granting that [反方判断], there is still a case for [自己的主张] because [依据].",
+    "template_zh": "即使承认[反方判断]，仍有理由支持[自己的主张]，因为[依据]。",
+    "en": "Even granting that specialization builds expertise, there is still a case for a broad first year because students need time to discover their strengths.",
+    "highlights": [
+      "Even granting that",
+      "there is still a case for"
+    ],
+    "zh": "即使承认专业化培养有助于积累技能，仍有理由支持第一年实行宽口径培养，因为学生需要时间发现自己的长处。",
+    "examples": [
+      {
+        "topic": "课程设置",
+        "en": "Even granting that specialization builds expertise, there is still a case for a broad first year because students need time to discover their strengths.",
+        "zh": "即使承认专业化培养有助于积累技能，仍有理由支持第一年实行宽口径培养，因为学生需要时间发现自己的长处。"
+      },
+      {
+        "topic": "历史街区",
+        "en": "Even granting that restoration costs more initially, there is still a case for preserving old buildings because demolition removes an irreplaceable part of local history.",
+        "zh": "即使承认修复的初期成本更高，仍有理由支持保留老建筑，因为拆除会抹去无可替代的地方历史。"
+      }
+    ],
+    "topics": [
+      "课程设置",
+      "历史街区"
+    ],
+    "tip": "granting that 后接完整观点；because 回到自己的理由，避免只用转折词表态。"
+  },
+  {
+    "id": "cet6-contrast-008",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "追溯分歧背后的价值",
+    "template": "At the heart of the disagreement is the question of whether [价值甲] should take precedence over [价值乙].",
+    "template_zh": "分歧的核心在于，[价值甲]是否应当优先于[价值乙]。",
+    "en": "At the heart of the disagreement is the question of whether public convenience should take precedence over personal privacy.",
+    "highlights": [
+      "At the heart of the disagreement is",
+      "should take precedence over"
+    ],
+    "zh": "分歧的核心在于，公共便利是否应当优先于个人隐私。",
+    "examples": [
+      {
+        "topic": "数字隐私",
+        "en": "At the heart of the disagreement is the question of whether public convenience should take precedence over personal privacy.",
+        "zh": "分歧的核心在于，公共便利是否应当优先于个人隐私。"
+      },
+      {
+        "topic": "教育评价",
+        "en": "At the heart of the disagreement is the question of whether consistency in marking should take precedence over flexibility for unusual but convincing answers.",
+        "zh": "分歧的核心在于，评分的一致性是否应当优先于对独特但有说服力的答案灵活处理。"
+      }
+    ],
+    "topics": [
+      "数字隐私",
+      "教育评价"
+    ],
+    "tip": "谓语 is 位于单数主语 the question 之前；比较两项真正相冲突的价值。"
+  },
+  {
+    "id": "cet6-contrast-009",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "换位解读同一特征",
+    "template": "What one side sees as [正面理解], the other regards as [负面理解].",
+    "template_zh": "一方认为这意味着[正面理解]，另一方却认为这意味着[负面理解]。",
+    "en": "What one side sees as bringing attention to a local tradition, the other regards as turning that tradition into a product.",
+    "highlights": [
+      "What one side sees as",
+      "the other regards as"
+    ],
+    "zh": "一方认为这种做法让地方传统受到关注，另一方却认为它把传统变成了商品。",
+    "examples": [
+      {
+        "topic": "社区旅游",
+        "en": "What one side sees as bringing attention to a local tradition, the other regards as turning that tradition into a product.",
+        "zh": "一方认为这种做法让地方传统受到关注，另一方却认为它把传统变成了商品。"
+      },
+      {
+        "topic": "职场管理",
+        "en": "What one side sees as giving employees freedom over their hours, the other regards as leaving them without a clear end to the working day.",
+        "zh": "一方认为这样能让员工自由安排工时，另一方却认为员工从此失去了明确的下班时间。"
+      }
+    ],
+    "topics": [
+      "社区旅游",
+      "职场管理"
+    ],
+    "tip": "what 从句整体作 regards 的前置宾语；两端应指同一特征的不同解读。"
+  },
+  {
+    "id": "cet6-contrast-010",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "打破非此即彼",
+    "template": "The alternatives need not be exclusive: [做法甲] can coexist with [做法乙].",
+    "template_zh": "这些选项并非只能择一：[做法甲]可以和[做法乙]并行。",
+    "en": "The alternatives need not be exclusive: teacher-led instruction can coexist with student-led discussion.",
+    "highlights": [
+      "The alternatives need not be exclusive",
+      "can coexist with"
+    ],
+    "zh": "这些选项并非只能择一：教师讲授可以和学生主导的讨论并行。",
+    "examples": [
+      {
+        "topic": "教学改革",
+        "en": "The alternatives need not be exclusive: teacher-led instruction can coexist with student-led discussion.",
+        "zh": "这些选项并非只能择一：教师讲授可以和学生主导的讨论并行。"
+      },
+      {
+        "topic": "城市发展",
+        "en": "The alternatives need not be exclusive: protecting a historic district can coexist with adapting its buildings for modern use.",
+        "zh": "这些选项并非只能择一：保护历史街区可以和改造旧建筑以满足现代需求并行。"
+      }
+    ],
+    "topics": [
+      "教学改革",
+      "城市发展"
+    ],
+    "tip": "第二个分句给出能同时实行的两项做法，让折中方案可检验。"
+  },
+  {
+    "id": "cet6-contrast-011",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "先分角色再定尺度",
+    "template": "From the standpoint of [特定群体], [首要考量] carries more weight than [次要考量].",
+    "template_zh": "从[特定群体]的立场看，[首要考量]比[次要考量]更重要。",
+    "en": "From the standpoint of graduates supporting a family, income security carries more weight than the prestige of a job title.",
+    "highlights": [
+      "From the standpoint of",
+      "carries more weight than"
+    ],
+    "zh": "从需要养家的毕业生的立场看，收入稳定比职位头衔的光环更重要。",
+    "examples": [
+      {
+        "topic": "职业选择",
+        "en": "From the standpoint of graduates supporting a family, income security carries more weight than the prestige of a job title.",
+        "zh": "从需要养家的毕业生的立场看，收入稳定比职位头衔的光环更重要。"
+      },
+      {
+        "topic": "教育科技",
+        "en": "From the standpoint of learners using a screen reader, accessibility carries more weight than the visual appeal of an app.",
+        "zh": "从使用屏幕阅读器的学习者的立场看，无障碍程度比应用的视觉吸引力更重要。"
+      }
+    ],
+    "topics": [
+      "职业选择",
+      "教育科技"
+    ],
+    "tip": "明确是哪一方在作判断，避免把某一群体的排序写成所有人的标准。"
+  },
+  {
+    "id": "cet6-contrast-012",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "区分意图与可行性",
+    "template": "Agreement on [共同目标] does not settle whether [具体措施] is feasible.",
+    "template_zh": "就[共同目标]达成一致，并不能解决[具体措施]是否可行的问题。",
+    "en": "Agreement on reducing car use does not settle whether removing all parking near workplaces is feasible.",
+    "highlights": [
+      "Agreement on",
+      "does not settle whether"
+    ],
+    "zh": "就减少开车出行达成一致，并不能解决取消工作场所附近全部停车位是否可行的问题。",
+    "examples": [
+      {
+        "topic": "绿色出行",
+        "en": "Agreement on reducing car use does not settle whether removing all parking near workplaces is feasible.",
+        "zh": "就减少开车出行达成一致，并不能解决取消工作场所附近全部停车位是否可行的问题。"
+      },
+      {
+        "topic": "教育改革",
+        "en": "Agreement on giving every learner individual feedback does not settle whether assigning each student a personal tutor is feasible.",
+        "zh": "就让每个学习者得到个别反馈达成一致，并不能解决为每名学生配备专属导师是否可行的问题。"
+      }
+    ],
+    "topics": [
+      "绿色出行",
+      "教育改革"
+    ],
+    "tip": "whether 从句应针对实际可行性，便于在承认目标后评估手段。"
+  },
+  {
+    "id": "cet6-contrast-013",
+    "level": "CET6",
+    "category": "正反观点",
+    "position": "ending",
+    "score": 5,
+    "pattern_name": "用证据权衡后表态",
+    "template": "On balance, I find the argument for [支持的主张] more persuasive because it accounts for [被忽视的因素].",
+    "template_zh": "综合权衡，我认为支持[支持的主张]的论证更有说服力，因为它考虑到了[被忽视的因素]。",
+    "en": "On balance, I find the argument for paid internships more persuasive because it accounts for the expenses that prevent some graduates from taking unpaid work.",
+    "highlights": [
+      "On balance, I find",
+      "more persuasive because"
+    ],
+    "zh": "综合权衡，我认为支持带薪实习的论证更有说服力，因为它考虑到了让部分毕业生无法接受无薪工作的开支。",
+    "examples": [
+      {
+        "topic": "职场发展",
+        "en": "On balance, I find the argument for paid internships more persuasive because it accounts for the expenses that prevent some graduates from taking unpaid work.",
+        "zh": "综合权衡，我认为支持带薪实习的论证更有说服力，因为它考虑到了让部分毕业生无法接受无薪工作的开支。"
+      },
+      {
+        "topic": "文化传播",
+        "en": "On balance, I find the argument for bilingual museum labels more persuasive because it accounts for the needs of local readers as well as visitors.",
+        "zh": "综合权衡，我认为支持博物馆使用双语展签的论证更有说服力，因为它考虑到了本地读者与外来参观者双方的需要。"
+      }
+    ],
+    "topics": [
+      "职场发展",
+      "文化传播"
+    ],
+    "tip": "比较两个已明确陈述的主张，because 后点出用于作决定的理由。"
+  }
+]

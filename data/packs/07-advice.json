@@ -1,0 +1,822 @@
+[
+  {
+    "id": "cet4-solution-001",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "分层供给",
+    "template": "[负责主体] could start with [基础选项] and offer [进一步支持] to those who [额外需求].",
+    "template_zh": "[负责主体]可以先提供[基础选项]，再给[额外需求]的人提供[进一步支持]。",
+    "en": "Schools could start with a basic guide to online learning and offer hands-on sessions to those who need help getting started.",
+    "highlights": [
+      "could start with",
+      "to those who"
+    ],
+    "zh": "学校可以先提供在线学习入门指南，再给需要入门帮助的人安排实操课。",
+    "examples": [
+      {
+        "topic": "数字教育",
+        "en": "Schools could start with a basic guide to online learning and offer hands-on sessions to those who need help getting started.",
+        "zh": "学校可以先提供在线学习入门指南，再给需要入门帮助的人安排实操课。"
+      },
+      {
+        "topic": "就业服务",
+        "en": "Career centres could start with a public talk on interviews and offer individual coaching to those who want to practise answering questions.",
+        "zh": "就业中心可以先举办面试公开讲座，再给想练习答题的人提供一对一指导。"
+      }
+    ],
+    "topics": [
+      "数字教育",
+      "就业服务"
+    ],
+    "tip": "start with 后写人人可用的选项，who 后写什么人需要更多支持。"
+  },
+  {
+    "id": "cet4-solution-002",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "行动前听取需求",
+    "template": "Before introducing [拟推行的措施], [负责主体] should ask [受影响者] what [实际需求].",
+    "template_zh": "在推出[拟推行的措施]之前，[负责主体]应向[受影响者]了解[实际需求]。",
+    "en": "Before introducing a new counselling service, universities should ask students what would make it easier for them to seek help.",
+    "highlights": [
+      "Before introducing",
+      "should ask"
+    ],
+    "zh": "大学在推出新的辅导服务之前，应向学生了解怎样才能让他们更容易寻求帮助。",
+    "examples": [
+      {
+        "topic": "校园服务",
+        "en": "Before introducing a new counselling service, universities should ask students what would make it easier for them to seek help.",
+        "zh": "大学在推出新的辅导服务之前，应向学生了解怎样才能让他们更容易寻求帮助。"
+      },
+      {
+        "topic": "低碳出行",
+        "en": "Before introducing a cycle-sharing scheme, local officials should ask residents what prevents them from cycling now.",
+        "zh": "在推出共享单车计划之前，地方官员应向居民了解目前有哪些因素妨碍他们骑车。"
+      }
+    ],
+    "topics": [
+      "校园服务",
+      "低碳出行"
+    ],
+    "tip": "what 引导的间接问句用陈述语序，通过询问获得的信息应能改变方案设计。"
+  },
+  {
+    "id": "cet4-solution-003",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "明确边界方便安排",
+    "template": "Set a clear limit on [受约束的事务] so that [参与者] can [因此能做的事].",
+    "template_zh": "为[受约束的事务]设定明确上限，好让[参与者]能够[因此能做的事]。",
+    "en": "Set a clear limit on meeting time so that team members can protect time for their own work.",
+    "highlights": [
+      "Set a clear limit on",
+      "so that"
+    ],
+    "zh": "为会议时长设定明确上限，好让团队成员留出时间处理自己的工作。",
+    "examples": [
+      {
+        "topic": "团队协作",
+        "en": "Set a clear limit on meeting time so that team members can protect time for their own work.",
+        "zh": "为会议时长设定明确上限，好让团队成员留出时间处理自己的工作。"
+      },
+      {
+        "topic": "学业安排",
+        "en": "Set a clear limit on the number of weekly assignments so that students can give each task proper attention.",
+        "zh": "为每周作业数量设定明确上限，好让学生认真对待每项任务。"
+      }
+    ],
+    "topics": [
+      "团队协作",
+      "学业安排"
+    ],
+    "tip": "祈使句直接提措施，limit on 后写可控制的量，目的从句说明谁因此受益。"
+  },
+  {
+    "id": "cet4-solution-004",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "限期试行再权衡",
+    "template": "Try [方案] for a limited period, then review whether [预期收益] is worth [相应代价].",
+    "template_zh": "在有限时间内试行[方案]，再评估[预期收益]是否值得付出[相应代价]。",
+    "en": "Try a four-day working week for a limited period, then review whether the extra day off is worth the longer working days.",
+    "highlights": [
+      "for a limited period",
+      "then review whether"
+    ],
+    "zh": "可以先限期试行每周工作四天，再评估多休一天是否值得以延长每天的工作时间为代价。",
+    "examples": [
+      {
+        "topic": "职场安排",
+        "en": "Try a four-day working week for a limited period, then review whether the extra day off is worth the longer working days.",
+        "zh": "可以先限期试行每周工作四天，再评估多休一天是否值得以延长每天的工作时间为代价。"
+      },
+      {
+        "topic": "文化服务",
+        "en": "Try longer museum hours for a limited period, then review whether the increase in access is worth the additional staffing cost.",
+        "zh": "可以先限期试行延长博物馆开放时间，再评估参观机会的增加是否值得额外的人力成本。"
+      }
+    ],
+    "topics": [
+      "职场安排",
+      "文化服务"
+    ],
+    "tip": "是否推广留到试行后判断，whether 后面的得失要涉及同一项决策。"
+  },
+  {
+    "id": "cet4-solution-005",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "在决策处给示范",
+    "template": "[负责主体] can show [对象] exactly how to [目标行动] by [具象示范方式].",
+    "template_zh": "[负责主体]可以通过[具象示范方式]向[对象]清楚示范如何[目标行动]。",
+    "en": "Teachers can show students exactly how to check a source by tracing a claim back to its original report in class.",
+    "highlights": [
+      "can show",
+      "exactly how to"
+    ],
+    "zh": "教师可以在课堂上演示如何追溯到报道原文，向学生清楚示范怎样核实信息来源。",
+    "examples": [
+      {
+        "topic": "信息素养",
+        "en": "Teachers can show students exactly how to check a source by tracing a claim back to its original report in class.",
+        "zh": "教师可以在课堂上演示如何追溯到报道原文，向学生清楚示范怎样核实信息来源。"
+      },
+      {
+        "topic": "环保生活",
+        "en": "Community centres can show residents exactly how to sort their waste by displaying labelled examples next to the bins.",
+        "zh": "社区中心可以在垃圾桶旁展示带标注的实物，向居民清楚示范怎样进行垃圾分类。"
+      }
+    ],
+    "topics": [
+      "信息素养",
+      "环保生活"
+    ],
+    "tip": "by 后放动名词，将“加强指导”具体化为可以马上实施的示范。"
+  },
+  {
+    "id": "cet4-solution-006",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "从一项小改变起步",
+    "template": "A manageable first step would be to [小范围行动] before [更大行动].",
+    "template_zh": "在[更大行动]之前，可以先从[小范围行动]这个力所能及的步骤做起。",
+    "en": "A manageable first step would be to keep a record of one week's spending before setting a long-term savings target.",
+    "highlights": [
+      "A manageable first step would be to"
+    ],
+    "zh": "在制定长期储蓄目标之前，可以先从记录一周开支做起。",
+    "examples": [
+      {
+        "topic": "个人成长",
+        "en": "A manageable first step would be to keep a record of one week's spending before setting a long-term savings target.",
+        "zh": "在制定长期储蓄目标之前，可以先从记录一周开支做起。"
+      },
+      {
+        "topic": "传统文化",
+        "en": "A manageable first step would be to record one craftsperson's account before building a public archive of local skills.",
+        "zh": "在筹建地方技艺公共档案之前，可以先从录下一位手艺人的讲述做起。"
+      }
+    ],
+    "topics": [
+      "个人成长",
+      "传统文化"
+    ],
+    "tip": "to 后用动词原形，before 后用动名词，让两步的规模差异清晰可见。"
+  },
+  {
+    "id": "cet4-solution-007",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "分担行动职责",
+    "template": "[第一方] can take responsibility for [第一项任务], while [第二方] handles [第二项任务].",
+    "template_zh": "[第一方]可以负责[第一项任务]，而[第二方]负责[第二项任务]。",
+    "en": "Employers can take responsibility for explaining entry requirements, while the university handles interview practice.",
+    "highlights": [
+      "can take responsibility for"
+    ],
+    "zh": "雇主可以负责说明入职要求，而大学负责组织面试练习。",
+    "examples": [
+      {
+        "topic": "就业指导",
+        "en": "Employers can take responsibility for explaining entry requirements, while the university handles interview practice.",
+        "zh": "雇主可以负责说明入职要求，而大学负责组织面试练习。"
+      },
+      {
+        "topic": "城市环保",
+        "en": "Residents can take responsibility for reporting illegal dumping, while the local council handles the removal of waste.",
+        "zh": "居民可以负责举报非法倾倒，而地方议会负责清运垃圾。"
+      }
+    ],
+    "topics": [
+      "就业指导",
+      "城市环保"
+    ],
+    "tip": "while 在此表示分工对照，第二方填单数主体以便和 handles 搭配。"
+  },
+  {
+    "id": "cet4-solution-008",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "把笼统要求变成具体支持",
+    "template": "Instead of simply asking [人群] to [笼统目标], [负责主体] could [具体安排].",
+    "template_zh": "与其只是要求[人群][笼统目标]，[负责主体]不如[具体安排]。",
+    "en": "Instead of simply asking students to read more widely, schools could set aside a weekly reading hour.",
+    "highlights": [
+      "Instead of simply asking"
+    ],
+    "zh": "与其只是要求学生扩大阅读面，学校不如每周专门留出一个小时阅读。",
+    "examples": [
+      {
+        "topic": "课外阅读",
+        "en": "Instead of simply asking students to read more widely, schools could set aside a weekly reading hour.",
+        "zh": "与其只是要求学生扩大阅读面，学校不如每周专门留出一个小时阅读。"
+      },
+      {
+        "topic": "低碳出行",
+        "en": "Instead of simply asking employees to travel more sustainably, companies could provide secure places to park bicycles.",
+        "zh": "与其只是要求员工采用更环保的出行方式，公司不如提供安全的自行车停放点。"
+      }
+    ],
+    "topics": [
+      "课外阅读",
+      "低碳出行"
+    ],
+    "tip": "asking 后面写常见口号，主句交代由谁提供时间、工具或场地。"
+  },
+  {
+    "id": "cet4-solution-009",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "保留第二条通道",
+    "template": "Alongside [主要选项], [机构] should keep [备选途径] available for [有不同需要的人].",
+    "template_zh": "在提供[主要选项]的同时，[机构]应为[有不同需要的人]保留[备选途径]。",
+    "en": "Alongside online booking, clinics should keep a telephone line available for patients with limited internet access.",
+    "highlights": [
+      "Alongside",
+      "available for"
+    ],
+    "zh": "在提供网上预约的同时，诊所应为上网不便的患者保留电话预约渠道。",
+    "examples": [
+      {
+        "topic": "数字服务",
+        "en": "Alongside online booking, clinics should keep a telephone line available for patients with limited internet access.",
+        "zh": "在提供网上预约的同时，诊所应为上网不便的患者保留电话预约渠道。"
+      },
+      {
+        "topic": "文化教育",
+        "en": "Alongside live lectures, museums should keep recordings available for visitors who cannot attend in person.",
+        "zh": "在举办现场讲座的同时，博物馆应为无法亲自到场的参观者保留录播内容。"
+      }
+    ],
+    "topics": [
+      "数字服务",
+      "文化教育"
+    ],
+    "tip": "先写主流方式，再给出能真正服务另一类人群的备选方式。"
+  },
+  {
+    "id": "cet4-solution-010",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "将大目标拆小",
+    "template": "Break [复杂任务] into smaller steps, each with [可确认的阶段成果].",
+    "template_zh": "把[复杂任务]拆成较小的步骤，为每一步设定[可确认的阶段成果]。",
+    "en": "Break the research project into smaller steps, each with a question the group can answer.",
+    "highlights": [
+      "Break",
+      "into smaller steps"
+    ],
+    "zh": "把研究项目拆成较小的步骤，为每一步设定一个团队能够回答的问题。",
+    "examples": [
+      {
+        "topic": "团队学习",
+        "en": "Break the research project into smaller steps, each with a question the group can answer.",
+        "zh": "把研究项目拆成较小的步骤，为每一步设定一个团队能够回答的问题。"
+      },
+      {
+        "topic": "城市环境",
+        "en": "Break the clean-up plan into smaller steps, each with a stretch of river that volunteers can inspect.",
+        "zh": "把清理计划拆成较小的步骤，为每一步划定一段志愿者可以检查的河道。"
+      }
+    ],
+    "topics": [
+      "团队学习",
+      "城市环境"
+    ],
+    "tip": "each with 省去重复的动词，可用名词短语写阶段产物、期限或负责人。"
+  },
+  {
+    "id": "cet4-solution-011",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "反馈循环",
+    "template": "After each [行动周期], [参与者] should note [有效之处] and decide what to change next.",
+    "template_zh": "每轮[行动周期]之后，[参与者]应记下[有效之处]，并决定下一步要改进什么。",
+    "en": "After each practice session, learners should note which explanations they could give without help and decide what to change next.",
+    "highlights": [
+      "After each",
+      "what to change next"
+    ],
+    "zh": "每次练习之后，学习者应记下哪些内容自己能够独立讲明白，并决定下一步要改进什么。",
+    "examples": [
+      {
+        "topic": "自主学习",
+        "en": "After each practice session, learners should note which explanations they could give without help and decide what to change next.",
+        "zh": "每次练习之后，学习者应记下哪些内容自己能够独立讲明白，并决定下一步要改进什么。"
+      },
+      {
+        "topic": "公共服务",
+        "en": "After each community event, organisers should note which activities drew in first-time visitors and decide what to change next.",
+        "zh": "每次社区活动之后，组织者应记下哪些环节吸引了初次到访者，并决定下一步要改进什么。"
+      }
+    ],
+    "topics": [
+      "自主学习",
+      "公共服务"
+    ],
+    "tip": "each 后用单数名词，note 后写可回顾的观察点，为下一轮调整留依据。"
+  },
+  {
+    "id": "cet4-solution-012",
+    "level": "CET4",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "先消除最大障碍",
+    "template": "Start by removing [主要障碍]; this will make it easier for [目标群体] to [目标动作].",
+    "template_zh": "先消除[主要障碍]，这样[目标群体]就更容易[目标动作]。",
+    "en": "Start by removing unnecessary paperwork; this will make it easier for new volunteers to join a project.",
+    "highlights": [
+      "Start by removing"
+    ],
+    "zh": "先取消不必要的文书手续，这样新志愿者就更容易加入项目。",
+    "examples": [
+      {
+        "topic": "志愿服务",
+        "en": "Start by removing unnecessary paperwork; this will make it easier for new volunteers to join a project.",
+        "zh": "先取消不必要的文书手续，这样新志愿者就更容易加入项目。"
+      },
+      {
+        "topic": "职业培训",
+        "en": "Start by removing upfront course fees; this will make it easier for low-paid workers to enrol in training.",
+        "zh": "先取消要预付的课程费用，这样低薪劳动者就更容易报名参加培训。"
+      }
+    ],
+    "topics": [
+      "志愿服务",
+      "职业培训"
+    ],
+    "tip": "by 后用 removing，障碍和结果要有直接联系，让方案的作用一目了然。"
+  },
+  {
+    "id": "cet6-solution-001",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "先决条件倒装",
+    "template": "Only after [验证条件] should [决策者] [推广行动].",
+    "template_zh": "只有在[验证条件]之后，[决策者]才应[推广行动]。",
+    "en": "Only after teachers have checked how the tool handles misleading prompts should a school introduce it across all classes.",
+    "highlights": [
+      "Only after",
+      "should"
+    ],
+    "zh": "只有在教师核查工具如何应对误导性提示之后，学校才应把它推广到所有班级。",
+    "examples": [
+      {
+        "topic": "人工智能",
+        "en": "Only after teachers have checked how the tool handles misleading prompts should a school introduce it across all classes.",
+        "zh": "只有在教师核查工具如何应对误导性提示之后，学校才应把它推广到所有班级。"
+      },
+      {
+        "topic": "城市交通",
+        "en": "Only after residents have had a chance to try the revised route should the council make the change permanent.",
+        "zh": "只有在居民有机会试用调整后的路线之后，地方议会才应把这一改变固定下来。"
+      }
+    ],
+    "topics": [
+      "人工智能",
+      "城市交通"
+    ],
+    "tip": "only after 放句首，主句把 should 提到主语前，从句仍用陈述语序。"
+  },
+  {
+    "id": "cet6-solution-002",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "请使用者定位症结",
+    "template": "One way to improve [流程] is to invite [参与者] to identify the point at which [困难出现].",
+    "template_zh": "改进[流程]的一种办法，是请[参与者]指出[困难出现]的具体环节。",
+    "en": "One way to improve writing feedback is to invite readers to identify the point at which the evidence stops supporting the argument.",
+    "highlights": [
+      "One way to improve",
+      "is to invite"
+    ],
+    "zh": "改进写作反馈的一种办法，是请读者指出证据从何处开始无法支撑论点。",
+    "examples": [
+      {
+        "topic": "学术写作",
+        "en": "One way to improve writing feedback is to invite readers to identify the point at which the evidence stops supporting the argument.",
+        "zh": "改进写作反馈的一种办法，是请读者指出证据从何处开始无法支撑论点。"
+      },
+      {
+        "topic": "公共服务",
+        "en": "One way to improve benefit applications is to invite residents to identify the point at which the instructions become hard to follow.",
+        "zh": "改进补助申请流程的一种办法，是请居民指出从哪个步骤开始难以看懂说明。"
+      }
+    ],
+    "topics": [
+      "学术写作",
+      "公共服务"
+    ],
+    "tip": "at which 修饰 point，宜写清楚卡在什么环节，以便改进者有针对性地行动。"
+  },
+  {
+    "id": "cet6-solution-003",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "从目标倒推门槛",
+    "template": "If [措施] is to reach [服务对象], [执行方] must first make it possible for them to [必要行动].",
+    "template_zh": "要使[措施]真正惠及[服务对象]，[执行方]必须先让他们有条件[必要行动]。",
+    "en": "If a scholarship is to reach students with limited means, universities must first make it possible for them to apply without paying a fee.",
+    "highlights": [
+      "is to reach",
+      "must first make it possible for them to"
+    ],
+    "zh": "要使奖学金真正惠及经济拮据的学生，大学必须先让他们能够免费申请。",
+    "examples": [
+      {
+        "topic": "教育机会",
+        "en": "If a scholarship is to reach students with limited means, universities must first make it possible for them to apply without paying a fee.",
+        "zh": "要使奖学金真正惠及经济拮据的学生，大学必须先让他们能够免费申请。"
+      },
+      {
+        "topic": "职业转型",
+        "en": "If a retraining scheme is to reach full-time workers, organisers must first make it possible for them to attend outside working hours.",
+        "zh": "要使转岗培训计划真正惠及全职劳动者，组织者必须先让他们能在工作时间之外上课。"
+      }
+    ],
+    "topics": [
+      "教育机会",
+      "职业转型"
+    ],
+    "tip": "is to 表示预期目标，make it possible for them to 后填受益者必须能做到的事。"
+  },
+  {
+    "id": "cet6-solution-004",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "换用结果指标",
+    "template": "Rather than judging [项目] by [表面指标] alone, [评估者] could track whether [长期成效].",
+    "template_zh": "评估[项目]时，[评估者]可以考察[长期成效]，避免只看[表面指标]。",
+    "en": "Rather than judging an online course by enrolment alone, teachers could track whether learners can apply the skills a month later.",
+    "highlights": [
+      "Rather than judging",
+      "could track whether"
+    ],
+    "zh": "评估在线课程时，教师可以考察学习者一个月后还能否运用相关技能，避免只看报名人数。",
+    "examples": [
+      {
+        "topic": "数字教育",
+        "en": "Rather than judging an online course by enrolment alone, teachers could track whether learners can apply the skills a month later.",
+        "zh": "评估在线课程时，教师可以考察学习者一个月后还能否运用相关技能，避免只看报名人数。"
+      },
+      {
+        "topic": "环保宣传",
+        "en": "Rather than judging a recycling campaign by the number of posters displayed alone, organisers could track whether sorting mistakes become less frequent.",
+        "zh": "评估回收宣传活动时，组织者可以考察分类错误是否减少，避免只看张贴海报的数量。"
+      }
+    ],
+    "topics": [
+      "数字教育",
+      "环保宣传"
+    ],
+    "tip": "by 后接现有指标，whether 后写能在稍晚时间复查的结果。"
+  },
+  {
+    "id": "cet6-solution-005",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "带保障的灵活条款",
+    "template": "[规则] could allow [有限例外] provided that [保障条件].",
+    "template_zh": "[规则]可以允许[有限例外]，前提是[保障条件]。",
+    "en": "A flexible work policy could allow staff to change shifts provided that each change is agreed with the colleague affected.",
+    "highlights": [
+      "could allow",
+      "provided that"
+    ],
+    "zh": "弹性工作制度可以允许员工调班，前提是每次调整都得到受影响同事的同意。",
+    "examples": [
+      {
+        "topic": "职场安排",
+        "en": "A flexible work policy could allow staff to change shifts provided that each change is agreed with the colleague affected.",
+        "zh": "弹性工作制度可以允许员工调班，前提是每次调整都得到受影响同事的同意。"
+      },
+      {
+        "topic": "学业评价",
+        "en": "An assessment policy could allow students to revise a submission provided that they explain what they have changed.",
+        "zh": "考核制度可以允许学生修改已交的作业，前提是他们说明自己改了哪些地方。"
+      }
+    ],
+    "topics": [
+      "职场安排",
+      "学业评价"
+    ],
+    "tip": "provided that 接完整从句，例外和防止滥用的条件应针对同一项风险。"
+  },
+  {
+    "id": "cet6-solution-006",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "假设资源放宽",
+    "template": "Were [资源或安排] [可用状态], [主体] would be better placed to [改进行动].",
+    "template_zh": "如果[资源或安排][可用状态]，[主体]就更有条件[改进行动]。",
+    "en": "Were training funds more widely available, small employers would be better placed to offer apprenticeships.",
+    "highlights": [
+      "Were",
+      "would be better placed to"
+    ],
+    "zh": "如果培训资金覆盖面更广，小型用人单位就更有条件提供学徒岗位。",
+    "examples": [
+      {
+        "topic": "职业成长",
+        "en": "Were training funds more widely available, small employers would be better placed to offer apprenticeships.",
+        "zh": "如果培训资金覆盖面更广，小型用人单位就更有条件提供学徒岗位。"
+      },
+      {
+        "topic": "文化保护",
+        "en": "Were recording equipment available to local volunteers, residents would be better placed to preserve accounts in their own language.",
+        "zh": "如果本地志愿者能用上录音设备，居民就更有条件用自己的语言留存讲述。"
+      }
+    ],
+    "topics": [
+      "职业成长",
+      "文化保护"
+    ],
+    "tip": "还原为 If ... were 后检查语序，可用 available、more flexible 等形容词补足条件。"
+  },
+  {
+    "id": "cet6-solution-007",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "按需分配资源",
+    "template": "Priority should go to [优先对象], particularly where [紧迫条件].",
+    "template_zh": "应优先照顾[优先对象]，尤其是在[紧迫条件]的情况下。",
+    "en": "Priority should go to learners without reliable internet access, particularly where courses require frequent online participation.",
+    "highlights": [
+      "Priority should go to"
+    ],
+    "zh": "应优先照顾缺乏稳定网络的学习者，尤其是在课程要求频繁在线参与的情况下。",
+    "examples": [
+      {
+        "topic": "数字教育",
+        "en": "Priority should go to learners without reliable internet access, particularly where courses require frequent online participation.",
+        "zh": "应优先照顾缺乏稳定网络的学习者，尤其是在课程要求频繁在线参与的情况下。"
+      },
+      {
+        "topic": "城市环境",
+        "en": "Priority should go to neighbourhoods with few trees, particularly where residents face long periods of summer heat.",
+        "zh": "应优先照顾树木较少的街区，尤其是在居民面临夏季持续高温的情况下。"
+      }
+    ],
+    "topics": [
+      "数字教育",
+      "城市环境"
+    ],
+    "tip": "particularly where 后补可核实的条件，让“优先”有分配依据。"
+  },
+  {
+    "id": "cet6-solution-008",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "默认设置保留选择",
+    "template": "[机构] could make [有益选项] the default while allowing [使用者] to [自行选择].",
+    "template_zh": "[机构]可以将[有益选项]设为默认，同时允许[使用者][自行选择]。",
+    "en": "Retailers could make minimal packaging the default while allowing customers to request extra protection for fragile goods.",
+    "highlights": [
+      "could make",
+      "the default while allowing"
+    ],
+    "zh": "零售商可以默认使用简约包装，同时允许顾客为易碎品要求额外保护。",
+    "examples": [
+      {
+        "topic": "绿色消费",
+        "en": "Retailers could make minimal packaging the default while allowing customers to request extra protection for fragile goods.",
+        "zh": "零售商可以默认使用简约包装，同时允许顾客为易碎品要求额外保护。"
+      },
+      {
+        "topic": "数字生活",
+        "en": "Learning platforms could make quiet notification settings the default while allowing users to turn on alerts for deadlines.",
+        "zh": "学习平台可以默认关闭打扰性的通知，同时允许用户自行开启截止日期提醒。"
+      }
+    ],
+    "topics": [
+      "绿色消费",
+      "数字生活"
+    ],
+    "tip": "默认选项必须方便调整，while allowing 后交代选择权如何保留。"
+  },
+  {
+    "id": "cet6-solution-009",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "共同制定执行规则",
+    "template": "Those expected to [执行行为] should have a say in how [规则制定].",
+    "template_zh": "需要[执行行为]的人应有机会参与决定[规则制定]。",
+    "en": "Those expected to meet performance targets should have a say in how those targets are set.",
+    "highlights": [
+      "Those expected to",
+      "should have a say in"
+    ],
+    "zh": "需要完成绩效目标的人应有机会参与决定这些目标如何设定。",
+    "examples": [
+      {
+        "topic": "工作评价",
+        "en": "Those expected to meet performance targets should have a say in how those targets are set.",
+        "zh": "需要完成绩效目标的人应有机会参与决定这些目标如何设定。"
+      },
+      {
+        "topic": "文化保护",
+        "en": "Those expected to maintain a community archive should have a say in how sensitive stories are shared.",
+        "zh": "需要维护社区档案的人应有机会参与决定敏感故事如何分享。"
+      }
+    ],
+    "topics": [
+      "工作评价",
+      "文化保护"
+    ],
+    "tip": "those expected to 后说明谁要执行，how 从句用陈述语序说明他们能参与什么决定。"
+  },
+  {
+    "id": "cet6-solution-010",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "失效时的预案",
+    "template": "Should [相关主体] [意外变化], [责任方] should be ready to [补救行动].",
+    "template_zh": "一旦[相关主体][意外变化]，[责任方]就应准备好[补救行动]。",
+    "en": "Should the booking system fail, service centres should be ready to accept requests in person.",
+    "highlights": [
+      "Should",
+      "should be ready to"
+    ],
+    "zh": "一旦预约系统失灵，服务中心就应准备好受理现场申请。",
+    "examples": [
+      {
+        "topic": "公共服务",
+        "en": "Should the booking system fail, service centres should be ready to accept requests in person.",
+        "zh": "一旦预约系统失灵，服务中心就应准备好受理现场申请。"
+      },
+      {
+        "topic": "志愿行动",
+        "en": "Should too few volunteers sign up, organisers should be ready to reduce the scale of the event.",
+        "zh": "一旦报名的志愿者人数过少，组织者就应准备好缩小活动规模。"
+      }
+    ],
+    "topics": [
+      "公共服务",
+      "志愿行动"
+    ],
+    "tip": "条件分句的 Should 相当于 If ... should，后面的动词用原形，主句写备用措施。"
+  },
+  {
+    "id": "cet6-solution-011",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "按问题轻重调整措施",
+    "template": "Where [低风险情形], [轻量措施] may suffice; where [高风险情形], [更强措施] is needed.",
+    "template_zh": "在[低风险情形]下，[轻量措施]可能已经足够；在[高风险情形]下，则需要[更强措施]。",
+    "en": "Where an AI tool is used for brainstorming, a brief reminder about errors may suffice; where its advice affects access to a service, independent human review is needed.",
+    "highlights": [
+      "Where",
+      "may suffice"
+    ],
+    "zh": "用人工智能工具构思时，简要提醒它可能出错或许就够了；若其建议影响服务准入，则需要独立的人工复核。",
+    "examples": [
+      {
+        "topic": "人工智能",
+        "en": "Where an AI tool is used for brainstorming, a brief reminder about errors may suffice; where its advice affects access to a service, independent human review is needed.",
+        "zh": "用人工智能工具构思时，简要提醒它可能出错或许就够了；若其建议影响服务准入，则需要独立的人工复核。"
+      },
+      {
+        "topic": "学习支持",
+        "en": "Where a learner has missed one class, a short explanation may suffice; where the same difficulty keeps recurring, a more detailed assessment is needed.",
+        "zh": "学习者只缺一节课时，简短讲解或许就够了；若同一困难反复出现，则需要更细致的评估。"
+      }
+    ],
+    "topics": [
+      "人工智能",
+      "学习支持"
+    ],
+    "tip": "where 在这里表示“在……情况下”，按问题严重程度安排不同力度的措施。"
+  },
+  {
+    "id": "cet6-solution-012",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "把责任落实到人",
+    "template": "For each [已商定的目标], [执行机构] should specify who will [跟进行动] and by when.",
+    "template_zh": "针对每项[已商定的目标]，[执行机构]都应明确由谁在何时之前[跟进行动]。",
+    "en": "For each waste reduction target, the project team should specify who will measure progress and by when.",
+    "highlights": [
+      "For each",
+      "should specify who"
+    ],
+    "zh": "针对每项减废目标，项目组都应明确由谁在何时之前衡量进展。",
+    "examples": [
+      {
+        "topic": "环保项目",
+        "en": "For each waste reduction target, the project team should specify who will measure progress and by when.",
+        "zh": "针对每项减废目标，项目组都应明确由谁在何时之前衡量进展。"
+      },
+      {
+        "topic": "教育改革",
+        "en": "For each agreed change to the curriculum, the department should specify who will review its effect on students and by when.",
+        "zh": "针对每项已商定的课程调整，院系都应明确由谁在何时之前评估它对学生的影响。"
+      }
+    ],
+    "topics": [
+      "环保项目",
+      "教育改革"
+    ],
+    "tip": "who 和 by when 分别回答责任归属与截止时间，适合把倡议写成执行安排。"
+  },
+  {
+    "id": "cet6-solution-013",
+    "level": "CET6",
+    "category": "建议与对策",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "反馈决定后续投入",
+    "template": "[新增投入] should be tied to evidence that [目标效果], with room to [适时调整].",
+    "template_zh": "[新增投入]应以[目标效果]的证据为依据，同时预留[适时调整]的空间。",
+    "en": "Further funding for the course should be tied to evidence that graduates can use the skills at work, with room to redesign modules that prove less useful.",
+    "highlights": [
+      "should be tied to evidence that",
+      "with room to"
+    ],
+    "zh": "是否继续资助这门课程，应以毕业生能够在工作中运用所学技能的证据为依据，同时为重新设计实用性较弱的单元留出空间。",
+    "examples": [
+      {
+        "topic": "职业教育",
+        "en": "Further funding for the course should be tied to evidence that graduates can use the skills at work, with room to redesign modules that prove less useful.",
+        "zh": "是否继续资助这门课程，应以毕业生能够在工作中运用所学技能的证据为依据，同时为重新设计实用性较弱的单元留出空间。"
+      },
+      {
+        "topic": "城市交通",
+        "en": "Expansion of the bus service should be tied to evidence that the trial meets residents' travel needs, with room to adjust routes where demand is low.",
+        "zh": "是否扩大公交服务，应以试运行确实满足居民出行需求的证据为依据，同时留出调整低需求线路的空间。"
+      }
+    ],
+    "topics": [
+      "职业教育",
+      "城市交通"
+    ],
+    "tip": "that 从句说明需要什么证据，with room to 再提出效果不如预期时可做的调整。"
+  }
+]

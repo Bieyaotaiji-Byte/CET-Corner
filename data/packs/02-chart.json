@@ -1,0 +1,825 @@
+[
+  {
+    "id": "cet4-desc-001",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "区分增长来源",
+    "template": "If [甲组指标] rises while [乙组指标] stays flat, the increase is confined to [增长组别].",
+    "template_zh": "如果[甲组指标]上升，而[乙组指标]持平，那么增长只出现在[增长组别]。",
+    "en": "If weekday attendance rises while weekend attendance stays flat, the increase is confined to weekdays.",
+    "highlights": [
+      "rises while",
+      "the increase is confined to"
+    ],
+    "zh": "如果工作日参观人次上升，而周末参观人次持平，那么增长只出现在工作日。",
+    "examples": [
+      {
+        "topic": "公共文化",
+        "en": "If weekday attendance rises while weekend attendance stays flat, the increase is confined to weekdays.",
+        "zh": "如果工作日参观人次上升，而周末参观人次持平，那么增长只出现在工作日。"
+      },
+      {
+        "topic": "线上教育",
+        "en": "If online enrollment rises while on-site enrollment stays flat, the increase is confined to online courses.",
+        "zh": "如果线上课程报名人数上升，而面授课程报名人数持平，那么增长只出现在线上课程。"
+      }
+    ],
+    "topics": [
+      "公共文化",
+      "线上教育"
+    ],
+    "tip": "只有对比覆盖了全部组别，才能说增量集中在其中一组。"
+  },
+  {
+    "id": "cet4-desc-002",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "百分点变化",
+    "template": "If [比例指标] rose from [起始占比] to [最终占比], the increase would be [差值] percentage points.",
+    "template_zh": "假如[比例指标]从[起始占比]升至[最终占比]，增幅就是[差值]个百分点。",
+    "en": "If the share of trips made by bike rose from 20% to 35%, the increase would be 15 percentage points.",
+    "highlights": [
+      "the increase would be",
+      "percentage points"
+    ],
+    "zh": "假如骑行占出行总量的比例从20%升至35%，增幅就是15个百分点。",
+    "examples": [
+      {
+        "topic": "绿色出行",
+        "en": "If the share of trips made by bike rose from 20% to 35%, the increase would be 15 percentage points.",
+        "zh": "假如骑行占出行总量的比例从20%升至35%，增幅就是15个百分点。"
+      },
+      {
+        "topic": "职业规划",
+        "en": "If the proportion of graduates seeking further study rose from 32% to 40%, the increase would be 8 percentage points.",
+        "zh": "假如选择升学的毕业生比例从32%升至40%，增幅就是8个百分点。"
+      }
+    ],
+    "topics": [
+      "绿色出行",
+      "职业规划"
+    ],
+    "tip": "两个百分比直接相减得到百分点差；注意与相对增长率区分。"
+  },
+  {
+    "id": "cet4-desc-003",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "先区分统计单位",
+    "template": "Counting [统计单位甲] gives a different picture from counting [统计单位乙].",
+    "template_zh": "统计[统计单位甲]和统计[统计单位乙]呈现的是不同的情况。",
+    "en": "Counting library visitors gives a different picture from counting books borrowed.",
+    "highlights": [
+      "Counting",
+      "gives a different picture from counting"
+    ],
+    "zh": "统计图书馆访客人数和统计借出的书本数呈现的是不同的情况。",
+    "examples": [
+      {
+        "topic": "公共服务",
+        "en": "Counting library visitors gives a different picture from counting books borrowed.",
+        "zh": "统计图书馆访客人数和统计借出的书本数呈现的是不同的情况。"
+      },
+      {
+        "topic": "职业教育",
+        "en": "Counting training places offered gives a different picture from counting certificates awarded.",
+        "zh": "统计提供的培训名额和统计颁发的证书数呈现的是不同的情况。"
+      }
+    ],
+    "topics": [
+      "公共服务",
+      "职业教育"
+    ],
+    "tip": "用两个动名词短语对照统计口径，注意前一短语作单数主语。"
+  },
+  {
+    "id": "cet4-desc-004",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "由表面相似读出差别",
+    "template": "In [图示], [画面元素] may look alike even when [实际差别].",
+    "template_zh": "在[图示]中，即使[实际差别]，[画面元素]也可能看起来相似。",
+    "en": "In a diagram showing local libraries, two neighborhoods may look alike even when their libraries have very different opening hours.",
+    "highlights": [
+      "may look alike even when"
+    ],
+    "zh": "两个社区在公共图书馆分布图上可能看起来很相似，即使两地的图书馆开放时间相差很大。",
+    "examples": [
+      {
+        "topic": "地区资源",
+        "en": "In a diagram showing local libraries, two neighborhoods may look alike even when their libraries have very different opening hours.",
+        "zh": "两个社区在公共图书馆分布图上可能看起来很相似，即使两地的图书馆开放时间相差很大。"
+      },
+      {
+        "topic": "教育机会",
+        "en": "In a cartoon about school life, two desks may look alike even when only one pupil has access to a computer at home.",
+        "zh": "在一幅有关校园生活的漫画中，即使只有一名学生在家有电脑可用，两张课桌也可能看起来相似。"
+      }
+    ],
+    "topics": [
+      "地区资源",
+      "教育机会"
+    ],
+    "tip": "把画面上相似的元素与实际差别对应起来，避免把画面当成调查证据。"
+  },
+  {
+    "id": "cet4-desc-005",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "并列首位",
+    "template": "At [相同数值] apiece, [两个类别] tie for first place, ahead of [紧随其后的类别] at [次高数值].",
+    "template_zh": "[两个类别]各占[相同数值]，并列第一，排在占[次高数值]的[紧随其后的类别]之前。",
+    "en": "At 35% apiece, pay and job security tie for first place, ahead of flexible hours at 30%.",
+    "highlights": [
+      "tie for first place",
+      "ahead of"
+    ],
+    "zh": "薪酬和工作稳定性各占35%，并列第一，排在占30%的弹性工时之前。",
+    "examples": [
+      {
+        "topic": "职业选择",
+        "en": "At 35% apiece, pay and job security tie for first place, ahead of flexible hours at 30%.",
+        "zh": "薪酬和工作稳定性各占35%，并列第一，排在占30%的弹性工时之前。"
+      },
+      {
+        "topic": "文化活动",
+        "en": "At 40% apiece, concerts and exhibitions tie for first place, ahead of plays at 20%.",
+        "zh": "音乐会和展览各占40%，并列第一，排在占20%的戏剧之前。"
+      }
+    ],
+    "topics": [
+      "职业选择",
+      "文化活动"
+    ],
+    "tip": "apiece 表示“各自”。例中的比例为练习设定，写作时从题图读取并列最高值和紧随其后的数值。"
+  },
+  {
+    "id": "cet4-desc-006",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "先交代横纵轴",
+    "template": "The graph plots [纵轴指标] against [横轴变量], with values expressed in [纵轴单位].",
+    "template_zh": "图表展示了[纵轴指标]随[横轴变量]的变化，纵轴数值以[纵轴单位]表示。",
+    "en": "The graph plots electricity use against time of day, with values expressed in kilowatt-hours.",
+    "highlights": [
+      "plots",
+      "against",
+      "with values expressed in"
+    ],
+    "zh": "图表展示了一天中不同时段的用电量，纵轴数值以千瓦时表示。",
+    "examples": [
+      {
+        "topic": "能源使用",
+        "en": "The graph plots electricity use against time of day, with values expressed in kilowatt-hours.",
+        "zh": "图表展示了一天中不同时段的用电量，纵轴数值以千瓦时表示。"
+      },
+      {
+        "topic": "教育投入",
+        "en": "The graph plots average study time against age, with values expressed in hours per week.",
+        "zh": "图表展示了平均学习时间随年龄的变化，纵轴数值以每周多少小时表示。"
+      }
+    ],
+    "topics": [
+      "能源使用",
+      "教育投入"
+    ],
+    "tip": "plots Y against X 通常把 Y 写在纵轴、X 写在横轴，单位跟随被测指标。"
+  },
+  {
+    "id": "cet4-desc-007",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "基准倍数",
+    "template": "At [较高值] versus [较低值], [甲组指标] would be twice as high as [乙组指标].",
+    "template_zh": "若数值分别为[较高值]和[较低值]，[甲组指标]就是[乙组指标]的两倍。",
+    "en": "At 60% versus 30%, the training participation rate among full-time staff would be twice as high as the rate among part-time staff.",
+    "highlights": [
+      "would be twice as high as"
+    ],
+    "zh": "若数值分别为60%和30%，全职员工的培训参与率就是兼职员工参与率的两倍。",
+    "examples": [
+      {
+        "topic": "职业发展",
+        "en": "At 60% versus 30%, the training participation rate among full-time staff would be twice as high as the rate among part-time staff.",
+        "zh": "若数值分别为60%和30%，全职员工的培训参与率就是兼职员工参与率的两倍。"
+      },
+      {
+        "topic": "文化消费",
+        "en": "At four visits per year versus two, average museum attendance in one town would be twice as high as the average in the other.",
+        "zh": "若数值分别为每年四次和每年两次，一个城镇居民参观博物馆的人均次数就是另一城镇的两倍。"
+      }
+    ],
+    "topics": [
+      "职业发展",
+      "文化消费"
+    ],
+    "tip": "比较同类指标，别把 twice as high as 误写成高出两倍。"
+  },
+  {
+    "id": "cet4-desc-008",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "先变动后趋稳",
+    "template": "If [指标] levels off after [早期变化], the graph shows two distinct phases.",
+    "template_zh": "如果[指标]在[早期变化]后趋于平稳，图中就呈现出两个不同的阶段。",
+    "en": "If adoption of a new app levels off after a rapid rise, the graph shows two distinct phases.",
+    "highlights": [
+      "levels off after",
+      "shows two distinct phases"
+    ],
+    "zh": "如果新应用的使用率在快速上升后趋于平稳，图中就呈现出两个不同的阶段。",
+    "examples": [
+      {
+        "topic": "科技应用",
+        "en": "If adoption of a new app levels off after a rapid rise, the graph shows two distinct phases.",
+        "zh": "如果新应用的使用率在快速上升后趋于平稳，图中就呈现出两个不同的阶段。"
+      },
+      {
+        "topic": "公共交通",
+        "en": "If ridership levels off after an initial decline, the graph shows two distinct phases.",
+        "zh": "如果乘客人次在初期下降后趋于平稳，图中就呈现出两个不同的阶段。"
+      }
+    ],
+    "topics": [
+      "科技应用",
+      "公共交通"
+    ],
+    "tip": "level off 表示数值趋稳，不能用来描述开始下降的折线。"
+  },
+  {
+    "id": "cet4-desc-009",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "饼图合计占比",
+    "template": "Taken together, [两个类别] would account for [合计占比] of [总量] in this example.",
+    "template_zh": "在这个假设例子中，[两个类别]合起来会占[总量]的[合计占比]。",
+    "en": "Taken together, wind and solar power would account for half of electricity generation in this example.",
+    "highlights": [
+      "Taken together",
+      "would account for"
+    ],
+    "zh": "在这个假设例子中，风能与太阳能发电合起来会占总发电量的一半。",
+    "examples": [
+      {
+        "topic": "能源转型",
+        "en": "Taken together, wind and solar power would account for half of electricity generation in this example.",
+        "zh": "在这个假设例子中，风能与太阳能发电合起来会占总发电量的一半。"
+      },
+      {
+        "topic": "学生生活",
+        "en": "Taken together, rent and food would account for two thirds of a student's spending in this example.",
+        "zh": "在这个假设例子中，房租和伙食费合起来会占一名学生的总支出的三分之二。"
+      }
+    ],
+    "topics": [
+      "能源转型",
+      "学生生活"
+    ],
+    "tip": "合并扇区时核对分母相同、类别互不重叠；名词作主语，无需再加 they。"
+  },
+  {
+    "id": "cet4-desc-010",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "opening",
+    "score": 4,
+    "pattern_name": "画面前景与远景",
+    "template": "In the foreground, [前景场面], while in the background [背景场面].",
+    "template_zh": "画面前景中，[前景场面]，背景中则是[背景场面]。",
+    "en": "In the foreground, a shopper unwraps a small gift, while in the background a pile of discarded packaging grows.",
+    "highlights": [
+      "In the foreground",
+      "in the background"
+    ],
+    "zh": "画面前景中，一位顾客正在拆一份小礼物，背景中则是一堆丢弃的包装越来越高。",
+    "examples": [
+      {
+        "topic": "环保生活",
+        "en": "In the foreground, a shopper unwraps a small gift, while in the background a pile of discarded packaging grows.",
+        "zh": "画面前景中，一位顾客正在拆一份小礼物，背景中则是一堆丢弃的包装越来越高。"
+      },
+      {
+        "topic": "文化传承",
+        "en": "In the foreground, a young performer takes a bow, while in the background an older musician puts away the instrument they shared.",
+        "zh": "画面前景中，一位年轻表演者鞠躬致意，背景中则是一位年长乐手收起了两人共用的乐器。"
+      }
+    ],
+    "topics": [
+      "环保生活",
+      "文化传承"
+    ],
+    "tip": "foreground 和 background 都配介词 in；先写画面再解释寓意。"
+  },
+  {
+    "id": "cet4-desc-011",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "opening",
+    "score": 4,
+    "pattern_name": "引用题字读图",
+    "template": "The caption draws attention to [核心概念], an idea illustrated by [画面细节].",
+    "template_zh": "题字点出[核心概念]这一主题，画中的[画面细节]正好呼应了它。",
+    "en": "The caption draws attention to cooperation, an idea illustrated by several hands holding up the same ladder.",
+    "highlights": [
+      "The caption draws attention to"
+    ],
+    "zh": "题字点出合作这一主题，画中几只手共同扶住同一把梯子，正好呼应了它。",
+    "examples": [
+      {
+        "topic": "团队合作",
+        "en": "The caption draws attention to cooperation, an idea illustrated by several hands holding up the same ladder.",
+        "zh": "题字点出合作这一主题，画中几只手共同扶住同一把梯子，正好呼应了它。"
+      },
+      {
+        "topic": "数字生活",
+        "en": "The caption draws attention to distraction, an idea illustrated by a family looking at separate screens around one table.",
+        "zh": "题字点出分心这一主题，画中一家人同坐一桌却各看各的屏幕，正好呼应了它。"
+      }
+    ],
+    "topics": [
+      "团队合作",
+      "数字生活"
+    ],
+    "tip": "后半句用画面细节检验题字的含义，所写线索要能在图中找到。"
+  },
+  {
+    "id": "cet4-desc-012",
+    "level": "CET4",
+    "category": "图画图表",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "排名中间位置",
+    "template": "In this comparison, [中间组] falls between [较高组] and [较低组] in terms of [指标].",
+    "template_zh": "在这项比较中，就[指标]而言，[中间组]介于[较高组]和[较低组]之间。",
+    "en": "In this comparison, radio falls between social media and print newspapers in terms of audience size.",
+    "highlights": [
+      "falls between",
+      "in terms of"
+    ],
+    "zh": "在这项比较中，就受众规模而言，广播介于社交媒体和纸质报纸之间。",
+    "examples": [
+      {
+        "topic": "信息渠道",
+        "en": "In this comparison, radio falls between social media and print newspapers in terms of audience size.",
+        "zh": "在这项比较中，就受众规模而言，广播介于社交媒体和纸质报纸之间。"
+      },
+      {
+        "topic": "出行方式",
+        "en": "In this comparison, cycling falls between taking the bus and walking in terms of average distance per trip.",
+        "zh": "在这项比较中，就单次出行的平均距离而言，骑行介于乘公交车和步行之间。"
+      }
+    ],
+    "topics": [
+      "信息渠道",
+      "出行方式"
+    ],
+    "tip": "between 后列出一高一低的组别，再交代排名依据。"
+  },
+  {
+    "id": "cet6-desc-001",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "区分总量与覆盖面",
+    "template": "An increase in [总量指标] need not imply [覆盖面扩大], since [可重复计数原因].",
+    "template_zh": "[总量指标]上升未必意味着[覆盖面扩大]，因为[可重复计数原因]。",
+    "en": "An increase in total book loans need not imply a larger readership, since the same readers may borrow more books.",
+    "highlights": [
+      "need not imply"
+    ],
+    "zh": "借书总量上升未必意味着读者群扩大，因为同一批读者可能借了更多书。",
+    "examples": [
+      {
+        "topic": "文化阅读",
+        "en": "An increase in total book loans need not imply a larger readership, since the same readers may borrow more books.",
+        "zh": "借书总量上升未必意味着读者群扩大，因为同一批读者可能借了更多书。"
+      },
+      {
+        "topic": "在线学习",
+        "en": "An increase in course registrations need not imply a broader student base, since one learner can register for several courses.",
+        "zh": "课程报名总人次上升未必意味着学生群体扩大，因为一名学习者可以报名多门课程。"
+      }
+    ],
+    "topics": [
+      "文化阅读",
+      "在线学习"
+    ],
+    "tip": "since 后解释为何两种指标未必同步；用 need not 保留合理的不确定性。"
+  },
+  {
+    "id": "cet6-desc-002",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "虚拟倒装提示汇总损失",
+    "template": "Were the figures for [分组] to be combined, [局部特点] could disappear from view.",
+    "template_zh": "如果把[分组]的数据合并，[局部特点]就可能难以察觉。",
+    "en": "Were the figures for new and experienced employees to be combined, a sharp rise in turnover among new recruits could disappear from view.",
+    "highlights": [
+      "Were the figures for",
+      "to be combined",
+      "could disappear from view"
+    ],
+    "zh": "如果把新员工与资深员工的数据合并，新员工离职率的急剧上升就可能难以察觉。",
+    "examples": [
+      {
+        "topic": "职场发展",
+        "en": "Were the figures for new and experienced employees to be combined, a sharp rise in turnover among new recruits could disappear from view.",
+        "zh": "如果把新员工与资深员工的数据合并，新员工离职率的急剧上升就可能难以察觉。"
+      },
+      {
+        "topic": "环保监测",
+        "en": "Were the figures for winter and summer to be combined, a winter peak in electricity use could disappear from view.",
+        "zh": "如果把冬夏两季的数据合并，冬季用电高峰就可能难以察觉。"
+      }
+    ],
+    "topics": [
+      "职场发展",
+      "环保监测"
+    ],
+    "tip": "Were 提到句首相当于 If the figures were to；could 表示可能被掩盖。"
+  },
+  {
+    "id": "cet6-desc-003",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "指出样本边界",
+    "template": "A survey limited to [受访群体] tells us little about [未覆盖的问题].",
+    "template_zh": "一项仅面向[受访群体]的调查，很难说明[未覆盖的问题]。",
+    "en": "A survey limited to users of digital banking tells us little about why some customers still rely on branches.",
+    "highlights": [
+      "A survey limited to",
+      "tells us little about"
+    ],
+    "zh": "一项仅面向数字银行用户的调查，很难说明为何有些客户仍依赖营业网点。",
+    "examples": [
+      {
+        "topic": "科技服务",
+        "en": "A survey limited to users of digital banking tells us little about why some customers still rely on branches.",
+        "zh": "一项仅面向数字银行用户的调查，很难说明为何有些客户仍依赖营业网点。"
+      },
+      {
+        "topic": "志愿服务",
+        "en": "A survey limited to active volunteers tells us little about what prevents other residents from joining.",
+        "zh": "一项仅面向在岗志愿者的调查，很难说明是什么阻碍其他居民参与。"
+      }
+    ],
+    "topics": [
+      "科技服务",
+      "志愿服务"
+    ],
+    "tip": "前一槽写样本纳入的人群，后一槽明确哪些问题超出了它的回答范围。"
+  },
+  {
+    "id": "cet6-desc-004",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "中位数与两端",
+    "template": "A stable median can mask [分布变化] if [两端发生的变化].",
+    "template_zh": "如果[两端发生的变化]，稳定的中位数就可能掩盖[分布变化]。",
+    "en": "A stable median can mask growing pay inequality if the lowest wages fall while the highest salaries rise.",
+    "highlights": [
+      "A stable median can mask"
+    ],
+    "zh": "如果最低工资下降、最高工资上升，稳定的工资中位数就可能掩盖薪酬差距扩大。",
+    "examples": [
+      {
+        "topic": "工作收入",
+        "en": "A stable median can mask growing pay inequality if the lowest wages fall while the highest salaries rise.",
+        "zh": "如果最低工资下降、最高工资上升，稳定的工资中位数就可能掩盖薪酬差距扩大。"
+      },
+      {
+        "topic": "教育评价",
+        "en": "A stable median can mask a narrowing gap in exam scores if the lowest scores rise while the highest scores fall.",
+        "zh": "如果最低分上升、最高分下降，稳定的分数中位数就可能掩盖分数差距缩小。"
+      }
+    ],
+    "topics": [
+      "工作收入",
+      "教育评价"
+    ],
+    "tip": "median 指中位数。要说明差距扩大或缩小，还要能在图中找到分布两端的数值。"
+  },
+  {
+    "id": "cet6-desc-005",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "补充规模作参照",
+    "template": "Set against [可用资源], [需求指标] gives a clearer sense of [供需问题].",
+    "template_zh": "把[需求指标]与[可用资源]对照，更能看清[供需问题]。",
+    "en": "Set against the number of training places, the length of the waiting list gives a clearer sense of unmet demand among employees.",
+    "highlights": [
+      "Set against",
+      "gives a clearer sense of"
+    ],
+    "zh": "把候补名单长度与可用培训名额数对照，更能看清员工中未得到满足的培训需求。",
+    "examples": [
+      {
+        "topic": "职业培训",
+        "en": "Set against the number of training places, the length of the waiting list gives a clearer sense of unmet demand among employees.",
+        "zh": "把候补名单长度与可用培训名额数对照，更能看清员工中未得到满足的培训需求。"
+      },
+      {
+        "topic": "城市交通",
+        "en": "Set against the number of buses in service, peak-hour passenger volume gives a clearer sense of the pressure on the network.",
+        "zh": "把高峰客流量与运营中的公交车数量对照，更能看清公交网络面临的压力。"
+      }
+    ],
+    "topics": [
+      "职业培训",
+      "城市交通"
+    ],
+    "tip": "set against 表示与……对照；两项数据应对应同一时间和范围。"
+  },
+  {
+    "id": "cet6-desc-006",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "区分范围与出现频率",
+    "template": "If [指标] ranged from [下限] to [上限], the range alone would tell us little about how often either extreme was reached.",
+    "template_zh": "若[指标]的范围是[下限]至[上限]，仅凭这个范围很难判断触及两端数值的频率。",
+    "en": "If weekly attendance ranged from 70% to 80%, the range alone would tell us little about how often either extreme was reached.",
+    "highlights": [
+      "ranged from",
+      "the range alone would tell us little about"
+    ],
+    "zh": "若每周出勤率介于70%与80%之间，仅凭这个范围很难判断有多少周恰好达到最低值或最高值。",
+    "examples": [
+      {
+        "topic": "教育参与",
+        "en": "If weekly attendance ranged from 70% to 80%, the range alone would tell us little about how often either extreme was reached.",
+        "zh": "若每周出勤率介于70%与80%之间，仅凭这个范围很难判断有多少周恰好达到最低值或最高值。"
+      },
+      {
+        "topic": "生态保护",
+        "en": "If daily water use ranged from 90 liters per person to 110 liters per person, the range alone would tell us little about how often either extreme was reached.",
+        "zh": "若人均日用水量在90升至110升之间，仅凭这个范围很难判断有多少天恰好达到最低值或最高值。"
+      }
+    ],
+    "topics": [
+      "教育参与",
+      "生态保护"
+    ],
+    "tip": "range 报告观测中的最小值和最大值。判断触及端点的次数，还需查看每期读数。"
+  },
+  {
+    "id": "cet6-desc-007",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "折线交叉解读",
+    "template": "The line for [追赶类别] overtakes that for [原领先类别] in [时间区间], marking a reversal in their ranking.",
+    "template_zh": "[追赶类别]的折线在[时间区间]超过[原领先类别]的折线，表明两者排名发生逆转。",
+    "en": "The line for digital subscriptions overtakes that for print subscriptions in the final quarter shown, marking a reversal in their ranking.",
+    "highlights": [
+      "marking a reversal in their ranking"
+    ],
+    "zh": "数字版订阅的折线在图中的最后一个季度超过印刷版订阅的折线，表明两者排名发生逆转。",
+    "examples": [
+      {
+        "topic": "信息传播",
+        "en": "The line for digital subscriptions overtakes that for print subscriptions in the final quarter shown, marking a reversal in their ranking.",
+        "zh": "数字版订阅的折线在图中的最后一个季度超过印刷版订阅的折线，表明两者排名发生逆转。"
+      },
+      {
+        "topic": "绿色交通",
+        "en": "The line for rail travel overtakes that for air travel in the second half of the period, marking a reversal in their ranking.",
+        "zh": "铁路出行的折线在图示时期的后半段超过航空出行的折线，表明两者排名发生逆转。"
+      }
+    ],
+    "topics": [
+      "信息传播",
+      "绿色交通"
+    ],
+    "tip": "交叉要伴随次序变化；只接触而不超过不能写 overtakes。"
+  },
+  {
+    "id": "cet6-desc-008",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "从同向变化辨因果",
+    "template": "Although [指标甲] and [指标乙] move together, the chart alone cannot show whether one influences the other.",
+    "template_zh": "尽管[指标甲]和[指标乙]同向变化，单凭图表无法判断其中一项是否影响另一项。",
+    "en": "Although time spent reading and vocabulary scores move together, the chart alone cannot show whether one influences the other.",
+    "highlights": [
+      "move together",
+      "the chart alone cannot show whether"
+    ],
+    "zh": "尽管阅读时长和词汇成绩同向变化，单凭图表无法判断其中一项是否影响另一项。",
+    "examples": [
+      {
+        "topic": "阅读习惯",
+        "en": "Although time spent reading and vocabulary scores move together, the chart alone cannot show whether one influences the other.",
+        "zh": "尽管阅读时长和词汇成绩同向变化，单凭图表无法判断其中一项是否影响另一项。"
+      },
+      {
+        "topic": "城市环境",
+        "en": "Although park use and neighborhood satisfaction move together, the chart alone cannot show whether one influences the other.",
+        "zh": "尽管公园使用量和居民对社区的满意度同向变化，单凭图表无法判断其中一项是否影响另一项。"
+      }
+    ],
+    "topics": [
+      "阅读习惯",
+      "城市环境"
+    ],
+    "tip": "看到同向变化可以写关联；若图里没有因果证据，句子应停留在观察层面。"
+  },
+  {
+    "id": "cet6-desc-009",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "刻度放大差距",
+    "template": "A vertical axis starting at [非零刻度] can make the gap between [比较对象] appear larger than it is.",
+    "template_zh": "从[非零刻度]起算的纵轴，可能让[比较对象]之间的差距显得比实际更大。",
+    "en": "A vertical axis starting at 80% can make the gap between two graduation rates appear larger than it is.",
+    "highlights": [
+      "can make the gap between",
+      "appear larger than it is"
+    ],
+    "zh": "从80%起算的纵轴，可能让两个毕业率之间的差距显得比实际更大。",
+    "examples": [
+      {
+        "topic": "教育统计",
+        "en": "A vertical axis starting at 80% can make the gap between two graduation rates appear larger than it is.",
+        "zh": "从80%起算的纵轴，可能让两个毕业率之间的差距显得比实际更大。"
+      },
+      {
+        "topic": "资源使用",
+        "en": "A vertical axis starting at 90 liters can make the gap between two towns’ average daily water use per person appear larger than it is.",
+        "zh": "从90升起算的纵轴，可能让两个城镇人均日用水量之间的差距显得比实际更大。"
+      }
+    ],
+    "topics": [
+      "教育统计",
+      "资源使用"
+    ],
+    "tip": "先看纵轴起点；写作时可接一句报出真实数值差，以免只作视觉判断。"
+  },
+  {
+    "id": "cet6-desc-010",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "opening",
+    "score": 5,
+    "pattern_name": "漫画并置解读",
+    "template": "By placing [画面甲] and [画面乙] side by side, the cartoon invites us to question [常见假设].",
+    "template_zh": "漫画将[画面甲]与[画面乙]并置，引导我们反思[常见假设]。",
+    "en": "By placing a crowded chat room and an empty dinner table side by side, the cartoon invites us to question whether constant contact brings people closer.",
+    "highlights": [
+      "By placing",
+      "side by side",
+      "the cartoon invites us to question"
+    ],
+    "zh": "漫画将热闹的聊天室与空荡的餐桌并置，引导我们反思持续保持联系是否真的让人更亲近。",
+    "examples": [
+      {
+        "topic": "技术与沟通",
+        "en": "By placing a crowded chat room and an empty dinner table side by side, the cartoon invites us to question whether constant contact brings people closer.",
+        "zh": "漫画将热闹的聊天室与空荡的餐桌并置，引导我们反思持续保持联系是否真的让人更亲近。"
+      },
+      {
+        "topic": "绿色消费",
+        "en": "By placing a shopping bag labeled green and a full rubbish bin side by side, the cartoon invites us to question whether a label alone makes a purchase sustainable.",
+        "zh": "漫画将标着环保字样的购物袋与装满的垃圾桶并置，引导我们反思单凭标签是否就能让一次消费变得可持续。"
+      }
+    ],
+    "topics": [
+      "技术与沟通",
+      "绿色消费"
+    ],
+    "tip": "两幅画面应有能说清的共同点与反差，question 后接具体假设。"
+  },
+  {
+    "id": "cet6-desc-011",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "opening",
+    "score": 5,
+    "pattern_name": "夸张手法与寓意",
+    "template": "The exaggerated size of [夸张元素] turns [平常场面] into a comment on [社会议题].",
+    "template_zh": "漫画刻意放大[夸张元素]，借[平常场面]来评论[社会议题]。",
+    "en": "The exaggerated size of the phone turns a familiar family scene into a comment on the hold screens have on our attention.",
+    "highlights": [
+      "The exaggerated size of",
+      "turns",
+      "into a comment on"
+    ],
+    "zh": "漫画刻意放大手机，借熟悉的家庭场景来评论屏幕如何占据我们的注意力。",
+    "examples": [
+      {
+        "topic": "数字生活",
+        "en": "The exaggerated size of the phone turns a familiar family scene into a comment on the hold screens have on our attention.",
+        "zh": "漫画刻意放大手机，借熟悉的家庭场景来评论屏幕如何占据我们的注意力。"
+      },
+      {
+        "topic": "考试压力",
+        "en": "The exaggerated size of the exam paper turns a classroom scene into a comment on the weight placed on a single test.",
+        "zh": "漫画刻意放大试卷，借普通的课堂场景来评论人们给一次考试赋予了多大的分量。"
+      }
+    ],
+    "topics": [
+      "数字生活",
+      "考试压力"
+    ],
+    "tip": "指出哪一处比例刻意失真，再把解释限定在画面能支持的主题。"
+  },
+  {
+    "id": "cet6-desc-012",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "从图例识别预测值",
+    "template": "The dashed line represents [预测指标], so its endpoint should be read as [有条件的估计].",
+    "template_zh": "虚线代表[预测指标]，因此它的终点应理解为[有条件的估计]。",
+    "en": "The dashed line represents projected electricity demand, so its endpoint should be read as an estimate based on current consumption patterns.",
+    "highlights": [
+      "The dashed line represents",
+      "so its endpoint should be read as"
+    ],
+    "zh": "虚线代表预计用电需求，因此它的终点应理解为基于当前消费模式的估计。",
+    "examples": [
+      {
+        "topic": "能源需求",
+        "en": "The dashed line represents projected electricity demand, so its endpoint should be read as an estimate based on current consumption patterns.",
+        "zh": "虚线代表预计用电需求，因此它的终点应理解为基于当前消费模式的估计。"
+      },
+      {
+        "topic": "高等教育",
+        "en": "The dashed line represents projected enrollment, so its endpoint should be read as a forecast that depends on future applications.",
+        "zh": "虚线代表预计入学人数，因此它的终点应理解为取决于未来申请情况的预测。"
+      }
+    ],
+    "topics": [
+      "能源需求",
+      "高等教育"
+    ],
+    "tip": "先从图例核实线型，再用 projection 或 estimate 明确预测性质。"
+  },
+  {
+    "id": "cet6-desc-013",
+    "level": "CET6",
+    "category": "图画图表",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "分母变化辨析",
+    "template": "[类别] can fall as a share of [总体] even when its total rises.",
+    "template_zh": "即使[类别]的总量上升，它在[总体]中所占的比例仍有可能下降。",
+    "en": "Manufacturing employment can fall as a share of all jobs even when its total rises.",
+    "highlights": [
+      "can fall as a share of",
+      "even when its total rises"
+    ],
+    "zh": "即使制造业就业岗位的总量上升，它在全部岗位中所占的比例仍有可能下降。",
+    "examples": [
+      {
+        "topic": "职业结构",
+        "en": "Manufacturing employment can fall as a share of all jobs even when its total rises.",
+        "zh": "即使制造业就业岗位的总量上升，它在全部岗位中所占的比例仍有可能下降。"
+      },
+      {
+        "topic": "文化消费",
+        "en": "Spending on print books can fall as a share of household spending on culture even when its total rises.",
+        "zh": "即使纸质书支出的总量上升，它在家庭文化支出中所占的比例仍有可能下降。"
+      }
+    ],
+    "topics": [
+      "职业结构",
+      "文化消费"
+    ],
+    "tip": "先确认是同一群体的占比和绝对数量，再说明分母为什么可能增长更快。"
+  }
+]

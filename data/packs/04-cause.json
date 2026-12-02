@@ -1,0 +1,830 @@
+[
+  {
+    "id": "cet4-cause-001",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "单一障碍解释错失",
+    "template": "[群体] may miss out on [机会] simply because [直接障碍].",
+    "template_zh": "[群体]可能仅仅因为[直接障碍]就错过[机会]。",
+    "en": "Talented students may miss out on scholarships simply because they never receive clear application instructions.",
+    "highlights": [
+      "may miss out on",
+      "simply because"
+    ],
+    "zh": "有才华的学生可能仅仅因为没有收到清晰的申请说明就错过奖学金。",
+    "examples": [
+      {
+        "topic": "教育公平",
+        "en": "Talented students may miss out on scholarships simply because they never receive clear application instructions.",
+        "zh": "有才华的学生可能仅仅因为没有收到清晰的申请说明就错过奖学金。"
+      },
+      {
+        "topic": "文化参与",
+        "en": "Working parents may miss out on local cultural events simply because most activities take place during working hours.",
+        "zh": "有工作的家长可能仅仅因为大多数活动在工作时间举行就错过本地文化活动。"
+      }
+    ],
+    "topics": [
+      "教育公平",
+      "文化参与"
+    ],
+    "tip": "because 后写一个明确障碍，may 表示这种结果只在部分情况下发生。"
+  },
+  {
+    "id": "cet4-cause-002",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "降低行动门槛",
+    "template": "[便利措施] makes it easier for [人群] to [目标行动].",
+    "template_zh": "[便利措施]让[人群]更容易[目标行动]。",
+    "en": "Placing recycling bins near building entrances makes it easier for residents to sort their waste.",
+    "highlights": [
+      "makes it easier for"
+    ],
+    "zh": "把分类回收箱放在楼宇入口附近让居民更容易分类投放垃圾。",
+    "examples": [
+      {
+        "topic": "绿色生活",
+        "en": "Placing recycling bins near building entrances makes it easier for residents to sort their waste.",
+        "zh": "把分类回收箱放在楼宇入口附近让居民更容易分类投放垃圾。"
+      },
+      {
+        "topic": "职场发展",
+        "en": "Publishing the criteria for promotion makes it easier for employees to plan their training.",
+        "zh": "公布晋升标准让员工更容易规划自己的培训。"
+      }
+    ],
+    "topics": [
+      "绿色生活",
+      "职场发展"
+    ],
+    "tip": "动名词短语作主语时用 makes，说明哪项具体安排降低了行动成本。"
+  },
+  {
+    "id": "cet4-cause-003",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "条件缺失妨碍行动",
+    "template": "Without a clear [必要条件], even [有利群体] may struggle to [目标行动].",
+    "template_zh": "如果没有清晰的[必要条件]，即使是[有利群体]也可能很难[目标行动]。",
+    "en": "Without a clear study plan, even highly motivated learners may struggle to make steady progress.",
+    "highlights": [
+      "Without a clear",
+      "even",
+      "may struggle to"
+    ],
+    "zh": "如果没有清晰的学习计划，即使是学习动力很强的人也可能很难取得稳定进步。",
+    "examples": [
+      {
+        "topic": "自主学习",
+        "en": "Without a clear study plan, even highly motivated learners may struggle to make steady progress.",
+        "zh": "如果没有清晰的学习计划，即使是学习动力很强的人也可能很难取得稳定进步。"
+      },
+      {
+        "topic": "社会参与",
+        "en": "Without a clear description of the role, even experienced volunteers may struggle to decide where to offer help.",
+        "zh": "如果没有清晰的岗位说明，即使是有经验的志愿者也可能很难决定去哪里帮忙。"
+      }
+    ],
+    "topics": [
+      "自主学习",
+      "社会参与"
+    ],
+    "tip": "even 后写本来有意愿或能力的人，这样更能突出外部条件的作用。"
+  },
+  {
+    "id": "cet4-cause-004",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "事先知情促进参与",
+    "template": "[人群] are more likely to [尝试行动] if they know in advance [关键信息].",
+    "template_zh": "如果事先知道[关键信息]，[人群]就更有可能[尝试行动]。",
+    "en": "Employees are more likely to sign up for training if they know in advance how much time it will take.",
+    "highlights": [
+      "are more likely to",
+      "if they know in advance"
+    ],
+    "zh": "如果事先知道培训要用多长时间，员工就更有可能报名参加培训。",
+    "examples": [
+      {
+        "topic": "职业培训",
+        "en": "Employees are more likely to sign up for training if they know in advance how much time it will take.",
+        "zh": "如果事先知道培训要用多长时间，员工就更有可能报名参加培训。"
+      },
+      {
+        "topic": "绿色消费",
+        "en": "Shoppers are more likely to choose a repaired product if they know in advance what the warranty covers.",
+        "zh": "如果事先知道保修涵盖哪些情况，购物者就更有可能选择维修过的商品。"
+      }
+    ],
+    "topics": [
+      "职业培训",
+      "绿色消费"
+    ],
+    "tip": "know 后使用陈述语序；选择确实可以事先了解的信息。"
+  },
+  {
+    "id": "cet4-cause-005",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "点出一个具体原因",
+    "template": "One reason [现象] is that [具体原因].",
+    "template_zh": "[现象]的一个原因是，[具体原因]。",
+    "en": "One reason a reading group loses members is that newcomers have no say in the choice of books.",
+    "highlights": [
+      "One reason",
+      "is that"
+    ],
+    "zh": "读书小组成员流失的一个原因是，新成员对书目选择没有发言权。",
+    "examples": [
+      {
+        "topic": "阅读习惯",
+        "en": "One reason a reading group loses members is that newcomers have no say in the choice of books.",
+        "zh": "读书小组成员流失的一个原因是，新成员对书目选择没有发言权。"
+      },
+      {
+        "topic": "职场交流",
+        "en": "One reason staff hesitate to report problems is that they are unsure who will see their comments.",
+        "zh": "员工不愿报告问题的一个原因是，他们不清楚谁会看到自己的意见。"
+      }
+    ],
+    "topics": [
+      "阅读习惯",
+      "职场交流"
+    ],
+    "tip": "reason 已经表示原因，后接 is that，把解释写成完整从句。"
+  },
+  {
+    "id": "cet4-cause-006",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "并列两项吸引因素",
+    "template": "[群体] are drawn to [选择] partly by [诱因甲] and partly by [诱因乙].",
+    "template_zh": "[群体]之所以被[选择]吸引，部分是因为[诱因甲]，部分是因为[诱因乙]。",
+    "en": "Graduates are drawn to smaller cities partly by lower rents and partly by the chance to live near family.",
+    "highlights": [
+      "are drawn to",
+      "partly by",
+      "and partly by"
+    ],
+    "zh": "毕业生之所以被中小城市吸引，部分是因为更低的房租，部分是因为离家人近的机会。",
+    "examples": [
+      {
+        "topic": "就业选择",
+        "en": "Graduates are drawn to smaller cities partly by lower rents and partly by the chance to live near family.",
+        "zh": "毕业生之所以被中小城市吸引，部分是因为更低的房租，部分是因为离家人近的机会。"
+      },
+      {
+        "topic": "学习方式",
+        "en": "Adult learners are drawn to online courses partly by flexible schedules and partly by access to specialist teachers.",
+        "zh": "成年学习者之所以被在线课程吸引，部分是因为灵活的安排，部分是因为接触专业教师的机会。"
+      }
+    ],
+    "topics": [
+      "就业选择",
+      "学习方式"
+    ],
+    "tip": "by 后分别安排两个性质不同的吸引因素，避免换词重复同一理由。"
+  },
+  {
+    "id": "cet4-cause-007",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "从障碍反推行为",
+    "template": "Faced with [现实约束], [群体] may choose to [应对行为].",
+    "template_zh": "面对[现实约束]，[群体]可能会选择[应对行为]。",
+    "en": "Faced with uncertain job prospects, graduates may choose to develop skills that apply across industries.",
+    "highlights": [
+      "Faced with",
+      "may choose to"
+    ],
+    "zh": "面对不明朗的就业前景，毕业生可能会选择培养能够跨行业运用的技能。",
+    "examples": [
+      {
+        "topic": "职业规划",
+        "en": "Faced with uncertain job prospects, graduates may choose to develop skills that apply across industries.",
+        "zh": "面对不明朗的就业前景，毕业生可能会选择培养能够跨行业运用的技能。"
+      },
+      {
+        "topic": "文化参与",
+        "en": "Faced with rising venue costs, local musicians may choose to share performance spaces.",
+        "zh": "面对不断上涨的场地费，当地音乐人可能会选择共用演出场地。"
+      }
+    ],
+    "topics": [
+      "职业规划",
+      "文化参与"
+    ],
+    "tip": "过去分词短语所指的人要与主句主语一致；后半句写应对行为。"
+  },
+  {
+    "id": "cet4-cause-008",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "由习惯解释延续",
+    "template": "Once [既有做法] becomes a habit, changing [相关行为] takes extra effort.",
+    "template_zh": "一旦[既有做法]成为习惯，要改变[相关行为]就得付出额外努力。",
+    "en": "Once checking a single news feed becomes a habit, changing the way one finds information takes extra effort.",
+    "highlights": [
+      "Once",
+      "becomes a habit",
+      "takes extra effort"
+    ],
+    "zh": "一旦只看一个新闻信息流成为习惯，要改变获取信息的方式就得付出额外努力。",
+    "examples": [
+      {
+        "topic": "信息获取",
+        "en": "Once checking a single news feed becomes a habit, changing the way one finds information takes extra effort.",
+        "zh": "一旦只看一个新闻信息流成为习惯，要改变获取信息的方式就得付出额外努力。"
+      },
+      {
+        "topic": "绿色生活",
+        "en": "Once driving for short trips becomes a habit, changing one's choice of transport takes extra effort.",
+        "zh": "一旦短途也开车成为习惯，要改变出行方式就得付出额外努力。"
+      }
+    ],
+    "topics": [
+      "信息获取",
+      "绿色生活"
+    ],
+    "tip": "changing 后接需要改变的做法，解释为什么已有行为可能延续。"
+  },
+  {
+    "id": "cet4-cause-009",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "点明机会成本",
+    "template": "Time spent [优先活动] leaves less time for [被挤占的活动].",
+    "template_zh": "花在[优先活动]上的时间越多，留给[被挤占的活动]的时间就越少。",
+    "en": "Time spent preparing for repeated tests leaves less time for independent reading.",
+    "highlights": [
+      "leaves less time for"
+    ],
+    "zh": "花在反复准备考试上的时间越多，留给自主阅读的时间就越少。",
+    "examples": [
+      {
+        "topic": "教育成长",
+        "en": "Time spent preparing for repeated tests leaves less time for independent reading.",
+        "zh": "花在反复准备考试上的时间越多，留给自主阅读的时间就越少。"
+      },
+      {
+        "topic": "职场生活",
+        "en": "Time spent traveling between home and work leaves less time for learning new skills.",
+        "zh": "花在通勤上的时间越多，留给学习新技能的时间就越少。"
+      }
+    ],
+    "topics": [
+      "教育成长",
+      "职场生活"
+    ],
+    "tip": "不要笼统写 busy，把时间花在哪里、挤掉了什么都交代清楚。"
+  },
+  {
+    "id": "cet4-cause-010",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "观察同伴带动模仿",
+    "template": "[同伴示范] can encourage others to [行动] by showing them [可借鉴的信息].",
+    "template_zh": "[同伴示范]能让其他人看到[可借鉴的信息]，从而鼓励他们[行动]。",
+    "en": "Seeing neighbors repair old furniture can encourage others to try repairs themselves by showing them what can be saved with simple tools.",
+    "highlights": [
+      "can encourage others to",
+      "by showing them"
+    ],
+    "zh": "看到邻居修旧家具，人们便知道简单的工具能修好哪些东西，也更愿意自己动手。",
+    "examples": [
+      {
+        "topic": "环保生活",
+        "en": "Seeing neighbors repair old furniture can encourage others to try repairs themselves by showing them what can be saved with simple tools.",
+        "zh": "看到邻居修旧家具，人们便知道简单的工具能修好哪些东西，也更愿意自己动手。"
+      },
+      {
+        "topic": "教育成长",
+        "en": "Watching classmates revise a draft can encourage others to seek feedback by showing them how criticism can improve an argument.",
+        "zh": "观察同学修改初稿，其他学习者能看到批评意见如何帮助完善论证，于是也更愿意主动寻求反馈。"
+      }
+    ],
+    "topics": [
+      "环保生活",
+      "教育成长"
+    ],
+    "tip": "用观察得到的具体信息解释示范如何发挥作用。"
+  },
+  {
+    "id": "cet4-cause-011",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "解释默认选择",
+    "template": "[人群] tend to stick with [原有选择] when switching requires [转换成本].",
+    "template_zh": "当改换选择需要[转换成本]时，[人群]往往会继续采用[原有选择]。",
+    "en": "Users tend to stick with a familiar app when switching requires moving years of stored files.",
+    "highlights": [
+      "tend to stick with",
+      "when switching requires"
+    ],
+    "zh": "当改换选择需要迁移多年来保存的文件时，用户往往会继续采用熟悉的应用。",
+    "examples": [
+      {
+        "topic": "数字生活",
+        "en": "Users tend to stick with a familiar app when switching requires moving years of stored files.",
+        "zh": "当改换选择需要迁移多年来保存的文件时，用户往往会继续采用熟悉的应用。"
+      },
+      {
+        "topic": "绿色出行",
+        "en": "Commuters tend to stick with their usual route when switching requires learning several unfamiliar connections.",
+        "zh": "当改换选择需要弄清楚几处陌生的换乘安排时，通勤者往往会继续采用惯常路线。"
+      }
+    ],
+    "topics": [
+      "数字生活",
+      "绿色出行"
+    ],
+    "tip": "用 tend to 表示倾向，requires 后写改换选项的实际成本。"
+  },
+  {
+    "id": "cet4-cause-012",
+    "level": "CET4",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "从信息差解释误判",
+    "template": "One explanation for [现象] is the gap between [所见信息] and [实际情况].",
+    "template_zh": "[现象]的一种解释是，[所见信息]与[实际情况]之间存在差距。",
+    "en": "One explanation for disappointment with a degree course is the gap between its promotional material and the work students actually do.",
+    "highlights": [
+      "One explanation for",
+      "is the gap between"
+    ],
+    "zh": "对学位课程感到失望的一种解释是，课程宣传内容与学生实际需要完成的任务之间存在差距。",
+    "examples": [
+      {
+        "topic": "专业选择",
+        "en": "One explanation for disappointment with a degree course is the gap between its promotional material and the work students actually do.",
+        "zh": "对学位课程感到失望的一种解释是，课程宣传内容与学生实际需要完成的任务之间存在差距。"
+      },
+      {
+        "topic": "绿色消费",
+        "en": "One explanation for confusion over green products is the gap between the claims on the label and the evidence made available to buyers.",
+        "zh": "对绿色产品感到困惑的一种解释是，标签上的说法与买家能够取得的证据之间存在差距。"
+      }
+    ],
+    "topics": [
+      "专业选择",
+      "绿色消费"
+    ],
+    "tip": "between 的两端要可比较，例如外界可见的信息和当事人的真实处境。"
+  },
+  {
+    "id": "cet6-cause-001",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "主语从句突出顾虑",
+    "template": "What discourages [群体] from [行动] is the risk of [担忧后果].",
+    "template_zh": "让[群体]对[行动]望而却步的，是[担忧后果]的风险。",
+    "en": "What discourages some learners from asking for clarification is the risk of being judged by their peers.",
+    "highlights": [
+      "What discourages",
+      "is the risk of"
+    ],
+    "zh": "一些学习者担心受到同伴评判，因此不敢开口请人进一步解释。",
+    "examples": [
+      {
+        "topic": "课堂参与",
+        "en": "What discourages some learners from asking for clarification is the risk of being judged by their peers.",
+        "zh": "一些学习者担心受到同伴评判，因此不敢开口请人进一步解释。"
+      },
+      {
+        "topic": "职业转型",
+        "en": "What discourages experienced workers from changing fields is the risk of losing income during retraining.",
+        "zh": "让有经验的劳动者对转行望而却步的，是在重新培训期间失去收入的风险。"
+      }
+    ],
+    "topics": [
+      "课堂参与",
+      "职业转型"
+    ],
+    "tip": "discourage 后用 from doing；risk of 后用名词或动名词具体说明顾虑。"
+  },
+  {
+    "id": "cet6-cause-002",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "双因素等量归因",
+    "template": "The appeal of [做法] owes as much to [因素甲] as it does to [因素乙].",
+    "template_zh": "[做法]的吸引力既来自[因素甲]，也同样来自[因素乙]。",
+    "en": "The appeal of a community festival owes as much to the chance to meet neighbors as it does to the performances themselves.",
+    "highlights": [
+      "owes as much to",
+      "as it does to"
+    ],
+    "zh": "社区节庆的吸引力既来自与邻居见面的机会，也同样来自演出本身。",
+    "examples": [
+      {
+        "topic": "文化传播",
+        "en": "The appeal of a community festival owes as much to the chance to meet neighbors as it does to the performances themselves.",
+        "zh": "社区节庆的吸引力既来自与邻居见面的机会，也同样来自演出本身。"
+      },
+      {
+        "topic": "在线教育",
+        "en": "The appeal of short online courses owes as much to control over one's schedule as it does to the low cost of enrollment.",
+        "zh": "短期在线课程的吸引力既来自自主安排时间，也同样来自较低的报名费。"
+      }
+    ],
+    "topics": [
+      "文化传播",
+      "在线教育"
+    ],
+    "tip": "两个 to 都是介词，分别接名词或动名词，表示两项因素同样重要。"
+  },
+  {
+    "id": "cet6-cause-003",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "解释环节依赖",
+    "template": "A delay in [先决环节] can set back the entire process because [后续依赖].",
+    "template_zh": "[先决环节]的延误可能拖慢整个进程，因为[后续依赖]。",
+    "en": "A delay in agreeing on a design can set back the entire process because each team needs the same specifications before it can begin.",
+    "highlights": [
+      "can set back the entire process because"
+    ],
+    "zh": "商定设计方案的延误可能拖慢整个进程，因为各小组开始前都需要统一的规格说明。",
+    "examples": [
+      {
+        "topic": "团队项目",
+        "en": "A delay in agreeing on a design can set back the entire process because each team needs the same specifications before it can begin.",
+        "zh": "商定设计方案的延误可能拖慢整个进程，因为各小组开始前都需要统一的规格说明。"
+      },
+      {
+        "topic": "文物保护",
+        "en": "A delay in assessing the condition of an artifact can set back the entire process because restorers must choose materials that will not damage it.",
+        "zh": "评估文物状况的延误可能拖慢整个进程，因为修复人员必须选用不会损害文物的材料。"
+      }
+    ],
+    "topics": [
+      "团队项目",
+      "文物保护"
+    ],
+    "tip": "后半句说明后续环节为何不能独立推进，让因果链条有实际内容。"
+  },
+  {
+    "id": "cet6-cause-004",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "考核诱导行为",
+    "template": "Rewarding [考核指标] can steer [参与者] toward [可能的偏向], regardless of [被忽略的目标].",
+    "template_zh": "奖励[考核指标]可能引导[参与者]偏向[可能的偏向]，而忽略[被忽略的目标]。",
+    "en": "Rewarding high book counts can steer students toward shorter titles, regardless of what they might learn from a longer work.",
+    "highlights": [
+      "Rewarding",
+      "can steer",
+      "toward"
+    ],
+    "zh": "按读完的书本数给奖，可能会让学生偏向较短的书，而忽略他们能从长篇作品中学到的东西。",
+    "examples": [
+      {
+        "topic": "教育评价",
+        "en": "Rewarding high book counts can steer students toward shorter titles, regardless of what they might learn from a longer work.",
+        "zh": "按读完的书本数给奖，可能会让学生偏向较短的书，而忽略他们能从长篇作品中学到的东西。"
+      },
+      {
+        "topic": "职场激励",
+        "en": "Rewarding high call volumes can steer staff toward short conversations, regardless of whether a customer’s problem is resolved.",
+        "zh": "按接听量给奖，可能会让员工倾向于尽快结束通话，而忽略客户的问题是否得到解决。"
+      }
+    ],
+    "topics": [
+      "教育评价",
+      "职场激励"
+    ],
+    "tip": "奖励什么与希望实现什么可能不同；选择可观察的行为偏移来论证。"
+  },
+  {
+    "id": "cet6-cause-005",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "揭示预防作用的机制",
+    "template": "By bringing [初期问题] to light early, [检查机制] can prevent [后期代价].",
+    "template_zh": "通过及早发现[初期问题]，[检查机制]可以避免[后期代价]。",
+    "en": "By bringing gaps in an argument to light early, a peer review can prevent extensive rewriting later.",
+    "highlights": [
+      "By bringing",
+      "to light early",
+      "can prevent"
+    ],
+    "zh": "通过及早发现论证中的缺口，同伴审阅可以避免后期大幅重写。",
+    "examples": [
+      {
+        "topic": "写作学习",
+        "en": "By bringing gaps in an argument to light early, a peer review can prevent extensive rewriting later.",
+        "zh": "通过及早发现论证中的缺口，同伴审阅可以避免后期大幅重写。"
+      },
+      {
+        "topic": "环境保护",
+        "en": "By bringing leaks in a water system to light early, routine monitoring can prevent the loss of large amounts of water.",
+        "zh": "通过及早发现供水系统的泄漏，常规监测可以避免大量水流失。"
+      }
+    ],
+    "topics": [
+      "写作学习",
+      "环境保护"
+    ],
+    "tip": "bring something to light 是揭示问题；主句的措施须能执行这个动作。"
+  },
+  {
+    "id": "cet6-cause-006",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "区分诱因与背景条件",
+    "template": "[直接诱因] may trigger [初步变化], but it takes [持续条件] to sustain it.",
+    "template_zh": "[直接诱因]可能引发[初步变化]，但要让这种变化持续，还需要[持续条件]。",
+    "en": "A popular documentary may trigger renewed interest in a craft, but it takes accessible apprenticeships to sustain it.",
+    "highlights": [
+      "may trigger",
+      "but it takes",
+      "to sustain it"
+    ],
+    "zh": "一部广受欢迎的纪录片可能重新点燃人们对一门手艺的兴趣，但要让这份兴趣延续，还得让人有机会拜师学艺。",
+    "examples": [
+      {
+        "topic": "文化传承",
+        "en": "A popular documentary may trigger renewed interest in a craft, but it takes accessible apprenticeships to sustain it.",
+        "zh": "一部广受欢迎的纪录片可能重新点燃人们对一门手艺的兴趣，但要让这份兴趣延续，还得让人有机会拜师学艺。"
+      },
+      {
+        "topic": "环保行为",
+        "en": "A free travel week may trigger a shift toward public transport, but it takes a reliable service to sustain it.",
+        "zh": "免费乘车周可能促使人们改乘公共交通，但要让这种变化持续，还需要可靠的交通服务。"
+      }
+    ],
+    "topics": [
+      "文化传承",
+      "环保行为"
+    ],
+    "tip": "trigger 解释为什么开始，sustain 解释为什么持续，不要把两者混写。"
+  },
+  {
+    "id": "cet6-cause-007",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "引出自我强化循环",
+    "template": "[起始变化] sets in motion a cycle in which [中间机制], thereby reinforcing [原有趋势].",
+    "template_zh": "[起始变化]启动了一个循环：[中间机制]，这又进一步强化了[原有趋势]。",
+    "en": "Early progress sets in motion a cycle in which learners practice more as their confidence grows, thereby reinforcing their progress.",
+    "highlights": [
+      "sets in motion a cycle in which",
+      "thereby reinforcing"
+    ],
+    "zh": "早期进步启动了一个循环：学习者随信心增长而增加练习，这又进一步强化了进步的势头。",
+    "examples": [
+      {
+        "topic": "学习成长",
+        "en": "Early progress sets in motion a cycle in which learners practice more as their confidence grows, thereby reinforcing their progress.",
+        "zh": "早期进步启动了一个循环：学习者随信心增长而增加练习，这又进一步强化了进步的势头。"
+      },
+      {
+        "topic": "公共交通",
+        "en": "A decline in ridership sets in motion a cycle in which operators cut services and more passengers leave, thereby reinforcing the initial decline.",
+        "zh": "客流下滑启动了一个循环：运营方削减班次，更多乘客随之离开，这又进一步强化了最初的下滑趋势。"
+      }
+    ],
+    "topics": [
+      "学习成长",
+      "公共交通"
+    ],
+    "tip": "前因必须能经由中间环节再次得到加强，否则不宜称为 cycle。"
+  },
+  {
+    "id": "cet6-cause-008",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "归因于两项因素交互",
+    "template": "[联合结果] arises from the interaction between [因素甲] and [因素乙].",
+    "template_zh": "[联合结果]源于[因素甲]与[因素乙]的相互作用。",
+    "en": "The rapid spread of a rumor arises from the interaction between users' willingness to share it and a system that rewards popular posts.",
+    "highlights": [
+      "arises from the interaction between"
+    ],
+    "zh": "谣言迅速传播，是用户愿意转发与系统优先推荐热门帖文共同作用的结果。",
+    "examples": [
+      {
+        "topic": "信息传播",
+        "en": "The rapid spread of a rumor arises from the interaction between users' willingness to share it and a system that rewards popular posts.",
+        "zh": "谣言迅速传播，是用户愿意转发与系统优先推荐热门帖文共同作用的结果。"
+      },
+      {
+        "topic": "教育公平",
+        "en": "Unequal access to after-school learning arises from the interaction between family income and the price of local programs.",
+        "zh": "课后学习机会不均源于家庭收入与本地课后课程收费水平的共同作用。"
+      }
+    ],
+    "topics": [
+      "信息传播",
+      "教育公平"
+    ],
+    "tip": "两项因素要能相互作用，后文应解释它们如何结合，而非简单罗列。"
+  },
+  {
+    "id": "cet6-cause-009",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "非充分条件的解释",
+    "template": "[常见解释] explains only part of [观察结果]. The rest may have more to do with [补充因素].",
+    "template_zh": "[常见解释]只能部分解释[观察结果]。其余差异可能更多来自[补充因素]。",
+    "en": "Internet access explains only part of the gap in online learning outcomes. The rest may have more to do with the guidance students receive.",
+    "highlights": [
+      "only part of",
+      "The rest may have more to do with"
+    ],
+    "zh": "网络条件只能部分解释在线学习成效的差距。其余差异可能更多来自学生得到的指导。",
+    "examples": [
+      {
+        "topic": "数字学习",
+        "en": "Internet access explains only part of the gap in online learning outcomes. The rest may have more to do with the guidance students receive.",
+        "zh": "网络条件只能部分解释在线学习成效的差距。其余差异可能更多来自学生得到的指导。"
+      },
+      {
+        "topic": "文化消费",
+        "en": "Ticket price explains only part of the difference in attendance between theaters. The rest may have more to do with how easily audiences can get there.",
+        "zh": "票价只能部分解释不同剧院之间观众人数的差异。其余差异可能更多来自观众到场是否方便。"
+      }
+    ],
+    "topics": [
+      "数字学习",
+      "文化消费"
+    ],
+    "tip": "先界定一种原因能解释多少。第二句用 may 提出另一种可能，让解释留有余地。"
+  },
+  {
+    "id": "cet6-cause-010",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "以反事实检验解释",
+    "template": "If [假定原因] were the sole explanation for [现象], we would expect [可检验预期].",
+    "template_zh": "如果[假定原因]是[现象]的唯一解释，我们就会预期[可检验预期]。",
+    "en": "If price were the sole explanation for low enrollment, we would expect free courses to attract many more learners.",
+    "highlights": [
+      "If",
+      "were the sole explanation",
+      "we would expect"
+    ],
+    "zh": "如果价格是报名人数少的唯一解释，我们就会预期免费课程能吸引多得多的学习者。",
+    "examples": [
+      {
+        "topic": "在线教育",
+        "en": "If price were the sole explanation for low enrollment, we would expect free courses to attract many more learners.",
+        "zh": "如果价格是报名人数少的唯一解释，我们就会预期免费课程能吸引多得多的学习者。"
+      },
+      {
+        "topic": "绿色通勤",
+        "en": "If distance were the sole explanation for the low rate of cycling, we would expect people living near work to cycle regularly.",
+        "zh": "如果距离是骑行比例低的唯一解释，我们就会预期住得离工作地点近的人经常骑车。"
+      }
+    ],
+    "topics": [
+      "在线教育",
+      "绿色通勤"
+    ],
+    "tip": "先提出单一解释成立时应出现的情形，再用题中信息检验该预期。"
+  },
+  {
+    "id": "cet6-cause-011",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "辨别选择效应",
+    "template": "[观察到的差异] may partly reflect who chooses to [参与行为] in the first place.",
+    "template_zh": "[观察到的差异]，部分原因可能在于最初选择[参与行为]的是什么样的人。",
+    "en": "Stronger results among reading-club members may partly reflect who chooses to join a reading club in the first place.",
+    "highlights": [
+      "may partly reflect who chooses to",
+      "in the first place"
+    ],
+    "zh": "读书会成员成绩更好，部分原因可能在于最初选择加入读书会的是什么样的人。",
+    "examples": [
+      {
+        "topic": "教育成长",
+        "en": "Stronger results among reading-club members may partly reflect who chooses to join a reading club in the first place.",
+        "zh": "读书会成员成绩更好，部分原因可能在于最初选择加入读书会的是什么样的人。"
+      },
+      {
+        "topic": "职业培训",
+        "en": "Higher pay among trainees may partly reflect who chooses to enroll in optional training in the first place.",
+        "zh": "参加培训者的薪酬更高，部分原因可能在于最初选择报名参加自愿培训的是什么样的人。"
+      }
+    ],
+    "topics": [
+      "教育成长",
+      "职业培训"
+    ],
+    "tip": "who 引出主动参与者原有的特征，适合提醒读者考虑选择偏差。"
+  },
+  {
+    "id": "cet6-cause-012",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "长期原因与近期导火索",
+    "template": "[背景原因] helps explain why [变化发生], while [近期诱因] helps explain why it happened now.",
+    "template_zh": "[背景原因]有助于解释[变化发生]的原因，[近期诱因]则有助于解释为什么是在此时发生。",
+    "en": "Long-standing local interest helps explain why the craft festival returned, while a new grant helps explain why it happened now.",
+    "highlights": [
+      "helps explain why",
+      "helps explain why it happened now"
+    ],
+    "zh": "当地人一直对手工艺感兴趣，这有助于解释手工艺节为何恢复。一笔新拨的经费则有助于解释为什么是在此时恢复。",
+    "examples": [
+      {
+        "topic": "文化保护",
+        "en": "Long-standing local interest helps explain why the craft festival returned, while a new grant helps explain why it happened now.",
+        "zh": "当地人一直对手工艺感兴趣，这有助于解释手工艺节为何恢复。一笔新拨的经费则有助于解释为什么是在此时恢复。"
+      },
+      {
+        "topic": "职场变革",
+        "en": "Employee demand for flexibility helps explain why the firm adopted hybrid work, while the end of its office lease helps explain why it happened now.",
+        "zh": "员工需要更灵活的安排，这有助于解释公司为何采用混合办公。办公室租约到期则有助于解释公司为什么此时作出改变。"
+      }
+    ],
+    "topics": [
+      "文化保护",
+      "职场变革"
+    ],
+    "tip": "第一处 why 说明现象为何可能发生，第二处解释时点，两个动因应不同。"
+  },
+  {
+    "id": "cet6-cause-013",
+    "level": "CET6",
+    "category": "原因剖析",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "延迟后果解释短视",
+    "template": "The longer the delay between [行为] and [后果], the easier it is to overlook [因果联系].",
+    "template_zh": "[行为]与[后果]之间相隔越久，人们就越容易忽略[因果联系]。",
+    "en": "The longer the delay between discarding plastic and its appearance on a distant shore, the easier it is to overlook the cost of a single purchase.",
+    "highlights": [
+      "The longer the delay between",
+      "the easier it is to overlook"
+    ],
+    "zh": "丢弃塑料制品与它出现在遥远的岸边之间相隔越久，人们就越容易忽略一次购买带来的环境代价。",
+    "examples": [
+      {
+        "topic": "环境责任",
+        "en": "The longer the delay between discarding plastic and its appearance on a distant shore, the easier it is to overlook the cost of a single purchase.",
+        "zh": "丢弃塑料制品与它出现在遥远的岸边之间相隔越久，人们就越容易忽略一次购买带来的环境代价。"
+      },
+      {
+        "topic": "教育成长",
+        "en": "The longer the delay between skipping regular practice and a noticeable loss of skill, the easier it is to overlook the value of a daily routine.",
+        "zh": "省略日常练习与技能明显退步之间相隔越久，人们就越容易忽略保持每日练习的价值。"
+      }
+    ],
+    "topics": [
+      "环境责任",
+      "教育成长"
+    ],
+    "tip": "第一个比较结构写时滞，第二个结构写时滞为何让后果容易被忽略。"
+  }
+]

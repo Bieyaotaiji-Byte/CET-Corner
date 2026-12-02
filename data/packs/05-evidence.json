@@ -1,0 +1,809 @@
+[
+  {
+    "id": "cet4-example-001",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "以个案带出机制",
+    "template": "Take the case of [典型人物], who [具体做法] and thereby [取得的效果].",
+    "template_zh": "以[典型人物]为例，这位当事人[具体做法]，从而[取得的效果]。",
+    "en": "Take the case of a language learner, who records her own explanations and thereby spots gaps in her understanding.",
+    "highlights": [
+      "Take the case of",
+      "and thereby"
+    ],
+    "zh": "以一位语言学习者为例，她把自己的讲解录下来，从而发现理解上的漏洞。",
+    "examples": [
+      {
+        "topic": "自主学习",
+        "en": "Take the case of a language learner, who records her own explanations and thereby spots gaps in her understanding.",
+        "zh": "以一位语言学习者为例，她把自己的讲解录下来，从而发现理解上的漏洞。"
+      },
+      {
+        "topic": "绿色出行",
+        "en": "Take the case of a commuter, who cycles to work twice a week and thereby cuts his spending on fuel.",
+        "zh": "以一位通勤者为例，他每周骑车上班两次，从而降低了燃油开支。"
+      }
+    ],
+    "topics": [
+      "自主学习",
+      "绿色出行"
+    ],
+    "tip": "who 后接两个并列动作，thereby 前后的做法和效果应有清楚的因果联系。"
+  },
+  {
+    "id": "cet4-example-002",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "日常场景作证",
+    "template": "[抽象原则] is easy to see in [日常场景], where [可观察的细节].",
+    "template_zh": "在[日常场景]很容易看出[抽象原则]，在那里，[可观察的细节]。",
+    "en": "The value of peer feedback is easy to see in a writing class, where readers can point out an unclear argument.",
+    "highlights": [
+      "is easy to see in"
+    ],
+    "zh": "在写作课上很容易看出同伴反馈的价值，同学们能够指出表达不清的论点。",
+    "examples": [
+      {
+        "topic": "协作学习",
+        "en": "The value of peer feedback is easy to see in a writing class, where readers can point out an unclear argument.",
+        "zh": "在写作课上很容易看出同伴反馈的价值，同学们能够指出表达不清的论点。"
+      },
+      {
+        "topic": "传统文化",
+        "en": "The value of learning by watching is easy to see in a craft workshop, where beginners can see how an expert holds a tool.",
+        "zh": "在手工艺工坊里很容易看出观察学习的价值，初学者能看到熟手如何握持工具。"
+      }
+    ],
+    "topics": [
+      "协作学习",
+      "传统文化"
+    ],
+    "tip": "先写要证明的观点，再用 where 引出能被旁人观察到的行为。"
+  },
+  {
+    "id": "cet4-example-003",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "微小实例见大意",
+    "template": "Even something as simple as [简单举措] can [印证论点的效果].",
+    "template_zh": "哪怕是[简单举措]这样的小事，也能[印证论点的效果]。",
+    "en": "Even something as simple as checking the author of a post can raise doubts about an unreliable claim.",
+    "highlights": [
+      "Even something as simple as"
+    ],
+    "zh": "哪怕只是查一下帖子的作者，也能让人对不可靠的说法产生质疑。",
+    "examples": [
+      {
+        "topic": "信息素养",
+        "en": "Even something as simple as checking the author of a post can raise doubts about an unreliable claim.",
+        "zh": "哪怕只是查一下帖子的作者，也能让人对不可靠的说法产生质疑。"
+      },
+      {
+        "topic": "节约资源",
+        "en": "Even something as simple as sharing a set of tools can reduce the need for new purchases.",
+        "zh": "哪怕只是共用一套工具，也能减少购买新品的需要。"
+      }
+    ],
+    "topics": [
+      "信息素养",
+      "节约资源"
+    ],
+    "tip": "as simple as 后接名词或动名词，适合用低门槛行动支撑较大的观点。"
+  },
+  {
+    "id": "cet4-example-004",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "同类经验类推",
+    "template": "Just as [熟悉的例子], [另一领域的主体] can [相似做法].",
+    "template_zh": "正如[熟悉的例子]，[另一领域的主体]也可以[相似做法]。",
+    "en": "Just as writers check a quotation against its source, users of AI tools can check an answer against the original material.",
+    "highlights": [
+      "Just as"
+    ],
+    "zh": "正如写作者会对照出处核实引文，人工智能工具的使用者也可以对照原始资料核验回答。",
+    "examples": [
+      {
+        "topic": "人工智能",
+        "en": "Just as writers check a quotation against its source, users of AI tools can check an answer against the original material.",
+        "zh": "正如写作者会对照出处核实引文，人工智能工具的使用者也可以对照原始资料核验回答。"
+      },
+      {
+        "topic": "职业成长",
+        "en": "Just as musicians practise a difficult piece one passage at a time, new employees can learn a complex task one step at a time.",
+        "zh": "正如音乐家会把难曲分段练习，新员工也可以把复杂任务分成几个步骤，逐步学会。"
+      }
+    ],
+    "topics": [
+      "人工智能",
+      "职业成长"
+    ],
+    "tip": "两边要写同一种原理在不同情境中的表现，让熟悉的事解释陌生的事。"
+  },
+  {
+    "id": "cet4-example-005",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "设想后追问",
+    "template": "Imagine [设想场景]. How would [有关人群] [关键行动] without [必要条件]?",
+    "template_zh": "设想一下[设想场景]。缺少[必要条件]，[有关人群]将如何[关键行动]？",
+    "en": "Imagine an entire course moving online. How would students with limited internet access keep up without an offline option?",
+    "highlights": [
+      "Imagine",
+      "How would"
+    ],
+    "zh": "设想一下，一门课全部转到线上。如果没有离线学习的选择，网络条件有限的学生该如何跟上进度？",
+    "examples": [
+      {
+        "topic": "教育公平",
+        "en": "Imagine an entire course moving online. How would students with limited internet access keep up without an offline option?",
+        "zh": "设想一下，一门课全部转到线上。如果没有离线学习的选择，网络条件有限的学生该如何跟上进度？"
+      },
+      {
+        "topic": "文化传承",
+        "en": "Imagine a local festival losing its last experienced organisers. How would young volunteers learn the traditions without someone to guide them?",
+        "zh": "设想一下，一个地方节庆失去了最后一批有经验的组织者。没有人指导，年轻志愿者该如何学会这些传统？"
+      }
+    ],
+    "topics": [
+      "教育公平",
+      "文化传承"
+    ],
+    "tip": "用一个确实需要该条件的动作设问，读者就能从例子中推出你的观点。"
+  },
+  {
+    "id": "cet4-example-006",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "由实例释义",
+    "template": "In practice, [核心概念] can mean [具体行动] when [触发情境].",
+    "template_zh": "在实践中，遇到[触发情境]时，[核心概念]可以体现为[具体行动]。",
+    "en": "In practice, critical thinking can mean looking for a second source when a headline sounds too good to be true.",
+    "highlights": [
+      "In practice"
+    ],
+    "zh": "在实践中，碰到好得令人难以置信的标题时，批判性思维可以体现为去找第二个信息来源。",
+    "examples": [
+      {
+        "topic": "媒介素养",
+        "en": "In practice, critical thinking can mean looking for a second source when a headline sounds too good to be true.",
+        "zh": "在实践中，碰到好得令人难以置信的标题时，批判性思维可以体现为去找第二个信息来源。"
+      },
+      {
+        "topic": "团队协作",
+        "en": "In practice, shared responsibility can mean taking over an urgent task when a colleague falls ill.",
+        "zh": "在实践中，同事生病时，共担责任可以体现为主动接手一项紧急任务。"
+      }
+    ],
+    "topics": [
+      "媒介素养",
+      "团队协作"
+    ],
+    "tip": "把抽象名词落到一个动作上，再用 when 指明何时需要这个动作。"
+  },
+  {
+    "id": "cet4-example-007",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "取一例展开",
+    "template": "Of the many ways to [实现目标], [代表性做法] offers a clear example.",
+    "template_zh": "在[实现目标]的多种途径中，[代表性做法]就是一个清楚的例子。",
+    "en": "Of the many ways to bring learning into daily life, listening to a lecture on the way to work offers a clear example.",
+    "highlights": [
+      "Of the many ways to"
+    ],
+    "zh": "在把学习融入日常生活的多种途径中，上班路上听讲座就是一个清楚的例子。",
+    "examples": [
+      {
+        "topic": "终身学习",
+        "en": "Of the many ways to bring learning into daily life, listening to a lecture on the way to work offers a clear example.",
+        "zh": "在把学习融入日常生活的多种途径中，上班路上听讲座就是一个清楚的例子。"
+      },
+      {
+        "topic": "低碳生活",
+        "en": "Of the many ways to cut waste at home, planning meals before shopping offers a clear example.",
+        "zh": "在减少家庭浪费的多种途径中，购物前规划餐食就是一个清楚的例子。"
+      }
+    ],
+    "topics": [
+      "终身学习",
+      "低碳生活"
+    ],
+    "tip": "to 后用动词原形，主句的主语宜写具体做法，下一句再解释它如何起作用。"
+  },
+  {
+    "id": "cet4-example-008",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "用失败说明必要性",
+    "template": "[某项尝试] can fail for a simple reason: [关键条件缺失].",
+    "template_zh": "[某项尝试]可能因一个简单的缘故而失败，即[关键条件缺失]。",
+    "en": "An online advice service can fail for a simple reason: the people who need it most cannot get online.",
+    "highlights": [
+      "can fail for a simple reason"
+    ],
+    "zh": "线上咨询服务可能因一个简单的缘故而失败，即最需要它的人无法上网。",
+    "examples": [
+      {
+        "topic": "数字服务",
+        "en": "An online advice service can fail for a simple reason: the people who need it most cannot get online.",
+        "zh": "线上咨询服务可能因一个简单的缘故而失败，即最需要它的人无法上网。"
+      },
+      {
+        "topic": "环保行动",
+        "en": "A recycling campaign can fail for a simple reason: there is nowhere nearby to take the sorted waste.",
+        "zh": "垃圾回收宣传活动可能因一个简单的缘故而失败，即附近没有接收分类废弃物的地方。"
+      }
+    ],
+    "topics": [
+      "数字服务",
+      "环保行动"
+    ],
+    "tip": "冒号后写出该例子暴露的缺口，再回扣前文主张的必要条件。"
+  },
+  {
+    "id": "cet4-example-009",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "一题两解作对照",
+    "template": "Faced with the same [共同任务], one [主体] might [第一种反应], while another might [第二种反应].",
+    "template_zh": "面对同一个[共同任务]，一位[主体]可能[第一种反应]，另一位则可能[第二种反应]。",
+    "en": "Faced with the same job offer, one graduate might focus on the starting salary, while another might ask about training opportunities.",
+    "highlights": [
+      "Faced with the same"
+    ],
+    "zh": "面对同一份工作邀约，一名毕业生可能看重起薪，另一名则可能询问培训机会。",
+    "examples": [
+      {
+        "topic": "职业规划",
+        "en": "Faced with the same job offer, one graduate might focus on the starting salary, while another might ask about training opportunities.",
+        "zh": "面对同一份工作邀约，一名毕业生可能看重起薪，另一名则可能询问培训机会。"
+      },
+      {
+        "topic": "信息判断",
+        "en": "Faced with the same news report, one reader might share it immediately, while another might check when the event took place.",
+        "zh": "面对同一篇新闻报道，一位读者可能马上转发，另一位则可能核对事件发生的时间。"
+      }
+    ],
+    "topics": [
+      "职业规划",
+      "信息判断"
+    ],
+    "tip": "两方遇到的条件要一致，让差别来自应对方式。"
+  },
+  {
+    "id": "cet4-example-010",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "具体呈现变化",
+    "template": "[做法] makes the difference visible: before [时间节点], [原有状态]; afterwards, [后续变化].",
+    "template_zh": "[做法]让变化清晰可见。在[时间节点]之前，[原有状态]，此后[后续变化]。",
+    "en": "Comparing two drafts makes the difference visible: before revision, the main point may be buried in the middle; afterwards, it may be clear from the first line.",
+    "highlights": [
+      "makes the difference visible"
+    ],
+    "zh": "对照两份草稿就能看出变化。修改前，中心观点可能埋在中间；修改后，从第一行就可能看明白。",
+    "examples": [
+      {
+        "topic": "写作学习",
+        "en": "Comparing two drafts makes the difference visible: before revision, the main point may be buried in the middle; afterwards, it may be clear from the first line.",
+        "zh": "对照两份草稿就能看出变化。修改前，中心观点可能埋在中间；修改后，从第一行就可能看明白。"
+      },
+      {
+        "topic": "城市环境",
+        "en": "Tracking a river over time makes the difference visible: before a clean-up, litter may cover the banks; afterwards, the same stretch may be clear.",
+        "zh": "持续观察一条河流就能看出变化。清理前，河岸上可能满是垃圾；清理后，同一段河岸可能已经干净了。"
+      }
+    ],
+    "topics": [
+      "写作学习",
+      "城市环境"
+    ],
+    "tip": "before 后放名词短语，前后两个小句用同一个观察角度描述变化。"
+  },
+  {
+    "id": "cet4-example-011",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "从个案提炼结论",
+    "template": "What this example shows is that [可推广的判断], especially when [适用条件].",
+    "template_zh": "这个例子表明[可推广的判断]，特别是在[适用条件]时。",
+    "en": "What this example shows is that regular feedback can speed up learning, especially when learners have time to try again.",
+    "highlights": [
+      "What this example shows is that"
+    ],
+    "zh": "这个例子表明，经常得到反馈有助于学得更快，特别是在学习者有时间再试一次时。",
+    "examples": [
+      {
+        "topic": "技能培养",
+        "en": "What this example shows is that regular feedback can speed up learning, especially when learners have time to try again.",
+        "zh": "这个例子表明，经常得到反馈有助于学得更快，特别是在学习者有时间再试一次时。"
+      },
+      {
+        "topic": "社区治理",
+        "en": "What this example shows is that local knowledge can improve planning, especially when residents are consulted early.",
+        "zh": "这个例子表明，当地人的经验有助于改进规划，特别是在规划早期就征求居民意见时。"
+      }
+    ],
+    "topics": [
+      "技能培养",
+      "社区治理"
+    ],
+    "tip": "在具体例子之后使用，especially when 能限定结论适用的范围。"
+  },
+  {
+    "id": "cet4-example-012",
+    "level": "CET4",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 4,
+    "pattern_name": "举出非典型反例",
+    "template": "[普遍看法] may sound reasonable until we consider [具体反例].",
+    "template_zh": "[普遍看法]乍听合理，直到我们考虑到[具体反例]。",
+    "en": "The claim that an app can meet everyone's needs may sound reasonable until we consider someone who cannot read the screen.",
+    "highlights": [
+      "may sound reasonable until"
+    ],
+    "zh": "一款应用足以满足所有人的说法乍听合理，直到我们想到有人看不清屏幕。",
+    "examples": [
+      {
+        "topic": "技术应用",
+        "en": "The claim that an app can meet everyone's needs may sound reasonable until we consider someone who cannot read the screen.",
+        "zh": "一款应用足以满足所有人的说法乍听合理，直到我们想到有人看不清屏幕。"
+      },
+      {
+        "topic": "个人成长",
+        "en": "The idea that every setback reflects a lack of effort may sound reasonable until we consider an athlete recovering from an injury.",
+        "zh": "每次挫折都源于不够努力，这种看法乍听合理，直到我们想到一名正在养伤的运动员。"
+      }
+    ],
+    "topics": [
+      "技术应用",
+      "个人成长"
+    ],
+    "tip": "反例只需推翻一个过强的说法，不必证明另一极端总是成立。"
+  },
+  {
+    "id": "cet6-example-001",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "借极端情境检验",
+    "template": "One way to test the claim that [待检验观点] is to consider [边界案例].",
+    "template_zh": "检验“[待检验观点]”这一说法的一种方法，是考察[边界案例]。",
+    "en": "One way to test the claim that remote access benefits everyone equally is to consider a family sharing one device among several children.",
+    "highlights": [
+      "One way to test the claim that",
+      "is to consider"
+    ],
+    "zh": "检验“远程接入让每个人同等受益”这一说法的一种方法，是考察一个几个孩子共用一台设备的家庭。",
+    "examples": [
+      {
+        "topic": "数字生活",
+        "en": "One way to test the claim that remote access benefits everyone equally is to consider a family sharing one device among several children.",
+        "zh": "检验“远程接入让每个人同等受益”这一说法的一种方法，是考察一个几个孩子共用一台设备的家庭。"
+      },
+      {
+        "topic": "公平竞争",
+        "en": "One way to test the claim that competition always improves performance is to consider a beginner who stops asking questions for fear of losing face.",
+        "zh": "检验“竞争总能提升表现”这一说法的一种方法，是看看一名因害怕丢脸而不再提问的初学者。"
+      }
+    ],
+    "topics": [
+      "数字生活",
+      "公平竞争"
+    ],
+    "tip": "用极端却合理的情境检验带有 always 或 everyone 的判断，避免把个例当作普遍规律。"
+  },
+  {
+    "id": "cet6-example-002",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "对照组辨差异",
+    "template": "Compare [第一种情形] with [第二种情形], and [关键差异] becomes easier to explain.",
+    "template_zh": "把[第一种情形]和[第二种情形]作比较，[关键差异]就更容易解释。",
+    "en": "Compare a student who receives a mark alone with one who also receives comments, and the gap in their ability to revise becomes easier to explain.",
+    "highlights": [
+      "Compare",
+      "becomes easier to explain"
+    ],
+    "zh": "把只收到分数的学生和还收到评语的学生作比较，两人修改作业的能力差距就更容易解释。",
+    "examples": [
+      {
+        "topic": "教学反馈",
+        "en": "Compare a student who receives a mark alone with one who also receives comments, and the gap in their ability to revise becomes easier to explain.",
+        "zh": "把只收到分数的学生和还收到评语的学生作比较，两人修改作业的能力差距就更容易解释。"
+      },
+      {
+        "topic": "文化传播",
+        "en": "Compare a museum label listing dates with one that also tells a personal story, and the difference in visitor interest becomes easier to explain.",
+        "zh": "把只列年代的博物馆展签和还讲述个人故事的展签作比较，参观者兴趣上的差别就更容易解释。"
+      }
+    ],
+    "topics": [
+      "教学反馈",
+      "文化传播"
+    ],
+    "tip": "两例保留一个可比基础，只改变与论点有关的关键条件。"
+  },
+  {
+    "id": "cet6-example-003",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "追问案例说服力",
+    "template": "[具体例子] is instructive precisely because [与论点相关的特征].",
+    "template_zh": "[具体例子]之所以有启发性，恰恰是因为[与论点相关的特征]。",
+    "en": "The popularity of a convenient refill station is instructive precisely because it shows that a small change in design can make reuse easier.",
+    "highlights": [
+      "is instructive precisely because"
+    ],
+    "zh": "一个方便的补充装服务点受到欢迎，这件事恰好说明，设计上的小改动能让重复使用变得更容易。",
+    "examples": [
+      {
+        "topic": "环保选择",
+        "en": "The popularity of a convenient refill station is instructive precisely because it shows that a small change in design can make reuse easier.",
+        "zh": "一个方便的补充装服务点受到欢迎，这件事恰好说明，设计上的小改动能让重复使用变得更容易。"
+      },
+      {
+        "topic": "终身学习",
+        "en": "The experience of an adult returning to school is instructive precisely because it shows how prior work experience can support classroom learning.",
+        "zh": "一名成人重返校园的经历给人启发，恰恰是因为它说明已有的工作经验能帮助课堂学习。"
+      }
+    ],
+    "topics": [
+      "环保选择",
+      "终身学习"
+    ],
+    "tip": "because 后写案例和论点之间的联系，让读者知道为何选它。"
+  },
+  {
+    "id": "cet6-example-004",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "承认个案边界",
+    "template": "While a single example cannot establish [普遍结论], it can show how [具体机制].",
+    "template_zh": "一个例子固然无法证实[普遍结论]，但可以说明[具体机制]。",
+    "en": "While a single example cannot establish the typical impact of volunteering, it can show how regular visits help an isolated resident build trust.",
+    "highlights": [
+      "While a single example cannot establish"
+    ],
+    "zh": "一个例子固然无法证实志愿服务通常能产生多大影响，但可以说明定期探访如何帮助一名缺少社交的居民建立信任。",
+    "examples": [
+      {
+        "topic": "社会互助",
+        "en": "While a single example cannot establish the typical impact of volunteering, it can show how regular visits help an isolated resident build trust.",
+        "zh": "一个例子固然无法证实志愿服务通常能产生多大影响，但可以说明定期探访如何帮助一名缺少社交的居民建立信任。"
+      },
+      {
+        "topic": "人工智能",
+        "en": "While a single example cannot establish the overall accuracy of an AI assistant, it can show how a confident answer can conceal an unsupported claim.",
+        "zh": "一个例子固然无法证实人工智能助手的整体准确性，但可以说明一个听起来很笃定的回答如何掩盖缺乏依据的说法。"
+      }
+    ],
+    "topics": [
+      "社会互助",
+      "人工智能"
+    ],
+    "tip": "主句用 how 解释过程，避免用一个成功案例推算成功率。"
+  },
+  {
+    "id": "cet6-example-005",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "改换条件反推",
+    "template": "Had [主体] [假设行动], [结果主体] might have [结果变化].",
+    "template_zh": "假如[主体]当时[假设行动]，[结果主体]或许就会[结果变化]。",
+    "en": "Had the group compared its sources, the error might have come to light sooner.",
+    "highlights": [
+      "Had",
+      "might have"
+    ],
+    "zh": "假如小组当时对照过各自的资料，那个错误或许就能更早被发现。",
+    "examples": [
+      {
+        "topic": "团队学习",
+        "en": "Had the group compared its sources, the error might have come to light sooner.",
+        "zh": "假如小组当时对照过各自的资料，那个错误或许就能更早被发现。"
+      },
+      {
+        "topic": "文化保护",
+        "en": "Had the organisers consulted local artists, the exhibition might have represented the tradition more accurately.",
+        "zh": "假如组织者当时征求过当地艺术家的意见，展览或许就能更准确地呈现这项传统。"
+      }
+    ],
+    "topics": [
+      "团队学习",
+      "文化保护"
+    ],
+    "tip": "Had 提前替代 If，两个动词槽都用过去分词，适合回看已经发生的案例。"
+  },
+  {
+    "id": "cet6-example-006",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "先列证据再归纳",
+    "template": "[观察一] and [观察二] point to the same conclusion: [共同支持的判断].",
+    "template_zh": "[观察一]和[观察二]指向同一个结论，即[共同支持的判断]。",
+    "en": "Fewer requests for help after training and more tasks completed independently point to the same conclusion: the new employee is becoming more self-reliant.",
+    "highlights": [
+      "point to the same conclusion"
+    ],
+    "zh": "培训后求助次数下降，独立完成的任务增加，两种现象指向同一个结论，即这名新员工越来越能独当一面。",
+    "examples": [
+      {
+        "topic": "职场学习",
+        "en": "Fewer requests for help after training and more tasks completed independently point to the same conclusion: the new employee is becoming more self-reliant.",
+        "zh": "培训后求助次数下降，独立完成的任务增加，两种现象指向同一个结论，即这名新员工越来越能独当一面。"
+      },
+      {
+        "topic": "城市生活",
+        "en": "Empty cycle racks near the station and a queue of people waiting for bikes point to the same conclusion: demand at this location exceeds supply.",
+        "zh": "车站附近空空的公共自行车架和排队等车的人群指向同一个结论，即这里的需求超过了供给。"
+      }
+    ],
+    "topics": [
+      "职场学习",
+      "城市生活"
+    ],
+    "tip": "两个主语都用名词短语，分别提供相互补充、而非简单重复的证据。"
+  },
+  {
+    "id": "cet6-example-007",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "选定观察视角",
+    "template": "Viewed from the perspective of [相关人群], [案例] illustrates why [一般性判断].",
+    "template_zh": "从[相关人群]的角度看，[案例]说明了为什么[一般性判断]。",
+    "en": "Viewed from the perspective of older residents, a cashless ticket office illustrates why convenience depends on the options available.",
+    "highlights": [
+      "Viewed from the perspective of"
+    ],
+    "zh": "从年长居民的角度看，只接受电子支付的售票处说明了为什么便利程度取决于人们有哪些选择。",
+    "examples": [
+      {
+        "topic": "数字服务",
+        "en": "Viewed from the perspective of older residents, a cashless ticket office illustrates why convenience depends on the options available.",
+        "zh": "从年长居民的角度看，只接受电子支付的售票处说明了为什么便利程度取决于人们有哪些选择。"
+      },
+      {
+        "topic": "职业发展",
+        "en": "Viewed from the perspective of first-time job seekers, an unpaid internship illustrates why access to experience can depend on family resources.",
+        "zh": "从初次求职者的角度看，无薪实习说明了为什么取得工作经验的机会可能取决于家庭资源。"
+      }
+    ],
+    "topics": [
+      "数字服务",
+      "职业发展"
+    ],
+    "tip": "选会直接承受后果的人群，再说明例子给他们带来的具体体验。"
+  },
+  {
+    "id": "cet6-example-008",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "原理迁移到新领域",
+    "template": "The same principle applies to [新领域]: [新例子] works by [相同机制].",
+    "template_zh": "同一个原理也适用于[新领域]：[新例子]通过[相同机制]发挥作用。",
+    "en": "The same principle applies to environmental education: a school energy audit works by turning an abstract cost into something pupils can measure.",
+    "highlights": [
+      "The same principle applies to"
+    ],
+    "zh": "同一个原理也适用于环境教育。学校的能源使用调查把抽象的成本变成学生能亲自测量的东西，从而发挥作用。",
+    "examples": [
+      {
+        "topic": "环境教育",
+        "en": "The same principle applies to environmental education: a school energy audit works by turning an abstract cost into something pupils can measure.",
+        "zh": "同一个原理也适用于环境教育。学校的能源使用调查把抽象的成本变成学生能亲自测量的东西，从而发挥作用。"
+      },
+      {
+        "topic": "职业培训",
+        "en": "The same principle applies to workplace training: a simulated interview works by allowing applicants to practise under realistic conditions.",
+        "zh": "同一个原理也适用于职场培训。模拟面试让应聘者在接近真实的条件下练习，从而发挥作用。"
+      }
+    ],
+    "topics": [
+      "环境教育",
+      "职业培训"
+    ],
+    "tip": "前文先介绍一个原理，再用 by 加动名词指出新例子复用了哪一机制。"
+  },
+  {
+    "id": "cet6-example-009",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "补证尚缺的环节",
+    "template": "To see whether [某种判断], it helps to ask what happens once [原条件消失].",
+    "template_zh": "要看[某种判断]是否成立，可以追问[原条件消失]后会发生什么。",
+    "en": "To see whether a new study habit lasts, it helps to ask what happens once the weekly reminders stop.",
+    "highlights": [
+      "To see whether",
+      "it helps to ask what happens"
+    ],
+    "zh": "要看一个新的学习习惯能否保持，可以追问每周提醒停止后会发生什么。",
+    "examples": [
+      {
+        "topic": "学习习惯",
+        "en": "To see whether a new study habit lasts, it helps to ask what happens once the weekly reminders stop.",
+        "zh": "要看一个新的学习习惯能否保持，可以追问每周提醒停止后会发生什么。"
+      },
+      {
+        "topic": "商业环保",
+        "en": "To see whether reusable packaging appeals to shoppers, it helps to ask what happens once the introductory discount ends.",
+        "zh": "要看可重复使用的包装是否对购物者有吸引力，可以追问初期折扣结束后会发生什么。"
+      }
+    ],
+    "topics": [
+      "学习习惯",
+      "商业环保"
+    ],
+    "tip": "once 后设定支持撤去或情境改变的时点，借此检验前文推断。"
+  },
+  {
+    "id": "cet6-example-010",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "比较同案两种解释",
+    "template": "[观察到的现象] is consistent with [一种解释], but it could equally reflect [另一种解释].",
+    "template_zh": "[观察到的现象]与[一种解释]相符，但也完全可能反映[另一种解释]。",
+    "en": "A rise in classroom questions is consistent with greater curiosity, but it could equally reflect a less intimidating atmosphere.",
+    "highlights": [
+      "is consistent with"
+    ],
+    "zh": "课堂提问增多与好奇心增强相符，但也完全可能反映课堂气氛不再那么令人紧张。",
+    "examples": [
+      {
+        "topic": "课堂讨论",
+        "en": "A rise in classroom questions is consistent with greater curiosity, but it could equally reflect a less intimidating atmosphere.",
+        "zh": "课堂提问增多与好奇心增强相符，但也完全可能反映课堂气氛不再那么令人紧张。"
+      },
+      {
+        "topic": "交通规划",
+        "en": "An increase in bus journeys is consistent with a growing preference for public transport, but it could equally reflect a temporary rise in parking charges.",
+        "zh": "公交出行次数增加与人们更青睐公共交通相符，但也完全可能反映停车费的临时上涨。"
+      }
+    ],
+    "topics": [
+      "课堂讨论",
+      "交通规划"
+    ],
+    "tip": "两种解释都要能产生相同的观察结果，借此说明证据尚不能判定原因。"
+  },
+  {
+    "id": "cet6-example-011",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "用可观察结果作检验",
+    "template": "If [解释] holds true, we would expect to see [可观察的现象] even when [附加条件].",
+    "template_zh": "如果[解释]成立，即使[附加条件]，我们也应能观察到[可观察的现象]。",
+    "en": "If the explanation that convenience drives reuse holds true, we would expect to see customers bringing containers back even when no discount is offered.",
+    "highlights": [
+      "holds true",
+      "we would expect to see"
+    ],
+    "zh": "如果“便利促使人们重复使用”这一解释成立，即使没有折扣，我们也应能看到顾客把容器带回来。",
+    "examples": [
+      {
+        "topic": "绿色消费",
+        "en": "If the explanation that convenience drives reuse holds true, we would expect to see customers bringing containers back even when no discount is offered.",
+        "zh": "如果“便利促使人们重复使用”这一解释成立，即使没有折扣，我们也应能看到顾客把容器带回来。"
+      },
+      {
+        "topic": "学习方法",
+        "en": "If the claim that practice builds lasting skill holds true, we would expect to see learners solving fresh problems even when the examples are taken away.",
+        "zh": "如果“练习能培养持久技能”这一说法成立，即使拿走例题，我们也应能看到学习者解出新题。"
+      }
+    ],
+    "topics": [
+      "绿色消费",
+      "学习方法"
+    ],
+    "tip": "用 would expect 区分推测和已知事实，别把预期结果写成已经取得的数据。"
+  },
+  {
+    "id": "cet6-example-012",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "让个案修正式结论",
+    "template": "In light of [具体反例], a more defensible claim is that [经过限定的结论].",
+    "template_zh": "考虑到[具体反例]，更站得住脚的说法是[经过限定的结论]。",
+    "en": "In light of the difficulties faced by students without a quiet place to study, a more defensible claim is that online courses improve access when learners also have suitable study conditions.",
+    "highlights": [
+      "In light of"
+    ],
+    "zh": "考虑到没有安静学习环境的学生所面临的困难，更站得住脚的说法是，在学习条件也适宜时，在线课程有助于扩大学习机会。",
+    "examples": [
+      {
+        "topic": "数字教育",
+        "en": "In light of the difficulties faced by students without a quiet place to study, a more defensible claim is that online courses improve access when learners also have suitable study conditions.",
+        "zh": "考虑到没有安静学习环境的学生所面临的困难，更站得住脚的说法是，在学习条件也适宜时，在线课程有助于扩大学习机会。"
+      },
+      {
+        "topic": "创业创新",
+        "en": "In light of promising projects that fail for lack of funding, a more defensible claim is that creativity produces results when people have the means to act on it.",
+        "zh": "考虑到有前景的项目可能因缺少资金而失败，更站得住脚的说法是，当人们有条件把创意付诸实践时，创造力才会带来成果。"
+      }
+    ],
+    "topics": [
+      "数字教育",
+      "创业创新"
+    ],
+    "tip": "根据反例给原判断添加必要条件，让结论的范围与证据相称。"
+  },
+  {
+    "id": "cet6-example-013",
+    "level": "CET6",
+    "category": "举例与论证",
+    "position": "body",
+    "score": 5,
+    "pattern_name": "以问题辨别表象",
+    "template": "A telling question in this case is whether [可验证的深层结果] or merely [表面结果].",
+    "template_zh": "在这个例子中，一个能说明问题的疑问是，究竟[可验证的深层结果]，还是仅仅[表面结果]。",
+    "en": "A telling question in this case is whether students using AI can explain their reasoning or merely repeat a polished answer.",
+    "highlights": [
+      "A telling question in this case is whether"
+    ],
+    "zh": "在这个例子中，一个能说明问题的疑问是，使用人工智能的学生究竟能解释自己的推理，还是仅仅能复述润色过的答案。",
+    "examples": [
+      {
+        "topic": "人工智能",
+        "en": "A telling question in this case is whether students using AI can explain their reasoning or merely repeat a polished answer.",
+        "zh": "在这个例子中，一个能说明问题的疑问是，使用人工智能的学生究竟能解释自己的推理，还是仅仅能复述润色过的答案。"
+      },
+      {
+        "topic": "文化旅游",
+        "en": "A telling question in this case is whether visitors come away understanding the festival or merely leave with attractive photographs.",
+        "zh": "在这个例子中，一个能说明问题的疑问是，游客离开时究竟对节庆有了了解，还是仅仅带走了好看的照片。"
+      }
+    ],
+    "topics": [
+      "人工智能",
+      "文化旅游"
+    ],
+    "tip": "or merely 后省略前面相同的主语，两个动词短语要能共享该主语。"
+  }
+]
