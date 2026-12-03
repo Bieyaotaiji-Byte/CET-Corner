@@ -33,9 +33,6 @@ jobs:
 
   build-macos-arm64:
     runs-on: macos-15
-    env:
-      CET_BUILD_PYTHON: ${{ runner.temp }}/cet-venv/bin/python
-      CET_BUILD_DIR: ${{ runner.temp }}/cet-macos-arm64
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
@@ -46,7 +43,9 @@ jobs:
       - name: Create virtual environment and install dependencies
         run: |
           python -m venv "$RUNNER_TEMP/cet-venv"
-          "$CET_BUILD_PYTHON" -m pip install -r requirements-dev.txt
+          "$RUNNER_TEMP/cet-venv/bin/python" -m pip install -r requirements-dev.txt
+          echo "CET_BUILD_PYTHON=$RUNNER_TEMP/cet-venv/bin/python" >> "$GITHUB_ENV"
+          echo "CET_BUILD_DIR=$RUNNER_TEMP/cet-macos-arm64" >> "$GITHUB_ENV"
       - name: Validate data and run tests
         env:
           QT_QPA_PLATFORM: offscreen
