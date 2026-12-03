@@ -22,7 +22,7 @@
 - **Quick finder.** With the card focused, press **Ctrl+F** to search by level, category, favorites, or keywords in English or Chinese. Click a result to practice it on the card.
 - **Custom companions.** Drop a transparent **PNG or WebP** or an animated **GIF** onto the card.
 
-<p align="center"><img src="assets/demo.gif" width="500" alt="Roommates Wu Yaohui and Ls perch on the desktop corner while the card expands to show bilingual examples, read-aloud and recall controls"></p>
+<p align="center"><img src="assets/demo.gif" width="500" alt="A companion illustration at the desktop corner while the card expands to show bilingual examples, read-aloud and recall controls"></p>
 
 ## Download and run
 
@@ -81,8 +81,8 @@ Under **外观 → 显示风格** (Appearance → Display style), choose **壁�
 
 ## Interact with and customize your companion
 
-- The current source includes two built-in roommate mascots, **Wu Yaohui (`wyh`)** and **Ls (`ls`)**, each with idle, hover, and celebration poses. Choose one by name under **陪读与动效 → 选择陪读角色** (Companion & effects → Choose companion) in the tray or menu bar. The app remembers the choice and uses the bundled poses even if the user folder contains images with the same names. Wu Yaohui's artwork hides a small iron golem and a red flower. Double-click the mascot to see an iron golem line. Ls uses the standard interaction.
-- Choose **自动 / 用户素材** (Automatic / User artwork) or **重新读取目录角色** (Reload companion folder) to look in the user artwork folder first. If there is no usable custom artwork, the app prefers the bundled `wyh` artwork. If automatic mode finds no usable bundled artwork either, it draws a blinking cat-eared star mascot.
+- The current source includes two built-in companion illustrations, each with idle, hover, and celebration poses. Choose one under **陪读与动效 → 选择陪读角色** (Companion & effects → Choose companion) in the tray or menu bar. The app remembers the choice and uses the bundled poses even if the user folder contains images with the same names. Some illustrations include a double-click easter egg; the others use the standard click interaction.
+- Choose **自动 / 用户素材** (Automatic / User artwork) or **重新读取目录角色** (Reload companion folder) to look in the user artwork folder first. If there is no usable custom artwork, the app prefers the bundled artwork. If automatic mode finds no usable bundled artwork either, it draws a blinking cat-eared star mascot.
 - Drop a local **PNG, WebP, or GIF** onto the card or companion to select it and show a hidden companion. The app saves the image under `mascots/` in the user data folder and remembers it across restarts. You can also choose **陪读与动效 → 打开看板娘素材目录** to put a single image or the three poses `idle.png`, `hover.png`, and `happy.png` there, then choose **重新读取目录角色**.
 - Click the companion for a study line. A new favorite or mastered pattern triggers a happy pose, a hop, and a comic speech bubble. **陪读与动效** has separate toggles for the companion, typewriter effect, and ambient animation.
 
