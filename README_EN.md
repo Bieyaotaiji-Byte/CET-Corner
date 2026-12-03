@@ -14,7 +14,7 @@
 
 </div>
 
-<p align="center"><img src="assets/demo.gif" width="720" alt="The real app with Companion A and Companion B, plus template, topic comparison, read-aloud and recall controls"></p>
+<p align="center"><img src="assets/study-demo.gif" width="700" alt="Companions A and B demonstrate opening the card, switching examples, and recalling and revealing a phrase"></p>
 
 CET-Corner is a small writing practice app that stays in the corner of your desktop. This edition is built around one short daily loop: understand a pattern, compare it across topics, recall its key phrase, and carry it into your own writing. No big study plan required.
 

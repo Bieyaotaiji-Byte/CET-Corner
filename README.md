@@ -14,7 +14,7 @@
 
 </div>
 
-<p align="center"><img src="assets/demo.gif" width="720" alt="真实应用中的陪读 A 与陪读 B，以及模板、话题对照、朗读和抽背操作"></p>
+<p align="center"><img src="assets/study-demo.gif" width="700" alt="陪读 A 和 B 分段演示：展开卡片、切换范例、抽背和揭晓"></p>
 
 CET-Corner 是一个常驻桌面角落的四六级写作练习器。这一版把日常练习收成一条短流程：不用先做大计划，坐下来几分钟，就能走完一次“看懂—比较—回忆—迁移”。
 
