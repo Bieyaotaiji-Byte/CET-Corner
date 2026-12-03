@@ -29,7 +29,7 @@
 在本仓库的 **Releases → Assets** 中选择对应平台的文件：
 
 - **Windows x64**：下载 `CET-Corner.exe`，双击运行。
-- **macOS Apple Silicon**：下载 `CET-Corner-macOS-arm64.zip`，解压后打开 `CET-Corner.app`。此版本未使用 Apple Developer 证书签名或公证，首次打开可能需要在系统的“隐私与安全性”设置中允许。Intel Mac 尚未提供对应构建。
+- **macOS Apple Silicon**：构建正在尝试，安装包尚未发布；Intel Mac 尚未提供对应构建。发布后解压 `CET-Corner-macOS-arm64.zip` 即可获得应用。此版本未使用 Apple Developer 证书签名或公证，首次打开可能需要在系统的“隐私与安全性”设置中允许。
 
 macOS 版本使用菜单栏图标控制窗口；系统朗读和开机自启目前仅支持 Windows，桌面贴附与背景适配也可能因平台而异。macOS 设置默认保存在 `~/.config/CET-Corner/`。
 
