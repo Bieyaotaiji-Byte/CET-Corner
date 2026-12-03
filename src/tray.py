@@ -182,7 +182,7 @@ class TrayController(QObject):
         self.mascot_action = self._toggle(
             companion, "显示看板娘", lambda checked: self._set_preference("show_mascot", checked))
         self._group(companion, "选择陪读角色", "mascot_file",
-                    [(None, "自动 / 用户素材"), (":builtin:page", "星页"), (":builtin:inkdrop", "墨点")])
+                    [(None, "自动 / 用户素材"), (":builtin:page", "陪读 A"), (":builtin:inkdrop", "陪读 B")])
         companion.addAction("打开看板娘素材目录", lambda: self._open_folder(user_mascots_dir()))
         companion.addAction("重新读取目录角色", self.reload_directory_mascot)
         companion.addSeparator()

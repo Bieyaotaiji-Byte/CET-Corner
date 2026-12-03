@@ -14,7 +14,7 @@
 
 </div>
 
-<p align="center"><img src="assets/demo.gif" width="720" alt="The real app with Page and Inkdrop, plus template, topic comparison, read-aloud and recall controls"></p>
+<p align="center"><img src="assets/demo.gif" width="720" alt="The real app with Companion A and Companion B, plus template, topic comparison, read-aloud and recall controls"></p>
 
 CET-Corner is a small writing practice app that stays in the corner of your desktop. This edition is built around one short daily loop: understand a pattern, compare it across topics, recall its key phrase, and carry it into your own writing. No big study plan required.
 
@@ -26,24 +26,24 @@ CET-Corner is a small writing practice app that stays in the corner of your desk
 | 2. Compare two topics | Switch to **真题套用** (Examples), then click two topic chips to see the same pattern reworded for different contexts. The English and Chinese change together. | You see how a pattern travels, instead of memorizing a whole essay. |
 | 3. Hide the phrase and recall | Click the eye to cover the key phrases. Complete them in your head, then hover the sentence or click **揭晓** (Reveal). | “I’ve seen it” becomes “I can bring it back.” |
 | 4. Apply it to a new topic | Click Copy for the current template, or right-click Copy and choose **复制全套** (Copy full set) to take the bilingual template, both examples, key phrases, and usage tip. Rewrite it for a prompt of your own. | Input turns into output. |
-| 5. Reach five distinct patterns | Revealing or marking **已掌握** (Mastered) logs one practice per pattern per day. The fifth distinct pattern completes the daily goal, and Page or Inkdrop celebrates with you. | Five small sentences a day beat ten pages at once. |
+| 5. Reach five distinct patterns | Revealing or marking **已掌握** (Mastered) logs one practice per pattern per day. The fifth distinct pattern completes the daily goal, and Companion A or Companion B celebrates with you. | Five small sentences a day beat ten pages at once. |
 
 One pattern, two topics, one recall, one rewrite. That little stretch at the desk corner is the whole core.
 
-## Meet Page and Inkdrop
+## Meet Companion A and Companion B
 
-This edition has two original fictional study companions: **星页 (Page)** and **墨点 (Inkdrop)**. Page likes to spread good sentences out like pages; Inkdrop lets key words settle like ink on paper. Each has three poses — **idle, hover, and celebration** — and exists only to keep you company while you finish the sentence in front of you.
+This edition has two study companions: **Companion A** and **Companion B**. Each has three poses — **idle, hover, and celebration** — and exists only to keep you company while you finish the sentence in front of you.
 
 - **Switch characters**: choose **陪读与动效 → 选择陪读角色** (Companion & effects → Choose companion) in the tray or menu bar. The app remembers your choice.
 - **Use your own art**: drop a transparent **PNG or WebP** or an animated **GIF** onto the card or companion. The app saves it to `mascots/` in your user data folder and keeps using it after a restart.
 - **Build a three-pose set**: choose **陪读与动效 → 打开看板娘素材目录** (Companion & effects → Open companion artwork folder), add `idle.png`, `hover.png`, and `happy.png`, then choose **重新读取目录角色** (Reload companion folder).
 - **Pick automatically**: **自动 / 用户素材** (Automatic / User artwork) prefers your folder. If there is no usable custom art, the app uses the bundled poses; if those are unavailable too, it draws a blinking cat-eared star mascot.
 
-A new favorite or mastered pattern brings out the happy pose, a hop, and a comic speech bubble. **陪读与动效** has separate toggles for the companion, typewriter effect, and ambient animation. Both characters are original fictional designs, not based on any real person.
+A new favorite or mastered pattern brings out the happy pose, a hop, and a comic speech bubble. **陪读与动效** has separate toggles for the companion, typewriter effect, and ambient animation.
 
 ## Download and platforms
 
-**Run the Page and Inkdrop edition from source for now.** Older installers do not include the artwork shown here.
+**Run this edition from source for now.** Older installers do not include the artwork shown here.
 See the steps below for Windows x64 and Apple Silicon (arm64) Macs.
 
 The guide below follows the current source. Known platform limits:

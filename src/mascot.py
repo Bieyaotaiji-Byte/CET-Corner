@@ -37,9 +37,9 @@ _SPEECH = {
     "goal": ("今天五句集齐啦，击个掌！",),
 }
 _PAGE_BONUS_SPEECH = (
-    "书页精灵在此，先把这句拿下！",
-    "小小书页精灵来查岗啦。",
-    "书页精灵守着窗台，别偷懒！",
+    "陪读彩蛋在此，先把这句拿下！",
+    "小小陪读彩蛋来查岗啦。",
+    "陪读彩蛋守着窗台，别偷懒！",
 )
 
 _POSITION_SPEECH = {
@@ -109,7 +109,7 @@ def _load_family(folder, selected, required_family=None):
     except OSError:
         return {}, None
     # A selected file wins. For automatic discovery prefer a named idle pose,
-    # then the bundled Page variant over the stock illustration.
+    # then the bundled Companion A variant over the stock illustration.
     def priority(path):
         family, state = _identity(path)
         return (path != selected_path, state != "idle", family != _PREFERRED_FAMILY,
