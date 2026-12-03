@@ -230,41 +230,41 @@ class MascotTests(unittest.TestCase):
         QTest.qWait(2650)
         self.assertFalse(bubble.isVisible())
 
-    def test_wyh_family_is_default_when_no_file_is_selected(self):
+    def test_page_family_is_default_when_no_file_is_selected(self):
         solid_image(self.bundled / "idle.png", "blue")
-        solid_image(self.bundled / "wyh-idle.png", "red")
+        solid_image(self.bundled / "page-idle.png", "red")
         self.pet.reload(None)
         self.assertEqual(self.center_color(), "#ff0000")
 
-    def test_double_click_shows_iron_golem_easter_egg(self):
-        solid_image(self.bundled / "wyh-idle.png", "red")
+    def test_double_click_shows_page_bonus_easter_egg(self):
+        solid_image(self.bundled / "page-idle.png", "red")
         self.pet.reload(None)
         QTest.mouseDClick(self.pet, Qt.MouseButton.LeftButton)
-        self.assertIn("铁傀儡", self.pet._bubble.message)
+        self.assertIn("书页精灵", self.pet._bubble.message)
 
     def test_double_click_release_keeps_easter_egg_and_next_click_works(self):
-        solid_image(self.bundled / "wyh-idle.png", "red")
+        solid_image(self.bundled / "page-idle.png", "red")
         self.pet.reload(None)
         with patch("src.mascot.monotonic", return_value=100.0):
             QTest.mousePress(self.pet, Qt.MouseButton.LeftButton)
             QTest.mouseRelease(self.pet, Qt.MouseButton.LeftButton)
-            self.assertNotIn("铁傀儡", self.pet._bubble.message)
+            self.assertNotIn("书页精灵", self.pet._bubble.message)
 
             QTest.mouseDClick(self.pet, Qt.MouseButton.LeftButton)
-            self.assertIn("铁傀儡", self.pet._bubble.message)
+            self.assertIn("书页精灵", self.pet._bubble.message)
             QTest.mouseRelease(self.pet, Qt.MouseButton.LeftButton)
-            self.assertIn("铁傀儡", self.pet._bubble.message)
+            self.assertIn("书页精灵", self.pet._bubble.message)
 
             QTest.mousePress(self.pet, Qt.MouseButton.LeftButton)
             QTest.mouseRelease(self.pet, Qt.MouseButton.LeftButton)
-            self.assertNotIn("铁傀儡", self.pet._bubble.message)
+            self.assertNotIn("书页精灵", self.pet._bubble.message)
 
     def test_builtin_choice_ignores_user_files_and_keeps_poses_together(self):
         self.user.mkdir(parents=True)
-        solid_image(self.user / "ls-idle.png", "red")
+        solid_image(self.user / "inkdrop-idle.png", "red")
         for name, color in (("idle", "blue"), ("hover", "green"), ("happy", "yellow")):
-            solid_image(self.bundled / f"ls-{name}.png", color)
-        self.pet.reload(":builtin:ls")
+            solid_image(self.bundled / f"inkdrop-{name}.png", color)
+        self.pet.reload(":builtin:inkdrop")
         self.assertEqual(self.center_color(), "#0000ff")
         self.pet.set_hovered(True)
         self.assertEqual(QColor(self.center_color()).green(), 128)
@@ -272,26 +272,26 @@ class MascotTests(unittest.TestCase):
         self.assertEqual(self.center_color(), "#ffff00")
 
     def test_double_click_follows_actual_loaded_family(self):
-        solid_image(self.bundled / "wyh-idle.png", "red")
-        solid_image(self.bundled / "ls-idle.png", "blue")
-        for selection, golem in ((":builtin:wyh", True), (":builtin:ls", False)):
+        solid_image(self.bundled / "page-idle.png", "red")
+        solid_image(self.bundled / "inkdrop-idle.png", "blue")
+        for selection, page_bonus in ((":builtin:page", True), (":builtin:inkdrop", False)):
             self.pet.reload(selection)
             QTest.mouseDClick(self.pet, Qt.MouseButton.LeftButton)
-            self.assertEqual("铁傀儡" in self.pet._bubble.message, golem)
+            self.assertEqual("书页精灵" in self.pet._bubble.message, page_bonus)
             QTest.mouseRelease(self.pet, Qt.MouseButton.LeftButton)
-            self.assertEqual("铁傀儡" in self.pet._bubble.message, golem)
+            self.assertEqual("书页精灵" in self.pet._bubble.message, page_bonus)
         self.user.mkdir(parents=True)
         solid_image(self.user / "other.png", "green")
         self.pet.reload("missing.png")
         QTest.mouseDClick(self.pet, Qt.MouseButton.LeftButton)
-        self.assertNotIn("铁傀儡", self.pet._bubble.message)
+        self.assertNotIn("书页精灵", self.pet._bubble.message)
 
     def test_missing_builtin_does_not_select_another_family(self):
-        solid_image(self.bundled / "wyh-idle.png", "red")
-        self.pet.reload(":builtin:ls")
+        solid_image(self.bundled / "page-idle.png", "red")
+        self.pet.reload(":builtin:inkdrop")
         self.assertFalse(self.pet._poses)
         QTest.mouseDClick(self.pet, Qt.MouseButton.LeftButton)
-        self.assertNotIn("铁傀儡", self.pet._bubble.message)
+        self.assertNotIn("书页精灵", self.pet._bubble.message)
 
     def test_example_feedback_uses_the_selected_topic_and_the_teaching_pose(self):
         for name, color in (("idle", "red"), ("hover", "blue"), ("happy", "yellow")):

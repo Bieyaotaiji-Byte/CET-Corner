@@ -24,7 +24,7 @@ from .themes import THEMES
 
 
 _STATE_NAME = re.compile(r"^(?:(.+?)[._ -])?(idle|hover|happy)$", re.I)
-_PREFERRED_FAMILY = "wyh"
+_PREFERRED_FAMILY = "page"
 _SIZE = 96
 _SPEECH = {
     "click": ("我趴稳啦，轮到你读这句！", "偷看我？先把这句读完嘛。", "给这句换个主语试试？"),
@@ -36,10 +36,10 @@ _SPEECH = {
     "reveal": ("和你默念的一样吗？再读一遍！",),
     "goal": ("今天五句集齐啦，击个掌！",),
 }
-_GOLEM_SPEECH = (
-    "铁傀儡在此，先把这句拿下！",
-    "小小铁傀儡来查岗啦。",
-    "铁傀儡守着窗台，别偷懒！",
+_PAGE_BONUS_SPEECH = (
+    "书页精灵在此，先把这句拿下！",
+    "小小书页精灵来查岗啦。",
+    "书页精灵守着窗台，别偷懒！",
 )
 
 _POSITION_SPEECH = {
@@ -53,8 +53,8 @@ _POSITION_SPEECH = {
 
 
 def _study_line(reason, sentence, topic):
-    if reason == "golem":
-        return random.choice(_GOLEM_SPEECH)
+    if reason == "page_bonus":
+        return random.choice(_PAGE_BONUS_SPEECH)
     inversion = "倒装" in getattr(sentence, "pattern_name", "")
     if reason == "example" and topic and len(topic) <= 10:
         return f"换成「{topic}」，倒装还在！" if inversion else f"同一副骨架，这次写「{topic}」！"
@@ -109,7 +109,7 @@ def _load_family(folder, selected, required_family=None):
     except OSError:
         return {}, None
     # A selected file wins. For automatic discovery prefer a named idle pose,
-    # then the bundled Wu Yaohui variant over the stock illustration.
+    # then the bundled Page variant over the stock illustration.
     def priority(path):
         family, state = _identity(path)
         return (path != selected_path, state != "idle", family != _PREFERRED_FAMILY,
@@ -449,7 +449,7 @@ class MascotWidget(QWidget):
     def mouseDoubleClickEvent(self, event):
         if event.button() == Qt.MouseButton.LeftButton and self.rect().contains(event.position().toPoint()):
             self._suppress_double_release = True
-            self.celebrate("golem" if self._family == "wyh" else "click")
+            self.celebrate("page_bonus" if self._family == "page" else "click")
             event.accept()
         else:
             super().mouseDoubleClickEvent(event)

@@ -128,9 +128,9 @@ class DesktopAppearanceTests(unittest.TestCase):
             bundled.mkdir()
             user = paths.user_mascots_dir()
             user.mkdir(parents=True)
-            for target, color in ((bundled / "wyh-idle.png", "yellow"),
-                                  (bundled / "ls-idle.png", "blue"),
-                                  (user / "ls-idle.png", "red")):
+            for target, color in ((bundled / "page-idle.png", "yellow"),
+                                  (bundled / "inkdrop-idle.png", "blue"),
+                                  (user / "inkdrop-idle.png", "red")):
                 image = QImage(40, 20, QImage.Format.Format_ARGB32)
                 image.fill(QColor(color))
                 self.assertTrue(image.save(str(target)))
@@ -138,8 +138,8 @@ class DesktopAppearanceTests(unittest.TestCase):
                 controller = TrayController(self.app)
                 try:
                     group = controller.choices["mascot_file"][1]
-                    next(a for a in group.actions() if a.data() == ":builtin:ls").trigger()
-                    self.assertEqual(load_config().mascot_file, ":builtin:ls")
+                    next(a for a in group.actions() if a.data() == ":builtin:inkdrop").trigger()
+                    self.assertEqual(load_config().mascot_file, ":builtin:inkdrop")
                     self.assertEqual(controller.card._mascot._sprite.still.toImage().pixelColor(1, 1).name(),
                                      "#0000ff")
                 finally:
@@ -173,7 +173,7 @@ class DesktopAppearanceTests(unittest.TestCase):
             card = controller.card
             try:
                 group = controller.choices["mascot_file"][1]
-                next(a for a in group.actions() if a.data() == ":builtin:wyh").trigger()
+                next(a for a in group.actions() if a.data() == ":builtin:page").trigger()
                 controller.menu.aboutToShow.emit()
                 for action in (controller.mascot_action, controller.typing_action, controller.particles_action):
                     action.trigger()
@@ -206,12 +206,12 @@ class DesktopAppearanceTests(unittest.TestCase):
                 self.assertEqual(drop.dropAction(), Qt.DropAction.CopyAction)
                 settings = load_config()
                 self.assertTrue(settings.show_mascot and card._mascot.isVisible())
-                self.assertNotEqual(settings.mascot_file, ":builtin:wyh")
+                self.assertNotEqual(settings.mascot_file, ":builtin:page")
                 self.assertEqual((user_mascots_dir() / settings.mascot_file).read_bytes(), source.read_bytes())
                 controller.menu.aboutToShow.emit()
                 automatic = next(a for a in group.actions() if a.data() is None)
                 self.assertTrue(automatic.isChecked())
-                self.assertFalse(next(a for a in group.actions() if a.data() == ":builtin:wyh").isChecked())
+                self.assertFalse(next(a for a in group.actions() if a.data() == ":builtin:page").isChecked())
 
                 image.fill(QColor("red"))
                 self.assertTrue(image.save(str(user_mascots_dir() / "idle.png")))
@@ -219,8 +219,8 @@ class DesktopAppearanceTests(unittest.TestCase):
                 self.assertIsNone(load_config().mascot_file)
                 self.assertEqual(card._mascot._sprite.still.toImage().pixelColor(1, 1).name(), "#ff0000")
 
-                next(a for a in group.actions() if a.data() == ":builtin:wyh").trigger()
-                self.assertEqual(load_config().mascot_file, ":builtin:wyh")
+                next(a for a in group.actions() if a.data() == ":builtin:page").trigger()
+                self.assertEqual(load_config().mascot_file, ":builtin:page")
                 automatic.trigger()
                 self.assertIsNone(load_config().mascot_file)
                 self.assertEqual(card._mascot._sprite.still.toImage().pixelColor(1, 1).name(), "#ff0000")

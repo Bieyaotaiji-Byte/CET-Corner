@@ -13,7 +13,7 @@ from .paths import is_mascot_filename, user_data_dir
 
 
 DEFAULT_THEME = "sakura_academy"
-BUILTIN_MASCOTS = {":builtin:wyh": "wyh", ":builtin:ls": "ls"}
+BUILTIN_MASCOTS = {":builtin:page": "page", ":builtin:inkdrop": "inkdrop"}
 DAILY_GOAL = 5
 THEME_KEYS = ("sakura_academy", "astral_night", "manga_pop", "cyber_hud")
 THEME_ALIASES = {
