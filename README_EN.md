@@ -22,7 +22,7 @@
 - **Quick finder.** With the card focused, press **Ctrl+F** to search by level, category, favorites, or keywords in English or Chinese. Click a result to practice it on the card.
 - **Custom companions.** Drop a transparent **PNG or WebP** or an animated **GIF** onto the card.
 
-<p align="center"><img src="assets/demo.gif" width="500" alt="The desktop card expands on hover and shows bilingual examples, read-aloud and recall controls"></p>
+<p align="center"><img src="assets/demo.gif" width="500" alt="Roommates Wu Yaohui and Ls perch on the desktop corner while the card expands to show bilingual examples, read-aloud and recall controls"></p>
 
 ## Download and run
 

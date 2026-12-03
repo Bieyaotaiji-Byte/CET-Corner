@@ -22,7 +22,7 @@
 - **考前速查**。卡片获得焦点时按 **Ctrl+F**，可按等级、分类、收藏和中英文关键词查找，单击结果就回到桌角练习。
 - **拖拽换看板娘**。将自己的透明 **PNG / WebP** 或动态 **GIF** 拖到卡片上，即可更换趴窗陪读角色。
 
-<p align="center"><img src="assets/demo.gif" width="500" alt="悬停展开桌角卡片，切换双语范例、朗读和抽背"></p>
+<p align="center"><img src="assets/demo.gif" width="500" alt="吴耀晖和 Ls 室友趴在桌角，卡片展开后切换双语范例、朗读和抽背"></p>
 
 ## 下载与运行
 
