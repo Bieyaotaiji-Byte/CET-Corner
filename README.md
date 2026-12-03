@@ -6,7 +6,7 @@
 
 **二次元桌角陪读，听一句，默背一句，把好句写进自己的作文。**
 
-<img alt="Windows" src="https://img.shields.io/badge/Windows-桌面小组件-29435C">
+<img alt="Windows x64 下载" src="https://img.shields.io/badge/Windows-x64-29435C">
 <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-426B83">
 <img alt="PySide6" src="https://img.shields.io/badge/Qt-PySide6-39705F">
 <img alt="200 条骨架和 400 个双语范例" src="https://img.shields.io/badge/200_条骨架-400_个范例-8D633A">
@@ -26,18 +26,16 @@
 
 ## 下载与运行
 
-在本仓库的 **Releases → Assets** 中选择对应平台的文件：
+- **Windows x64** 可在本仓库的 **Releases → v0.1.0 → Assets** 下载 `CET-Corner.exe`，双击运行。
+- **macOS Apple Silicon（arm64）** 可从源码运行或自行打包。Releases 尚未提供 `CET-Corner-macOS-arm64.zip`。
+- **Intel Mac** 暂无专用构建。
 
-- **Windows x64**：下载 `CET-Corner.exe`，双击运行。
-- **macOS Apple Silicon**：构建正在尝试，安装包尚未发布；Intel Mac 尚未提供对应构建。发布后解压 `CET-Corner-macOS-arm64.zip` 即可获得应用。此版本未使用 Apple Developer 证书签名或公证，首次打开可能需要在系统的“隐私与安全性”设置中允许。
-
-macOS 版本使用菜单栏图标控制窗口；系统朗读和开机自启目前仅支持 Windows，桌面贴附与背景适配也可能因平台而异。macOS 设置默认保存在 `~/.config/CET-Corner/`。
+以下功能说明以当前源码为准。macOS 使用菜单栏图标控制窗口，默认将设置保存在 `~/.config/CET-Corner/`。离线朗读和开机自启仅支持 Windows。贴桌面模式在 macOS 上的表现可能不同。
 
 ### Windows 使用方式
 
-1. 在本仓库的 **Releases** 中打开最新版本，展开 **Assets**，下载 **CET-Corner.exe**。
-2. 把文件放到准备长期使用的文件夹，双击启动。发行版已内置 Python、Qt 和句库。
-3. 按 **Win + D** 查看桌面右上角。要让卡片浮在其他窗口上方，右键任务栏通知区域的 **C** 图标，选择 **窗口设置 → 显示模式 → 置顶悬浮**。图标也可能在通知区域的折叠菜单里。
+1. 把下载的 `CET-Corner.exe` 放到准备长期使用的文件夹，双击启动。发行版已内置 Python、Qt 和句库。
+2. 按 **Win + D** 查看桌面右上角。要让卡片浮在其他窗口上方，右键任务栏通知区域的 **C** 图标，选择 **窗口设置 → 显示模式 → 置顶悬浮**。图标也可能在通知区域的折叠菜单里。
 
 单击托盘图标可以显示或隐藏卡片，右键卡片也能打开同一份菜单。重复启动会唤醒现有卡片。要结束程序，选择 **退出 CET-Corner**。
 
@@ -49,7 +47,7 @@ macOS 版本使用菜单栏图标控制窗口；系统朗读和开机自启目�
 | --- | --- |
 | 记住骨架 | 默认看 **万能骨架**。铭牌旁标出语法招式，**开 / 论 / 结** 指示适用段落。「考场用法」说明槽位怎么填、动词怎么变。 |
 | 看不同话题怎么写 | 点 **真题套用**，再点话题胶囊。英文和中文对照会一起换，方便比较同一结构在两个话题里的用法。 |
-| 听英文跟读 | 单击小喇叭。骨架视图读第一条完整英文范例，范例视图读当前话题。朗读时角色会侧耳倾听，再点一次可停止。 |
+| 听英文跟读（Windows） | 单击小喇叭。骨架视图读第一条完整英文范例，范例视图读当前话题。朗读时角色会侧耳倾听，再点一次可停止。 |
 | 默背和打卡 | 点操作坞的眼睛遮住加分短语，先默念，再把鼠标移到正文或点 **揭晓**。揭晓或标记 **已掌握** 都可打卡，同一句每天只计一次。第五个不同句式点亮当日目标。 |
 | 临时置顶或快速换句 | 悬停后点击右上角的图钉可切换贴桌面和置顶，旁边的刷新图标可直接换一句。 |
 | 带走模板、范例或整套笔记 | 单击复制图标可复制当前骨架或所选话题的英文。右键该图标选择 **复制全套**，可带走双语骨架、全部范例、加分短语和用法。 |
@@ -79,19 +77,20 @@ macOS 版本使用菜单栏图标控制窗口；系统朗读和开机自启目�
 
 <p align="center"><img src="assets/themes.png" width="950" alt="同一句式在四套主题下的实际界面，展示短语高亮、考试倒计时、朗读按钮和陪读角色"></p>
 
-**外观 → 显示风格** 可切换壁纸浮字和常驻对话框。浮字会参考背景明暗调整字色，两种风格都支持悬停学习。面板底色不透明度和三档字号可独立设置。
+**外观 → 显示风格** 可切换壁纸浮字和常驻对话框，两种风格都支持悬停学习。Windows 上的浮字会参考背景明暗调整字色。面板底色不透明度和三档字号可独立设置。
 
 ## 互动与自定义看板娘
 
-- 点击角色会冒出一条备考台词。新收藏或掌握一条金句时，她会换上开心表情、弹跳并弹出漫画气泡。托盘 **陪读与动效** 可以分别开关看板娘、打字机和氛围动效。
-- 把一张本地 **PNG、WebP 或 GIF** 拖到卡片或角色上即可更换。图片会复制到 `%APPDATA%\CET-Corner\mascots\`，下次启动会继续使用。成功拖入也会显示先前隐藏的角色。
-- 想准备一整套表情，可以从 **陪读与动效 → 打开看板娘素材目录** 进入该目录，放入 `idle.png`、`hover.png`、`happy.png`，然后选择 **重新读取目录角色**。单张图片也能独立使用。应用会优先选用用户素材，再读取内置立绘。两处都没有可用图片时，会显示可眨眼的猫耳星徽。
-
-本 fork 内置吴耀晖和 Ls 两位室友的三态角色，可从托盘 **陪读与动效 → 选择陪读角色** 切换；选择“自动 / 用户素材”可恢复用户素材优先的原有行为。吴耀晖角色带有小铁傀儡与红花彩蛋，双击会触发对应台词；Ls 角色使用普通互动。
+- 当前源码内置 **吴耀晖（`wyh`）** 和 **Ls（`ls`）** 两位室友，各有待机、悬停和庆祝三种立绘。在托盘或菜单栏的 **陪读与动效 → 选择陪读角色** 中点名选择，即使有同名用户素材，应用也会使用对应的内置立绘并记住选择。吴耀晖的立绘里藏着小铁傀儡和红花，双击角色会弹出铁傀儡台词。Ls 使用普通互动。
+- 选择 **自动 / 用户素材** 或 **重新读取目录角色** 会重新从用户素材目录挑选。没有可用的用户素材时，优先使用内置 `wyh` 立绘。自动模式下也找不到可用的内置立绘时，会显示可眨眼的猫耳星徽。
+- 把本地 **PNG、WebP 或 GIF** 拖到卡片或角色上，即可选用这张图并显示先前隐藏的角色。应用会把图片保存到用户数据目录下的 `mascots/`，并在下次启动时继续使用。也可从 **陪读与动效 → 打开看板娘素材目录** 放入单张图片或 `idle.png`、`hover.png`、`happy.png` 三态素材，再选择 **重新读取目录角色**。
+- 点击角色会冒出备考台词。新收藏或掌握一条金句时，角色会以开心表情、弹跳和漫画气泡回应。**陪读与动效** 可以分别开关看板娘、打字机和氛围动效。
 
 ## 从源码运行
 
-安装 64 位 Python 3.10 或更高版本。以下 PowerShell 命令以 Python 3.12 为例，在含有 `main.py` 的项目根目录执行。如果已安装其他兼容版本，把第一行的 `-3.12` 换成对应版本号。
+在含有 `main.py` 的项目根目录运行。使用 64 位 Python 3.10 或更高版本，以下命令以 Python 3.12 为例。只运行应用时，可将 `requirements-dev.txt` 换成 `requirements.txt`，并跳过 pytest。
+
+### Windows（PowerShell）
 
 ```powershell
 py -3.12 -m venv .venv
@@ -101,13 +100,25 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe main.py
 ```
 
-只运行应用时可以把安装命令中的 `requirements-dev.txt` 换成 `requirements.txt`。日常从源码启动也可以运行 `.\.venv\Scripts\pythonw.exe main.py`。如需随 Windows 登录启动，在 **数据与系统** 中勾选 **开机自启**。以后若把程序移到新位置，在新位置启动后取消并重新勾选即可更新登录启动路径。
+日常启动也可以运行 `.\.venv\Scripts\pythonw.exe main.py`。如需随 Windows 登录启动，在 **数据与系统** 中勾选 **开机自启**。移动程序后，在新位置启动并取消、重新勾选该选项，即可更新登录启动路径。
+
+### macOS（Apple Silicon）
+
+使用原生 arm64 的 Python。
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-dev.txt
+.venv/bin/python scripts/validate_data.py
+QT_QPA_PLATFORM=offscreen .venv/bin/python -m pytest -q
+.venv/bin/python main.py
+```
 
 <a id="custom-library"></a>
 
 ## 添加考研、雅思或自己的例句
 
-1. 在托盘选择 **数据与系统 → 打开用户数据目录**。Windows 上的位置是 `%APPDATA%\CET-Corner`。
+1. 在托盘或菜单栏选择 **数据与系统 → 打开用户数据目录**。Windows 上通常是 `%APPDATA%\CET-Corner`，macOS 上默认是 `~/.config/CET-Corner/`。
 2. 在该目录新建 UTF-8 编码的 `custom_sentences.json`。将下方完整示例保存到文件中。
 3. 选择 **数据与系统 → 重新加载句库**。打开 **筛选 → 等级 → IELTS** 即可查看示例。新出现的等级和分类会自动加入菜单。
 
@@ -158,16 +169,35 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe scripts\validate_data.py
 ```
 
+在 macOS 上，将上面两行的 Python 路径换成 `.venv/bin/python`。
+
 ## 打包和发布
 
-安装开发依赖后，在 Windows PowerShell 的项目根目录运行以下命令。脚本会绘制程序图标，打包内置句库，并排除 Qt WebEngine、Multimedia、Qt Quick 等未使用模块。
+安装开发依赖后，在项目根目录运行对应平台的命令。两种构建均打包内置句库和角色立绘，并排除 Qt WebEngine、Multimedia、Qt Quick 等未使用的模块。
+
+### Windows x64
+
+在 Windows PowerShell 中运行。脚本绘制程序图标，并生成单文件程序 `dist\CET-Corner.exe`。
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\build.ps1
 .\dist\CET-Corner.exe
 ```
 
-仓库包含标签发布工作流。将 `v1.0.0` 等 `v*` 标签推送到已启用 Actions 的 GitHub 仓库后，Windows runner 会校验句库、执行 pytest、构建单文件程序并将 `CET-Corner.exe` 附到对应的 Release。
+### macOS（Apple Silicon）
+
+使用上述 arm64 虚拟环境和新的输出目录。
+
+```bash
+build_dir="$(mktemp -d)"
+CET_BUILD_PYTHON="$PWD/.venv/bin/python" CET_BUILD_DIR="$build_dir" bash scripts/build-macos.sh
+```
+
+应用位于 `$build_dir/dist/CET-Corner.app`。脚本会验证代码签名，构建未配置 Apple Developer 证书签名或公证。
+
+### GitHub Actions
+
+[Build desktop packages](.github/workflows/release.yml) 可手动触发。Windows 和 macOS arm64 两个任务各自校验句库、运行 pytest 并打包，分别将 `CET-Corner.exe` 和包含 `CET-Corner.app` 的 `CET-Corner-macOS-arm64.zip` 上传为该次运行的 Actions 构件。工作流不会自动发布 GitHub Release。
 
 ## 许可
 
