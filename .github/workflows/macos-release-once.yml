@@ -1,0 +1,127 @@
+name: macOS v0.1.1 release (Apple Silicon)
+
+on:
+  push:
+    branches:
+      - release-build/macos-v0.1.1
+
+concurrency:
+  group: mac-release-v0.1.1
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'Bieyaotaiji-Byte/CET-Corner'
+    runs-on: macos-15
+    permissions:
+      contents: read
+    steps:
+      - name: Check out exact sanitized source SHA
+        uses: actions/checkout@v6
+        with:
+          ref: 5910b4bbfcf09a9cc93edd924f7c2f13d9b8d74a
+          persist-credentials: false
+
+      - name: Verify Apple Silicon runner
+        run: |
+          uname -m
+          test "$(uname -m)" = arm64
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Create virtual environment and install dependencies
+        run: |
+          python -m venv "$RUNNER_TEMP/cet-venv"
+          "$RUNNER_TEMP/cet-venv/bin/python" -m pip install -r requirements-dev.txt
+          echo "CET_BUILD_PYTHON=$RUNNER_TEMP/cet-venv/bin/python" >> "$GITHUB_ENV"
+          echo "CET_BUILD_DIR=$RUNNER_TEMP/cet-macos-arm64" >> "$GITHUB_ENV"
+
+      - name: Validate data and run tests
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          "$CET_BUILD_PYTHON" scripts/validate_data.py
+          "$CET_BUILD_PYTHON" -m pytest -q
+
+      - name: Assemble macOS app
+        env:
+          CET_BUILD_DIR: ${{ env.CET_BUILD_DIR }}
+          CET_BUILD_PYTHON: ${{ env.CET_BUILD_PYTHON }}
+        run: bash scripts/build-macos.sh
+
+      - name: Verify arm64-only Mach-O and code signature
+        run: |
+          EXE="$CET_BUILD_DIR/dist/CET-Corner.app/Contents/MacOS/CET-Corner"
+          lipo -archs "$EXE"
+          test "$(lipo -archs "$EXE")" = arm64
+          codesign --verify --deep --strict "$CET_BUILD_DIR/dist/CET-Corner.app"
+
+      - name: Package ZIP and checksum
+        run: |
+          ditto -c -k --sequesterRsrc --keepParent \
+            "$CET_BUILD_DIR/dist/CET-Corner.app" "$RUNNER_TEMP/CET-Corner-macOS-arm64.zip"
+          unzip -t "$RUNNER_TEMP/CET-Corner-macOS-arm64.zip" > /dev/null
+          cd "$RUNNER_TEMP"
+          shasum -a 256 CET-Corner-macOS-arm64.zip > CET-Corner-macOS-arm64.zip.sha256
+          cat CET-Corner-macOS-arm64.zip.sha256
+
+      - name: Upload ZIP and sidecar
+        uses: actions/upload-artifact@v4
+        with:
+          name: CET-Corner-macOS-arm64
+          path: |
+            ${{ runner.temp }}/CET-Corner-macOS-arm64.zip
+            ${{ runner.temp }}/CET-Corner-macOS-arm64.zip.sha256
+          if-no-files-found: error
+
+  release:
+    needs: build
+    if: github.repository == 'Bieyaotaiji-Byte/CET-Corner'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download artifacts from this run
+        uses: actions/download-artifact@v4
+        with:
+          name: CET-Corner-macOS-arm64
+          path: ${{ runner.temp }}/release
+
+      - name: Verify checksum
+        run: |
+          cd "$RUNNER_TEMP/release"
+          sha256sum -c CET-Corner-macOS-arm64.zip.sha256
+
+      - name: Publish release, refusing any existing tag or release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v0.1.1 --repo Bieyaotaiji-Byte/CET-Corner >/dev/null 2>&1; then
+            echo "v0.1.1 already released; refusing to modify it." >&2
+            exit 1
+          fi
+          if git ls-remote --exit-code --tags https://github.com/Bieyaotaiji-Byte/CET-Corner.git refs/tags/v0.1.1 >/dev/null 2>&1; then
+            echo "tag v0.1.1 already exists; refusing to modify it." >&2
+            exit 1
+          else
+            test "$?" -eq 2
+          fi
+          cat > "$RUNNER_TEMP/release-notes.md" <<'EOF'
+          仅支持 Apple Silicon（arm64）架构。
+          包含星页、墨点两套陪读立绘及现有四六级写作功能。
+          应用未使用 Developer ID 签名，也未通过 Apple 公证（notarization）。
+          EOF
+          gh release create v0.1.1 \
+            "$RUNNER_TEMP/release/CET-Corner-macOS-arm64.zip" \
+            "$RUNNER_TEMP/release/CET-Corner-macOS-arm64.zip.sha256" \
+            --repo Bieyaotaiji-Byte/CET-Corner \
+            --target 5910b4bbfcf09a9cc93edd924f7c2f13d9b8d74a \
+            --title "CET-Corner v0.1.1 · macOS Apple Silicon" \
+            --latest=false \
+            --notes-file "$RUNNER_TEMP/release-notes.md"
