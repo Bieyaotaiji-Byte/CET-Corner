@@ -81,7 +81,7 @@ Right-click the card or tray icon and choose **浏览全部句式 / 考前速查
 
 Under **外观 → 主题** (Appearance → Theme), choose **樱花学院**, **星穹夜语**, **漫画分镜**, or **赛博机能**. New installations use **樱花学院**; when upgrading, older themes map to the matching new theme.
 
-<p align="center"><img src="assets/themes.png" width="950" alt="The same pattern across four real themes, showing phrase highlights, exam countdown, speaker button and companion"></p>
+<p align="center"><img src="assets/theme-gallery.png" width="950" alt="Four themes compared on the same pattern, with both companion illustrations"></p>
 
 Under **外观 → 显示风格** (Appearance → Display style), choose **壁纸浮字 · Floating Ink** or **常驻对话框** (Persistent card). Both support hover to study. On Windows, Floating Ink adjusts the text color to the background brightness. Panel opacity and three font sizes have separate settings.
 
